@@ -1,0 +1,8 @@
+venv/
+.venv
+output.md
+output.pdf
+RAW.txt
+.*.swp
+__pycache__
+.pytest_cache

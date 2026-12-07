@@ -1,0 +1,27 @@
+[project]
+name = "convert-mastering-the-core-teachings-of-the-buddha-v2"
+version = "0.1.0"
+description = "Converts the pdf version of Mastering the Core Teachings of the Buddha (second edition) into markdown"
+requires-python = ">=3.15"
+dependencies = [
+    "markdown-pdf>=1.13.3",
+    "roman>=5.0",
+    "pdf-to-markdown",
+    "fonttools>=4.69.1",
+]
+
+[tool.uv]
+package = false
+
+[tool.uv.sources]
+pdf-to-markdown = { git = "https://github.com/EricBoix/pdf-to-markdown.git" }
+
+[tool.black]
+line-length = 88
+target-version = ["py315"]
+
+[dependency-groups]
+dev = [
+    "black",
+    "pytest>=9.2.0",
+]

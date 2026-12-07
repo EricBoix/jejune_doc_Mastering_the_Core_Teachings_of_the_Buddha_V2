@@ -1,0 +1,281 @@
+import re
+
+import roman
+
+from pdf_to_markdown import (
+    ChapterSplitter,
+    ConverterError,
+    ImplicitListDeclaration,
+    NameLessSinglePatternSplitter,
+    PublicationInfo,
+    SinglePatternSplitter,
+    StructuralInfoBase,
+)
+from BulletFoldsToAMarkdownDash import BulletFoldsToAMarkdownDash
+from Sanitizer import Sanitizer
+
+
+class StructuralInfo(StructuralInfoBase):
+    """
+    The levels of the converter are, for this book:
+    - Chapter: a Part of the book ("PART I" "THE FUNDAMENTALS"). The Preface
+      and the Foreword stand before the first Part: they belong to an artificial
+      Chapter,
+    - SubChapter: a chapter of the book (the Preface and the Foreword included),
+      stripped of the number that runs over the Parts,
+    - Section: the headings within a chapter of the book.
+    """
+
+    publication_info = PublicationInfo(
+        doc_name="mastering-the-core-teachings-of-the-buddha-v2",
+        author="Daniel M. Ingram",
+        isbn="978-1-91159-710-0",
+    )
+
+    # The typographic rules of this book (see pdf-to-markdown, docs/). Declared
+    # by the behaviour of the converter before the rules existed: the evidence
+    # for this book is still to be gathered.
+    valid_rules = frozenset(
+        {
+            "LowercaseTailContinues",
+            "UnpunctuatedHeadContinues",
+            "CompleteHeadUppercaseTailStartsParagraph",
+            "ReadingOrderIsLineOrder",
+            "SpacedEllipsisIsAnEllipsis",
+            "LayoutTextCarriesIndentationAndColumns",
+            "BlockquoteRepeatingParagraphIsDropped",
+            "NumberedItemStartingAPageIsNotAContinuation",
+            "TableRowCutHasEmptyCellAndLowercaseStart",
+            "DiacriticsFoldToBaseLetters",
+            "SmileyGlyphsFoldToAnEmoticon",
+            "RunningHeaderIsRemovedByPattern",
+            "BulletFoldsToAMarkdownDash",
+        }
+    )
+
+    # The typographic rules that this book brings (see pdf-to-markdown,
+    # docs/rules_configurable.md, "Rules that a book brings"): the bullets of
+    # its lists are folded to the dash of a markdown list item.
+    book_rules = (BulletFoldsToAMarkdownDash(),)
+
+    # The items of the lists of the book start with a bullet (folded to a dash
+    # by the rule above) or with a number followed by a parenthesis ("1) ").
+    list_item_marker_patterns = (r"- ", r"\d+\) ")
+
+    @property
+    def implicit_list_declarations(self):
+        """The lists of the book whose items bear no marker, from the first to
+        the last of their items (the pages are those of pages_info)."""
+        return [
+            # The abilities of the character sheet of the training in morality:
+            # single lines, indented like the first line of a paragraph.
+            ImplicitListDeclaration(
+                "Morality character sheet",
+                start_page_number=34,
+                start_text="Kindness toward ourselves",
+                end_page_number=35,
+                end_text="Etc.",
+            ),
+            # The sample schedule of a retreat day: one line per time slot.
+            ImplicitListDeclaration(
+                "Meditation Schedule",
+                start_page_number=115,
+                start_text="4:30 a.m. Awaken",
+                end_page_number=115,
+                end_text="10:30 p.m. Recline",
+            ),
+        ]
+
+    # The page 0 of the pdf is the cover, the pages that follow (up to the
+    # Contents) use a roman numbering. The page numbered 1 is the one of the
+    # title of the first Part.
+    FIRST_ARABIC_PAGE_NUMBER_INDEX = 24
+    LAST_PAGE_NUMBER_INDEX = 619
+
+    # The pages that have no header although they do not open a chapter: the
+    # page of the quotes that close the book (PDF page 596).
+    HEADLESS_PAGE_NUMBERS = frozenset({596})
+
+    # A page that opens a chapter of the book: its title, centered (the number
+    # of the chapter is optional: Preface, Foreword) and followed by three blank
+    # lines. Within the text of the page that was stripped of its leading
+    # whitespace, the title is the first line.
+    CHAPTER_OPENING_PATTERN = (
+        r'\A(?:[0-9]+\.\s*)?[A-Z"\u201c][^a-z\n]*(?: ?[a-z])?\n{3,}'
+    )
+
+    # The last characters that are no part of a section name: the reference of
+    # a footnote, that follows a title as a lowercase letter e.g. in
+    # "BUDDHISM VERSUS THE BUDDHA a".
+    TITLE_FOOTNOTE_REFERENCE = re.compile(r"\s*[a-z]\Z")
+    CHAPTER_NUMBER = re.compile(r"\A[0-9]+\.\s*")
+
+    # The names of the Parts, by the index of the pdf page that holds their title
+    PART_NAMES = {
+        24: "Part I: The Fundamentals",
+        124: "Part II: Light and Shadows",
+        164: "Part III: The Shamatha Jhanas",
+        214: "Part IV: Insight",
+        332: "Part V: Awakening",
+        458: "Part VI: My Spiritual Quest",
+    }
+
+    class chapter_splitter(ChapterSplitter):
+        """Chapter splitter for the Parts of the book.
+
+        The Parts are all declared in pages_info (type == "chapter"): no regular
+        expression is ever to match. The page of the title of a Part holds
+        nothing but that title, that is dropped.
+        """
+
+        def __init__(self, structural_info):
+            never_matching_regex = r"(?!)"
+            ChapterSplitter.__init__(
+                self,
+                structural_info,
+                never_matching_regex,
+                never_matching_regex,
+                0,
+            )
+
+        def extract_chapter_name(self, extracted_page, chapter_name) -> None:
+            if chapter_name in StructuralInfo.PART_NAMES.values():
+                extracted_page.text = ""
+
+    class sub_chapter_splitter(SinglePatternSplitter):
+        """The chapters of the book, e.g.
+            5. THE THREE CHARACTERISTICS
+        followed by three blank lines."""
+
+        def __init__(self):
+            name_pattern = r"[^\n]+"
+            breaking_pattern = StructuralInfo.CHAPTER_OPENING_PATTERN
+            SinglePatternSplitter.__init__(self, breaking_pattern, name_pattern)
+
+        def get_sublevel_name(self, content_text):
+            sublevel_name = SinglePatternSplitter.get_sublevel_name(self, content_text)
+            if sublevel_name is None:
+                return None
+            sublevel_name = StructuralInfo.CHAPTER_NUMBER.sub("", sublevel_name.strip())
+            return StructuralInfo.TITLE_FOOTNOTE_REFERENCE.sub("", sublevel_name)
+
+    class section_splitter(SinglePatternSplitter):
+        """The headings of a chapter of the book, e.g.
+            IMPERMANENCE
+        a centered line in capitals that is alone between blank lines."""
+
+        def __init__(self):
+            # The text of the pages is plain ASCII (see TextExtractor): the
+            # quotes and apostrophes are folded to " and '. A title that
+            # follows the running header of its page starts the text of the page
+            # (the header is removed with the whitespace that follows it): it
+            # is thus not indented.
+            name_characters = r"[A-Z0-9\u00d1()&?,.:'\"\- ]"
+            name_pattern = name_characters + r"*[A-Z]" + name_characters + r"*"
+            breaking_pattern = r"(?:\A *|\n {20,})" + name_pattern + r" *\n"
+            SinglePatternSplitter.__init__(self, breaking_pattern, name_pattern)
+
+        def get_sublevel_name(self, content_text):
+            """The runs of whitespace of a justified title (e.g. "1.  MIND AND
+            BODY" in the list of the ñanas) are folded to a single space."""
+            sublevel_name = SinglePatternSplitter.get_sublevel_name(self, content_text)
+            if sublevel_name is None:
+                return None
+            return re.sub(r"\s+", " ", sublevel_name.strip())
+
+    class lowest_level_to_paragraph_splitter(NameLessSinglePatternSplitter):
+        def __init__(self):
+            # A paragraph begins on a line indented by three spaces
+            breaking_pattern = r"\n   (?=\S)"
+            NameLessSinglePatternSplitter.__init__(self, breaking_pattern)
+
+    # Document / Chapter / SubChapter / Section / Paragraphs
+    level_names = ("Chapter", "SubChapter", "Section")
+    level_splitters = (chapter_splitter, sub_chapter_splitter, section_splitter)
+
+    @property
+    def total_page_number(self) -> int:
+        return 620
+
+    def __init__(self):
+        StructuralInfoBase.__init__(self)
+        self._sanitizer = Sanitizer(self)
+        # The original pdf document has a title that is depicted (as opposed to
+        # written in text) in the cover illustration and thus cannot be
+        # automatically extracted. It ends up in the headers of the pages.
+        self.book_title = "MASTERING THE CORE TEACHINGS OF THE BUDDHA"
+
+        self._pages_info = {}
+        # The cover, the title page, the copyright, the dedication and the
+        # Contents (whose dotted leaders are no text of the book)
+        for page_number in range(0, 12):
+            self._pages_info[page_number] = {"drop_page": True}
+        # The Preface and the Foreword do not belong to a Part: they belong to
+        # a chapter that has no counterpart in the book.
+        self._pages_info[12] = {
+            "type": "chapter",
+            "chapter_info": {"name": "Preface and Foreword"},
+        }
+        for page_number, part_name in self.PART_NAMES.items():
+            self._pages_info[page_number] = {
+                "type": "chapter",
+                "chapter_info": {"name": part_name},
+            }
+        # The blank pages
+        for page_number in (23, 25, 125, 165, 213, 215, 331, 333, 459, 597):
+            self._pages_info[page_number] = {"drop_page": True}
+        # The Index (that is of no use out of the paper book)
+        for page_number in range(598, self.LAST_PAGE_NUMBER_INDEX + 1):
+            self._pages_info[page_number] = {"drop_page": True}
+
+    @property
+    def pages_info(self) -> dict:
+        return self._pages_info
+
+    ##### Page numbers and headers
+
+    def convert_to_logical_page_number(self, page_number):
+        if page_number == 0:
+            return "Cover"
+        # The pages before the first Part use a roman numbering
+        if page_number < self.FIRST_ARABIC_PAGE_NUMBER_INDEX:
+            return roman.toRoman(page_number + 1).lower()
+        return str(page_number - self.FIRST_ARABIC_PAGE_NUMBER_INDEX + 1)
+
+    def _is_left_hand_page(self, page_number):
+        """Left hand pages (verso) bear an even number, whatever the numbering."""
+        if page_number < self.FIRST_ARABIC_PAGE_NUMBER_INDEX:
+            return (page_number + 1) % 2 == 0
+        return (page_number - self.FIRST_ARABIC_PAGE_NUMBER_INDEX + 1) % 2 == 0
+
+    def page_opens_a_chapter_of_the_book(self, extracted_page):
+        return re.match(self.CHAPTER_OPENING_PATTERN, extracted_page.text) is not None
+
+    def get_page_header(self, extracted_page):
+        """The running header of the pages, as a regular expression:
+        - a left hand page bears its page number followed by the title of the
+          book (by the title of the Preface, the Foreword or the Index within
+          those),
+        - a right hand page bears the title of its chapter (that the running
+          header does not repeat as the title of the book does) followed by
+          its page number.
+        The pages that open a chapter of the book have no header (their page
+        number is printed at the bottom), and neither have the pages of the
+        title of the Parts.
+        """
+        page_number = extracted_page.page_number
+        if page_number < 0 or page_number > self.LAST_PAGE_NUMBER_INDEX:
+            raise ConverterError(
+                f"Page number {page_number} is outside of book page numeration."
+            )
+        if page_number in self.HEADLESS_PAGE_NUMBERS:
+            return ""
+        if self.page_opens_a_chapter_of_the_book(extracted_page):
+            return ""
+        logical_page_number = self.convert_to_logical_page_number(page_number)
+        if self._is_left_hand_page(page_number):
+            return logical_page_number + r"\s+[A-Z][A-Z ]+"
+        return r'[A-Z"\u201c][^a-z\n]*(?: ?[a-z])?\s+' + logical_page_number
+
+    def sanitize_page_text(self, extracted_page):
+        self._sanitizer.sanitize_page_text(extracted_page)
