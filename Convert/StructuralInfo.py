@@ -14,6 +14,7 @@ from pdf_to_markdown import (
 )
 from BulletFoldsToAMarkdownDash import BulletFoldsToAMarkdownDash
 from Sanitizer import Sanitizer
+from TrackedTextTypo import TrackedTextTypo
 
 
 class StructuralInfo(StructuralInfoBase):
@@ -223,27 +224,104 @@ class StructuralInfo(StructuralInfoBase):
         # automatically extracted. It ends up in the headers of the pages.
         self.book_title = "MASTERING THE CORE TEACHINGS OF THE BUDDHA"
 
-        self._pages_info = {}
-        # The cover, the title page, the copyright, the dedication and the
-        # Contents (whose dotted leaders are no text of the book)
-        for page_number in range(0, 12):
-            self._pages_info[page_number] = {"drop_page": True}
-        # The Preface and the Foreword do not belong to a Part: they belong to
-        # a chapter that has no counterpart in the book.
-        self._pages_info[12] = {
-            "type": "chapter",
-            "chapter_info": {"name": "Preface and Foreword"},
+        # The pages are those of the pdf reader (counted from zero), in order.
+        self._pages_info = {
+            # The cover, the title page, the copyright, the dedication and the
+            # Contents (whose dotted leaders are no text of the book)
+            **{page_number: {"drop_page": True} for page_number in range(0, 12)},
+            # The Preface and the Foreword do not belong to a Part: they belong
+            # to a chapter that has no counterpart in the book.
+            12: {
+                "type": "chapter",
+                "chapter_info": {"name": "Preface and Foreword"},
+            },
+            # The blank pages
+            23: {"drop_page": True},
+            25: {"drop_page": True},
+            58: {
+                # Origin of the typos on the letter spaced lines (pages 58, 142,
+                # 143, 256, 309 and 433): the pdf justifies some lines by
+                # spreading the space between the glyphs (a kerning adjustment
+                # of -92 after each glyph, where the words of a regular line use
+                # -26). The layout extraction of pypdf, which the converter
+                # relies on, then writes
+                #     Yo u   w i l l   fi n d   t h e m   i n   t h e   w r i t i n g s
+                # where the plain extraction reads "You will find them in the
+                # writings". A scan of the 620 pages (the layout lines whose
+                # words are not words of the plain extraction of the page) found
+                # six such lines: TrackedTextTypo puts back the plain text of the
+                # line.
+                "typo_and_fix": TrackedTextTypo.typo_and_fix(
+                    "Teachings of a Buddhist Monk"
+                ),
+            },
+            125: {"drop_page": True},
+            142: {  # Letter spaced line, see page 58
+                "typo_and_fix": TrackedTextTypo.typo_and_fix(
+                    "You will find them in the writings of St. John of the Cross"
+                ),
+            },
+            143: {  # Letter spaced line, see page 58
+                "typo_and_fix": TrackedTextTypo.typo_and_fix(
+                    "You will find them in all the branches of Buddhism."
+                ),
+            },
+            165: {"drop_page": True},
+            213: {"drop_page": True},
+            215: {"drop_page": True},
+            217: {
+                # Origin of the typos on a possessive or a final letter (pages
+                # 217, 385, 392 and 561): the apostrophe (or the last letter) is
+                # a text run apart that the layout extraction sets far from its
+                # word, hence the white space in "Kornfield   ’s". The
+                # typographic quotes are already folded to ASCII when the typos
+                # are fixed: the typos are thus declared with the folded
+                # characters.
+                "typo_and_fix": {"typo": "Kornfield\\s+'s", "fix": "Kornfield's"},
+            },
+            256: {  # Letter spaced line, see page 58
+                "typo_and_fix": TrackedTextTypo.typo_and_fix(
+                    "To get through the Dark Night on your own power and to get to "
+                    "Equanimity"
+                ),
+            },
+            309: {  # Letter spaced line, see page 58
+                "typo_and_fix": TrackedTextTypo.typo_and_fix(
+                    "You have my sympathy. The x-axis is the jhanas and subjhanas,"
+                ),
+            },
+            331: {"drop_page": True},
+            333: {"drop_page": True},
+            385: {  # Detached possessive, see page 217
+                "typo_and_fix": {"typo": "Wallace\\s+'s", "fix": "Wallace's"},
+            },
+            392: {  # Detached possessive, see page 217
+                "typo_and_fix": {"typo": "Sufism\\s+'s", "fix": "Sufism's"},
+            },
+            433: {  # Letter spaced line, see page 58
+                "typo_and_fix": TrackedTextTypo.typo_and_fix(
+                    "We are currently experiencing a lay dharma renaissance, a "
+                    "time of proliferation of dharma"
+                ),
+            },
+            459: {"drop_page": True},
+            561: {  # Detached last letter, see page 217
+                "typo_and_fix": {"typo": 'disbelie\\s+f"', "fix": 'disbelief"'},
+            },
+            597: {"drop_page": True},
+            # Starting from 598 we are in the Index section that is integrally
+            # dropped (refer below to "_dropped_sections")
         }
-        # The blank pages
-        for page_number in (23, 25, 125, 165, 213, 215, 331, 333, 459, 597):
-            self._pages_info[page_number] = {"drop_page": True}
         # The Index (that is of no use out of the paper book)
-        for page_number in range(598, self.LAST_PAGE_NUMBER_INDEX + 1):
-            self._pages_info[page_number] = {"drop_page": True}
+        self._dropped_sections = ["Index"]
 
     @property
     def pages_info(self) -> dict:
         return self._pages_info
+
+    @property
+    def dropped_sections(self) -> list[str]:
+        return self._dropped_sections
 
     ##### Page numbers and headers
 
