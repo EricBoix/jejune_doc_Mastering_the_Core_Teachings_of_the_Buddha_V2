@@ -110,36 +110,49 @@ class StructuralInfo(StructuralInfoBase):
     TITLE_FOOTNOTE_REFERENCE = re.compile(r"\s*[a-z]\Z")
     CHAPTER_NUMBER = re.compile(r"\A[0-9]+\.\s*")
 
-    # The names of the Parts, by the index of the pdf page that holds their title
-    PART_NAMES = {
-        24: "Part I: The Fundamentals",
-        124: "Part II: Light and Shadows",
-        164: "Part III: The Shamatha Jhanas",
-        214: "Part IV: Insight",
-        332: "Part V: Awakening",
-        458: "Part VI: My Spiritual Quest",
-    }
-
     class chapter_splitter(ChapterSplitter):
         """Chapter splitter for the Parts of the book.
 
-        The Parts are all declared in pages_info (type == "chapter"): no regular
-        expression is ever to match. The page of the title of a Part holds
-        nothing but that title, that is dropped.
+        The page of the title of a Part holds nothing but that title, e.g.
+            PART I
+
+            THE FUNDAMENTALS
+        The Part is told by that text: its name is built from it ("Part I: The
+        Fundamentals") and the text of the page is dropped. The Preface and the
+        Foreword, that have no such page, are declared in pages_info.
         """
+
+        PART_PATTERN = re.compile(r"\APART ([IVX]+)\s+([A-Z][A-Z ]*[A-Z])\s*\Z")
+        # The words of the title of a Part that are not capitalized (str.title
+        # would capitalize them: "Light And Shadows").
+        LOWERCASE_WORDS = frozenset({"and"})
 
         def __init__(self, structural_info):
             never_matching_regex = r"(?!)"
             ChapterSplitter.__init__(
                 self,
                 structural_info,
-                never_matching_regex,
+                self.PART_PATTERN.pattern,
                 never_matching_regex,
                 0,
             )
 
+        def get_chapter_name(self, extracted_page) -> str | None:
+            if self.structural_info._holds_new_chapter(extracted_page.page_number):
+                return ChapterSplitter.get_chapter_name(self, extracted_page)
+            part = self.PART_PATTERN.search(extracted_page.text)
+            title = " ".join(
+                (
+                    word.lower()
+                    if word.lower() in self.LOWERCASE_WORDS
+                    else word.capitalize()
+                )
+                for word in part.group(2).split(" ")
+            )
+            return f"Part {part.group(1)}: {title}"
+
         def extract_chapter_name(self, extracted_page, chapter_name) -> None:
-            if chapter_name in StructuralInfo.PART_NAMES.values():
+            if self.PART_PATTERN.search(extracted_page.text):
                 extracted_page.text = ""
 
     class sub_chapter_splitter(SinglePatternSplitter):
@@ -216,11 +229,6 @@ class StructuralInfo(StructuralInfoBase):
             "type": "chapter",
             "chapter_info": {"name": "Preface and Foreword"},
         }
-        for page_number, part_name in self.PART_NAMES.items():
-            self._pages_info[page_number] = {
-                "type": "chapter",
-                "chapter_info": {"name": part_name},
-            }
         # The blank pages
         for page_number in (23, 25, 125, 165, 213, 215, 331, 333, 459, 597):
             self._pages_info[page_number] = {"drop_page": True}

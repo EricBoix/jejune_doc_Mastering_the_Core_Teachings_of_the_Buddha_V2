@@ -50,13 +50,13 @@ and `--maximum_line_length 0` disables the breaking of lines.
 
 | Level of the converter | Element of the book | Where to find it in the pdf |
 | --- | --- | --- |
-| Chapter | A Part (`PART I` / `THE FUNDAMENTALS`) | Alone on its page, declared in `pages_info` (see `StructuralInfo.PART_NAMES`) |
+| Chapter | A Part (`PART I` / `THE FUNDAMENTALS`) | Alone on its page (`PART I` / `THE FUNDAMENTALS`), told by its text (`StructuralInfo.chapter_splitter.PART_PATTERN`): the name is `Part I: The Fundamentals` |
 | SubChapter | A chapter (`5. THE THREE CHARACTERISTICS`), the Preface and the Foreword | Centered title followed by three blank lines (`CHAPTER_OPENING_PATTERN`). The number of the chapter is dropped because it runs over the Parts |
 | Section | A heading within a chapter (`IMPERMANENCE`) | Centered line in capitals (`section_splitter`). The numbers of the ñanas (`6. FEAR`) are kept |
 
 The Preface and the Foreword stand before the first Part: they belong to a
-Chapter that has no counterpart in the book (`Preface and Foreword (ghost
-chapter)`). The Index is dropped (pages 598 and following of the pdf).
+Chapter that has no counterpart in the book (`Preface and Foreword`, the one
+chapter declared in `pages_info`). The Index is dropped (pages 598 and following of the pdf).
 
 The Contents of the book (pages 6 to 11 of the pdf) lists the 200 titles of the
 chapters and of the sections that the conversion finds: it is what to compare

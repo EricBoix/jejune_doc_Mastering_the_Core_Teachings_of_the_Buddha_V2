@@ -54,7 +54,7 @@ class TestStructure:
     def test_the_book_has_six_parts_and_the_ghost_chapter(self, converted_markdown):
         parts = headings_of_level(converted_markdown, 2)
         assert len(parts) == 7
-        assert parts[0] == "Preface and Foreword (ghost chapter)"
+        assert parts[0] == "Preface and Foreword"
         assert parts[1] == "Part I: The Fundamentals"
         assert parts[-1] == "Part VI: My Spiritual Quest"
 
@@ -89,6 +89,52 @@ class TestStructure:
 
     def test_no_footnote_body_remains(self, converted_markdown):
         assert "The Antidote: Happiness for People" not in converted_markdown
+
+
+class TestChapterSplitter:
+    structural_info = StructuralInfo()
+
+    def test_the_title_page_of_a_part_opens_a_chapter_named_after_its_text(self):
+        splitter = self.structural_info.chapter_splitter(self.structural_info)
+        extracted_page = FakeExtractedPage(214, "PART IV\n\nINSIGHT")
+        assert splitter.holds_new_chapter(extracted_page)
+        assert splitter.get_chapter_name(extracted_page) == "Part IV: Insight"
+
+    def test_the_small_words_of_the_title_of_a_part_are_not_capitalized(self):
+        splitter = self.structural_info.chapter_splitter(self.structural_info)
+        extracted_page = FakeExtractedPage(124, "PART II\n\nLIGHT AND SHADOWS")
+        assert splitter.get_chapter_name(extracted_page) == (
+            "Part II: Light and Shadows"
+        )
+
+    def test_the_text_of_the_title_page_of_a_part_is_dropped(self):
+        splitter = self.structural_info.chapter_splitter(self.structural_info)
+        extracted_page = FakeExtractedPage(458, "PART VI\n\nMY SPIRITUAL QUEST")
+        splitter.extract_chapter_name(extracted_page, "Part VI: My Spiritual Quest")
+        assert extracted_page.text == ""
+
+    def test_a_page_that_starts_with_part_followed_by_prose_opens_no_chapter(self):
+        splitter = self.structural_info.chapter_splitter(self.structural_info)
+        extracted_page = FakeExtractedPage(
+            30, "PART of the path is to see that the mind\nis not a thing."
+        )
+        assert not splitter.holds_new_chapter(extracted_page)
+
+    def test_the_preface_and_the_foreword_remain_declared(self):
+        splitter = self.structural_info.chapter_splitter(self.structural_info)
+        extracted_page = FakeExtractedPage(12, "PREFACE TO THE SECOND EDITION")
+        assert splitter.holds_new_chapter(extracted_page)
+        assert splitter.get_chapter_name(extracted_page) == "Preface and Foreword"
+
+    def test_the_six_parts_are_named_after_their_title_page(self, converted_markdown):
+        assert headings_of_level(converted_markdown, 2)[1:] == [
+            "Part I: The Fundamentals",
+            "Part II: Light and Shadows",
+            "Part III: The Shamatha Jhanas",
+            "Part IV: Insight",
+            "Part V: Awakening",
+            "Part VI: My Spiritual Quest",
+        ]
 
 
 class TestBullets:
@@ -126,7 +172,14 @@ class TestBullets:
     def test_the_meditation_schedule_is_a_list_that_ends_with_its_last_slot(
         self, converted_markdown
     ):
-        assert "\n- 10:30 p.m. Recline\n\nReminders:" in converted_markdown
+        # The page marker (debug comments, see PDF_TO_MARKDOWN_DEBUG_COMMENTS)
+        # stands between the last slot and the paragraph that follows it
+        # when it is enabled.
+        assert re.search(
+            r"\n- 10:30 p.m. Recline\n\n(?:<!-- page reader=93 pdf=117 -->\n\n)?"
+            r"Reminders:",
+            converted_markdown,
+        )
 
     def test_no_bullet_remains_in_the_markdown(self, converted_markdown):
         assert "•" not in converted_markdown
