@@ -6,6 +6,7 @@ from pdf_to_markdown import (
     ChapterSplitter,
     ConverterError,
     ImplicitListDeclaration,
+    ImplicitListMarkerBasedDeclaration,
     NameLessSinglePatternSplitter,
     PublicationInfo,
     SinglePatternSplitter,
@@ -58,31 +59,35 @@ class StructuralInfo(StructuralInfoBase):
     # its lists are folded to the dash of a markdown list item.
     book_rules = (BulletFoldsToAMarkdownDash(),)
 
-    # The items of the lists of the book start with a bullet (folded to a dash
-    # by the rule above) or with a number followed by a parenthesis ("1) ").
-    list_item_marker_patterns = (r"- ", r"\d+\) ")
-
     @property
     def implicit_list_declarations(self):
-        """The lists of the book whose items bear no marker, from the first to
-        the last of their items (the pages are those of pages_info)."""
+        """The lists of the book: the items that start with a marker, and the
+        lists whose items bear no marker, from the first to the last of their
+        items (the pages are those of pages_info)."""
         return [
+            # The items of the lists of the book start with a bullet (folded to a
+            # dash by the rule above) or with a number followed by a parenthesis
+            # ("1) ").
+            ImplicitListMarkerBasedDeclaration(
+                warning_message="Bulleted and numbered lists",
+                marker_patterns=(r"- ", r"\d+\) "),
+            ),
             # The abilities of the character sheet of the training in morality:
             # single lines, indented like the first line of a paragraph.
             ImplicitListDeclaration(
-                "Morality character sheet",
+                warning_message="Morality character sheet",
                 start_page_number=34,
-                start_text="Kindness toward ourselves",
+                first_item_start="Kindness toward ourselves",
                 end_page_number=35,
-                end_text="Etc.",
+                last_item_start="Etc.",
             ),
             # The sample schedule of a retreat day: one line per time slot.
             ImplicitListDeclaration(
-                "Meditation Schedule",
+                warning_message="Meditation Schedule",
                 start_page_number=115,
-                start_text="4:30 a.m. Awaken",
+                first_item_start="4:30 a.m. Awaken",
                 end_page_number=115,
-                end_text="10:30 p.m. Recline",
+                last_item_start="10:30 p.m. Recline",
             ),
         ]
 

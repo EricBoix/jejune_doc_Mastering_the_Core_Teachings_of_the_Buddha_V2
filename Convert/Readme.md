@@ -91,14 +91,14 @@ the headings of `output.md` with.
   hyphen that starts a line of text is not told apart from a folded bullet.
 - The lists are written as tight markdown lists (no blank line between two
   items, a page marker standing between two items is indented inside the
-  list). An item is a paragraph that starts with one of
-  `StructuralInfo.list_item_marker_patterns` (`- `, and `1) ` numbered with a
-  parenthesis), or that lies within the span of a list declared in
-  `StructuralInfo.implicit_list_declarations`: the lines that the book sets
-  without any marker (the character sheet of the training in morality, page 34
-  of the pdf, and the Meditation Schedule, page 115) are declared from their
-  first to their last item, by page number and beginning of text. See
-  `docs/implicit_lists.md` of `pdf-to-markdown`.
+  list). The lists are declared in `StructuralInfo.implicit_list_declarations`.
+  An item is a paragraph that starts with one of the markers of the
+  `ImplicitListMarkerBasedDeclaration` (`- `, and `1) ` numbered with a
+  parenthesis), or that lies within the span of an `ImplicitListDeclaration`:
+  the lines that the book sets without any marker (the character sheet of the
+  training in morality, page 34 of the pdf, and the Meditation Schedule, page
+  115) are declared from their first to their last item, by page number and
+  beginning of text. See `docs/implicit_lists.md` of `pdf-to-markdown`.
 - The table of the ñanas and their jhanas (end of page 216 and beginning of
   page 217 of the pdf) is not declared as a table yet and is thus flattened in
   a paragraph.
