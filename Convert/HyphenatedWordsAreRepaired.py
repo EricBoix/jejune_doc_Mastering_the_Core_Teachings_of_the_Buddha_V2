@@ -6,10 +6,10 @@ from nltk.corpus import wordnet
 
 from pdf_to_markdown import ConverterError, Paragraph
 from pdf_to_markdown.DiagnosticsReporter import DiagnosticsReporter
-from pdf_to_markdown.typo_rules import TypoRule
+from pdf_to_markdown.typo_rules import TypoRuleForDocument
 
 
-class HyphenatedWordsAreRepaired(TypoRule):
+class HyphenatedWordsAreRepaired(TypoRuleForDocument):
     """The words that the typesetter cut with a hyphen at the end of a printed
     line are repaired in the text of the paragraphs.
 
@@ -53,7 +53,8 @@ class HyphenatedWordsAreRepaired(TypoRule):
          reported, and so are the declared words that no cut word of the text
          calls for (a stale declaration).
     - **Code:** `HyphenatedWordsAreRepaired.repair`, asked by
-      `Converter.build_document` once the paragraphs are final (the paragraphs
+      `HyphenatedWordsAreRepaired.apply_to_document`, which pdf-to-markdown calls
+      (see `TypoRuleForDocument`) once the paragraphs are final (the paragraphs
       spreading over two pages merged: the vocabulary of the whole book is the
       evidence of the decisions 3 and 4).
     - **Trap:** a compound whose second half is met nowhere else and is no word
@@ -123,6 +124,9 @@ class HyphenatedWordsAreRepaired(TypoRule):
             compound.lower() for compound in compounds_awaiting_decision
         )
         self._english_dictionary = english_dictionary
+
+    def apply_to_document(self, document, diagnostics) -> None:
+        self.repair(document, diagnostics)
 
     def repair(
         self, document, diagnostics: DiagnosticsReporter | None = None

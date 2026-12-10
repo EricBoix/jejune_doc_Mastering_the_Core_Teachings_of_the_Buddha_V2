@@ -224,7 +224,7 @@ class StructuralInfo(StructuralInfoBase):
             )
 
         def get_chapter_name(self, extracted_page) -> str | None:
-            if self.structural_info._holds_new_chapter(extracted_page.page_number):
+            if self.structural_info.holds_new_chapter(extracted_page.page_number):
                 return ChapterSplitter.get_chapter_name(self, extracted_page)
             part = self.PART_PATTERN.search(extracted_page.text)
             title = " ".join(

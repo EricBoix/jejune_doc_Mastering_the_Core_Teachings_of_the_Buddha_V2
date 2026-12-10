@@ -121,7 +121,8 @@ the headings of `output.md` with.
   suspended hyphens (`short- and long-term`) are left as they are. The class
   holds no word of the book: its documentation lists the decisions, the boundary
   and the traps, as the rules of `pdf-to-markdown` are documented. It is asked
-  by `Converter.build_document` (`rule_if_holds`) and does not depend on the rest
+  by `DocumentBuilder.build_document` of `pdf-to-markdown` once the document is
+  built (it is a `TypoRuleForDocument`) and does not depend on the rest
   of this repository, so that it can move to `pdf-to-markdown` as a rule of the
   package when another hyphenated book needs it.
 - The English dictionary of that rule is the WordNet corpus of NLTK, that is a
