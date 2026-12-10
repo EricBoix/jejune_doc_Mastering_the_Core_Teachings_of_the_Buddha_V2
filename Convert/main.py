@@ -9,9 +9,9 @@ from Converter import Converter
 from StructuralInfo import StructuralInfo
 from pdf_to_markdown import (
     PrintDocument,
-    print_document_raw_pages,
-    print_rule_recommendation,
-    print_rules,
+    PrintRawPages,
+    RuleListing,
+    RuleRecommendation,
 )
 from markdown_pdf import MarkdownPdf, Section
 
@@ -107,7 +107,7 @@ def convert(maximum_line_length=None, rule_slug=None):
     )
 
     if DEBUG:
-        print_document_raw_pages(pdf_filename)
+        PrintRawPages(pdf_filename).pages()
 
     converter = Converter(
         pdf_filename=pdf_filename,
@@ -118,7 +118,7 @@ def convert(maximum_line_length=None, rule_slug=None):
     document = converter.get_document()
     if rule_slug is not None:
         # Nothing is written: the evidence about the rule is all that is asked for
-        print_rule_recommendation(converter, rule_slug)
+        print(RuleRecommendation.of_converter(converter).to_json(rule_slug))
         return
 
     # Generate the markdown file
@@ -145,7 +145,7 @@ if __name__ == "__main__":
     signal.signal(signal.SIGPIPE, signal.SIG_DFL)
     args = parse_arguments()
     if args.rules:
-        print_rules(StructuralInfo())
+        print(RuleListing(StructuralInfo()).to_json())
         sys.exit(0)
     if args.rule_recommendation:
         convert(args.maximum_line_length, rule_slug=args.rule_recommendation)
