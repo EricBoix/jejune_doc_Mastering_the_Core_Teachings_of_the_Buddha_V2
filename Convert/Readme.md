@@ -104,7 +104,29 @@ the headings of `output.md` with.
   a paragraph.
 - The pages holding rotated text (diagram labels) are reported with
   `Rotated text discovered. Output will be incomplete.`
-- The line-ending hyphens remain in the text (`discuss- ing`): nothing tells
-  the hyphen added by the typesetter from the hyphen of a compound word.
+- The line-ending hyphens (`discuss- ing`): nothing in the pdf tells the hyphen
+  added by the typesetter from the hyphen of a compound word. The book rule
+  `HyphenatedWordsAreRepaired` (`HyphenatedWordsAreRepaired.py`, brought by
+  `StructuralInfo.book_rules`, the only class to import for it) repairs them:
+  from the vocabulary of the book (`discussing` is joined because the book uses
+  it elsewhere, `cross- pollination` would be kept as `cross-pollination` if the
+  compound were met elsewhere), then from the English dictionary (its spelling is
+  taken: `short- sighted` becomes `shortsighted`, `encyclo- pedia` becomes
+  `encyclopedia` because `pedia` is no word). When nothing settles a word it is
+  an orphan of the rules: the hyphen is kept (`hyper- excited` becomes
+  `hyper-excited`) and the word is to be listed in the argument
+  `compounds_awaiting_decision` of the rule, for the doc-steward to move to
+  `words_to_join` or to `compounds_to_keep` (the orphans that nobody lists are
+  reported with `--warnings`, and so are the stale declared words). The
+  suspended hyphens (`short- and long-term`) are left as they are. The class
+  holds no word of the book: its documentation lists the decisions, the boundary
+  and the traps, as the rules of `pdf-to-markdown` are documented. It is asked
+  by `Converter.build_document` (`rule_if_holds`) and does not depend on the rest
+  of this repository, so that it can move to `pdf-to-markdown` as a rule of the
+  package when another hyphenated book needs it.
+- The English dictionary of that rule is the WordNet corpus of NLTK, that is a
+  resource and not a part of the package: as `pdf-to-markdown` does for its
+  sentence tokenizer (`punkt_tab`), it is downloaded once, at the first
+  conversion, when it is missing (the conversion then needs the network once).
 - The small capitals of the titles lose their spaces in some text extractions
   (`FAITHAND WISDOM`): the layout text used here keeps them.

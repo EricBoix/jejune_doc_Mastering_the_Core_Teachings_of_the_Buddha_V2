@@ -13,6 +13,7 @@ from pdf_to_markdown import (
     StructuralInfoBase,
 )
 from BulletFoldsToAMarkdownDash import BulletFoldsToAMarkdownDash
+from HyphenatedWordsAreRepaired import HyphenatedWordsAreRepaired
 from Sanitizer import Sanitizer
 from TrackedTextTypo import TrackedTextTypo
 
@@ -52,13 +53,92 @@ class StructuralInfo(StructuralInfoBase):
             "SmileyGlyphsFoldToAnEmoticon",
             "RunningHeaderIsRemovedByPattern",
             "BulletFoldsToAMarkdownDash",
+            "HyphenatedWordsAreRepaired",
         }
     )
 
     # The typographic rules that this book brings (see pdf-to-markdown,
     # docs/rules_configurable.md, "Rules that a book brings"): the bullets of
-    # its lists are folded to the dash of a markdown list item.
-    book_rules = (BulletFoldsToAMarkdownDash(),)
+    # its lists are folded to the dash of a markdown list item, and the words
+    # that the typesetter cut with a hyphen at the end of a line are repaired.
+    book_rules = (
+        BulletFoldsToAMarkdownDash(),
+        # The decisions of the doc-steward who builds the converter, for the
+        # words that the rules get wrong or cannot settle (lowercase, as they
+        # must end up in the text).
+        HyphenatedWordsAreRepaired(
+            # The words to join: the hyphen is the typesetter's ("worrying").
+            words_to_join=frozenset(
+                {
+                    # Standing just after Mahayanists
+                    "vajrayanists",
+                }
+            ),
+            # The compounds to keep: the hyphen is the author's
+            # ("cross-pollination").
+            compounds_to_keep=frozenset(),
+            # The compounds awaiting a decision: the rules found no evidence in
+            # the book nor in the dictionary and keep the hyphen. To be moved by
+            # the doc-steward to one of the two lists above, as the joined word
+            # or as the compound. (A word cut in a chain of hyphens appears by
+            # its last pair: "is-new" stands for each-one-is-new-ness,
+            # "to-moment" for moment-to-moment, "so-close" for oh-so-close,
+            # "plus-seven" for ten-plus-ten-plus-seven-day.)
+            compounds_awaiting_decision=frozenset(
+                {
+                    "cross-pollination",
+                    "dead-end",
+                    "dharma-theory",
+                    "finger-snaps",
+                    "four-dimensional",
+                    "heart-related",
+                    "hyper-excited",
+                    "hyper-specified",
+                    "is-new",
+                    "less-developed",
+                    "light-sabers",
+                    "literal-minded",
+                    "long-dead",
+                    "mahasi-style",
+                    "mantra-like",
+                    "micro-psychotic",
+                    "million-dollar",
+                    "myth-heavy",
+                    "nineteenth-century",
+                    "non-affiliated",
+                    "non-theravada",
+                    "non-vegetarian",
+                    "out-there",
+                    "peer-review",
+                    "performance-test",
+                    "player-like",
+                    "plus-seven",
+                    "population-based",
+                    "power-hungry",
+                    "power-tripping",
+                    "powers-fueled",
+                    "self-hypnosis",
+                    "self-influenced",
+                    "sensation-based",
+                    "seventy-five",
+                    "slow-building",
+                    "so-close",
+                    "space-phenomena",
+                    "tag-line",
+                    "teacher-student",
+                    "technique-specific",
+                    "thought-made",
+                    "to-moment",
+                    "ultra-powerful",
+                    "ultra-rapid",
+                    "vantage-less",
+                    "well-prepared",
+                    "while-awake",
+                    "world-changing",
+                }
+            ),
+        ),
+    )
 
     @property
     def implicit_list_declarations(self):
