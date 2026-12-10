@@ -25,7 +25,8 @@
     "cSpell.maxNumberOfProblems": 500,
     "cSpell.ignorePaths": [
         "uv.lock",
-        "StructuralInfo.py"
+        "StructuralInfo.py",
+        "HyphenatedWordsAreRepaired.py"
     ],
     "[markdown]": {
         "editor.wordWrap": "bounded",
