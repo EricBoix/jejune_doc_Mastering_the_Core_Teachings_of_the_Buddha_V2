@@ -65,12 +65,15 @@ strobing
 ### Ad-hoc/coinages/jargon/lingo/specific (almost) terms
 choiceless
 dudettes
+encyclo
+FAITHAND
 MCTB
 NLTK
 pathologize
 pedia
 platformdirs
 punkt_tab
+pypdf
 pytest
 PYTHONPATH
 rockin

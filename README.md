@@ -1,5 +1,13 @@
 # jejune_doc_Mastering_the_Core_Teachings_of_the_Buddha_V2
 
+<!-- omit from toc -->
+
+## Table of contents<!-- omit from toc -->
+
+- [jejune\_doc\_Mastering\_the\_Core\_Teachings\_of\_the\_Buddha\_V2](#jejune_doc_mastering_the_core_teachings_of_the_buddha_v2)
+  - [The source](#the-source)
+    - [Setting up jejune\_cli context](#setting-up-jejune_cli-context)
+
 ## The source
 
 According to the [Integrated Daniel](https://www.integrateddaniel.info/book) the book
