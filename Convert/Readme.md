@@ -80,7 +80,8 @@ the headings of `output.md` with.
 - The first letter of a chapter is a drop cap: in the layout text it is the
   first character of the second line of the text, the first line missing it
   (`f you have not yet read` then `I often been called`). It is put back by
-  `Sanitizer._repair_drop_cap`.
+  the rule `IlluminatedLettering` of pdf-to-markdown (see its docs), for the
+  pages listed in `StructuralInfo.ILLUMINATED_PAGE_NUMBERS`.
 - The footnotes, set at the bottom of the pages, are dropped (`Sanitizer`):
   they would otherwise end up glued within the sentence cut by the page break.
   The references to the footnotes remain, as digits that end a word.

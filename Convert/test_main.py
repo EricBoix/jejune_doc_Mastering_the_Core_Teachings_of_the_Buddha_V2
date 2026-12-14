@@ -241,27 +241,6 @@ class TestSanitizer:
         self.sanitizer.sanitize_page_text(extracted_page)
         return extracted_page.text
 
-    def test_drop_cap_that_is_a_letter_goes_back_to_the_first_word(self):
-        text = (
-            "5. THE THREE CHARACTERISTICS\n\n\n\n"
-            "     he three characteristics of impermanence are so central to\n"
-            "Tthe Buddha's teachings that it is almost inconceivable how\n"
-            "little attention\n"
-        )
-        sanitized = self.sanitize(44, text)
-        assert "     The three characteristics of impermanence" in sanitized
-        assert "\nthe Buddha's teachings" in sanitized
-
-    def test_drop_cap_that_is_a_word_goes_back_to_the_first_word(self):
-        text = (
-            "1. INTRODUCTION\n\n\n\n"
-            "   f you have not yet read the Foreword and Warning, please\n"
-            "I often been called a path\n"
-        )
-        sanitized = self.sanitize(26, text)
-        assert "   If you have not yet read" in sanitized
-        assert "\noften been called a path" in sanitized
-
     def test_chapter_without_drop_cap_is_left_as_is(self):
         text = (
             "PREFACE TO THE SECOND EDITION\n\n\n\n"
@@ -299,3 +278,22 @@ class TestMaximumLineLengthOption:
 
         monkeypatch.setattr("sys.argv", ["main.py", "--maximum_line_length", "0"])
         assert main.parse_arguments().maximum_line_length == 0
+
+
+class TestIlluminations:
+    structural_info = StructuralInfo()
+
+    def test_the_book_holds_the_rule_IlluminatedLettering(self):
+        assert self.structural_info.rule_holds("IlluminatedLettering")
+
+    def test_the_chapter_opening_with_a_drop_cap_declares_an_illumination(self):
+        # 1. INTRODUCTION, whose first letter is the drop cap "I"
+        assert self.structural_info.page_info(26).illumination
+
+    def test_the_preface_that_has_no_drop_cap_declares_no_illumination(self):
+        assert not self.structural_info.page_info(12).illumination
+
+    def test_no_declared_illumination_comes_with_a_delimiter(self):
+        for page_number in StructuralInfo.ILLUMINATED_PAGE_NUMBERS:
+            page_info = self.structural_info.page_info(page_number)
+            assert page_info.illumination_delimiter is None

@@ -52,6 +52,7 @@ class StructuralInfo(StructuralInfoBase):
             "DiacriticsFoldToBaseLetters",
             "SmileyGlyphsFoldToAnEmoticon",
             "RunningHeaderIsRemovedByPattern",
+            "IlluminatedLettering",
             "BulletFoldsToAMarkdownDash",
             "HyphenatedWordsAreRepaired",
         }
@@ -182,6 +183,86 @@ class StructuralInfo(StructuralInfoBase):
     # page of the quotes that close the book (PDF page 596).
     HEADLESS_PAGE_NUMBERS = frozenset({596})
 
+    # The pages (of the pdf reader, counted from zero) that open a chapter of the
+    # book with an illumination, the first letter of the chapter being a drop cap
+    # (see the rule IlluminatedLettering). The first line of the text of such a
+    # page misses its first letter, that is the first character of the second
+    # line. The Preface and the Foreword, that start with a capital letter, and
+    # the chapters that have no drop cap, are not listed.
+    ILLUMINATED_PAGE_NUMBERS = (
+        26,
+        29,
+        36,
+        40,
+        44,
+        61,
+        66,
+        81,
+        88,
+        94,
+        99,
+        109,
+        111,
+        117,
+        119,
+        122,
+        126,
+        129,
+        133,
+        138,
+        145,
+        152,
+        157,
+        160,
+        166,
+        168,
+        179,
+        194,
+        204,
+        216,
+        282,
+        288,
+        296,
+        301,
+        317,
+        323,
+        334,
+        439,
+        443,
+        445,
+        454,
+        460,
+        464,
+        470,
+        472,
+        474,
+        478,
+        485,
+        487,
+        492,
+        494,
+        498,
+        501,
+        503,
+        512,
+        516,
+        519,
+        521,
+        524,
+        525,
+        528,
+        537,
+        540,
+        542,
+        547,
+        551,
+        554,
+        558,
+        575,
+        589,
+        595,
+    )
+
     # A page that opens a chapter of the book: its title, centered (the number
     # of the chapter is optional: Preface, Foreword) and followed by three blank
     # lines. Within the text of the page that was stripped of its leading
@@ -309,6 +390,11 @@ class StructuralInfo(StructuralInfoBase):
             # The cover, the title page, the copyright, the dedication and the
             # Contents (whose dotted leaders are no text of the book)
             **{page_number: {"drop_page": True} for page_number in range(0, 12)},
+            # The chapters that open with an illumination
+            **{
+                page_number: {"illumination": True}
+                for page_number in self.ILLUMINATED_PAGE_NUMBERS
+            },
             # The Preface and the Foreword do not belong to a Part: they belong
             # to a chapter that has no counterpart in the book.
             12: {
