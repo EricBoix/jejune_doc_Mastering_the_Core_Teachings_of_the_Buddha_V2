@@ -88,13 +88,13 @@ the headings of `output.md` with.
 - The items of the lists are marked by a bullet (`•`, U+2022). The book rule
   `BulletFoldsToAMarkdownDash` (`BulletFoldsToAMarkdownDash.py`, brought by
   `StructuralInfo.book_rules`) folds it to the dash of a markdown list item
-  (`- `) when the text of the pages is extracted. The folding is many-to-one: a
+  (`-`) when the text of the pages is extracted. The folding is many-to-one: a
   hyphen that starts a line of text is not told apart from a folded bullet.
 - The lists are written as tight markdown lists (no blank line between two
   items, a page marker standing between two items is indented inside the
   list). The lists are declared in `StructuralInfo.implicit_list_declarations`.
   An item is a paragraph that starts with one of the markers of the
-  `ImplicitListMarkerBasedDeclaration` (`- `, and `1) ` numbered with a
+  `ImplicitListMarkerBasedDeclaration` (`-`, and `1)` numbered with a
   parenthesis), or that lies within the span of an `ImplicitListDeclaration`:
   the lines that the book sets without any marker (the character sheet of the
   training in morality, page 34 of the pdf, and the Meditation Schedule, page
