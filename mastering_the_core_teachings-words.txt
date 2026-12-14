@@ -38,6 +38,7 @@ kundalini
 liberative
 meditators
 Metta
+ñanas
 vipassana
 
 ### General terms
@@ -65,9 +66,15 @@ strobing
 choiceless
 dudettes
 MCTB
-SEAMO
+NLTK
 pathologize
+pedia
+platformdirs
+punkt_tab
+pytest
+PYTHONPATH
 rockin
+SEAMO
 shootin'
 talkin'
 toplevel
