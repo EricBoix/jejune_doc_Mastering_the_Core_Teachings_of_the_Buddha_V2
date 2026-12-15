@@ -73,31 +73,36 @@ for whoever looks for the cause of a wrong or missing result.
   the first to the last item, by page number and beginning of text (see the
   lists in the section above).
 
-## Page 61
+## Pages 61, 157, 194 and 216
 
-- Symptom: the layout lines and the geometry lines do not align (the page opens
-  chapter 6, `6. THE FIVE SPIRITUAL FACULTIES`).
-- Cause: the footnotes at the bottom of the page, set in a tiny font.
-- Status: belief (steward, 2026-12-14).
-- Note: the footnotes are dropped by `Sanitizer` (see the whole book above).
-  That they are the cause of the misalignment is not known, and neither is why
-  the other pages with footnotes align.
+- Symptom: the layout lines and the geometry lines do not align. The pages
+  open chapters 6, 23, 28 and 30 (`6. THE FIVE SPIRITUAL FACULTIES`,
+  `23. RIGHT THOUGHT AND THE AUGEAN STABLES`, `28. THE FORMLESS REALMS`,
+  `30. THE PROGRESS OF INSIGHT`). On each page one layout line is unmatched,
+  for example `mindfulness.3` (page 61) or `…the fifth jhana,7 like a halfway
+  point…` (page 194).
+- Cause: a footnote reference mark (`3`, `3`, `7`, `1`) in the text. It is a
+  superscript of 5.8 points for a text of 10 points, set 3.3 points above the
+  baseline of its line: more than the fixed tolerance of 3 points, so the
+  grouping puts the mark on a line of its own, whereas the layout text keeps it
+  in the line. The same pages also fail with a tolerance tied to the font size,
+  because of the drop cap of the chapter opening (28.6 points): see the whole
+  book above. Two causes, one per tolerance rule.
+- Status: verified on the unmatched lines and the baselines of the measure
+  (2026-12-14, `pdf-to-markdown` at `4596aa6`). With a declared baseline
+  tolerance of 3 points, declared reference size 6 (the rounded 5.8), declared
+  raise of 4 points and declared initial size 29 (the rounded 28.6), the four
+  pages align, as do all the chapter openings (experiment of 2026-12-14: 603 of
+  608 pages align, the 5 others being pages 310 to 314).
+- Note: the footnotes themselves, at the bottom of the page, are dropped by
+  `Sanitizer` (see the whole book above) and are not the cause. This corrects
+  the first notes of this file (footnotes in a tiny font; reading order that
+  differs).
 
 ## Page 115
 
 - Peculiarity: the Meditation Schedule sets its lines without any marker. They
   are declared as an `ImplicitListDeclaration`, as the page 34 is.
-
-## Pages 157, 194 and 216
-
-- Symptom: the same as page 61. The pages open chapters 23, 28 and 30.
-- Cause: unknown. The earlier survey of the alignment says that the reading
-  order of the geometry differs from the layout order. A fixed tolerance of
-  3 points does not make them align, whereas it does for the 67 other chapter
-  openings that fail with a tolerance tied to the font size.
-- Status: belief (earlier survey, not checked on these pages).
-- Note: these pages hold a drop cap (rule `IlluminatedLettering`, see the whole
-  book above), which explains the other chapter openings but not these four.
 
 ## Pages 216 and 217
 
