@@ -5,6 +5,7 @@ import roman
 from pdf_to_markdown import (
     ChapterSplitter,
     ConverterError,
+    GeometryDeclaration,
     ImplicitListDeclaration,
     ImplicitListMarkerBasedDeclaration,
     NameLessSinglePatternSplitter,
@@ -53,9 +54,26 @@ class StructuralInfo(StructuralInfoBase):
             "SmileyGlyphsFoldToAnEmoticon",
             "RunningHeaderIsRemovedByPattern",
             "IlluminatedLettering",
+            "FootnoteMarkIsDropped",
             "BulletFoldsToAMarkdownDash",
             "HyphenatedWordsAreRepaired",
         }
+    )
+
+    # The geometry of the pages (see pdf-to-markdown, GeometryDeclaration and
+    # docs/design_exact_geometry.md), the sizes being the effective size in tenths
+    # of a point. The footnote references are digits set at 5.8 points (58), 3 or 4
+    # points above the baseline of their line (an offset of at most 5); the initial
+    # of a chapter is set at 28.6 points (286). The letters of 24 points on the
+    # title pages (pages 2 and 24) are no initials. The fragments of a line are
+    # told by their baselines: with 3 points 42 fragments lie exactly at the
+    # tolerance and 5 just beyond it, with 4 points 5 and 6, with 5 points 20 and
+    # 16 (docs/Layout_vs_position/geometry_candidate.py).
+    geometry = GeometryDeclaration(
+        baseline_tolerance=4,
+        raised_mark_sizes_in_tenths=frozenset({58}),
+        raised_mark_maximum_offset=5,
+        initial_sizes_in_tenths=frozenset({286}),
     )
 
     # The typographic rules that this book brings (see pdf-to-markdown,
