@@ -55,6 +55,7 @@ class StructuralInfo(StructuralInfoBase):
             "RunningHeaderIsRemovedByPattern",
             "IlluminatedLettering",
             "FootnoteMarkIsDropped",
+            "NonBreakingSpaceIsKept",
             "BulletFoldsToAMarkdownDash",
             "HyphenatedWordsAreRepaired",
         }
