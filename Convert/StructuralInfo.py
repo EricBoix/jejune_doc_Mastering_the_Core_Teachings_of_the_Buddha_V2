@@ -49,6 +49,7 @@ class StructuralInfo(StructuralInfoBase):
             "LayoutTextCarriesIndentationAndColumns",
             "BlockquoteRepeatingParagraphIsDropped",
             "NumberedItemStartingAPageIsNotAContinuation",
+            "IndentedTailStartsParagraph",
             "TableRowCutHasEmptyCellAndLowercaseStart",
             "DiacriticsFoldToBaseLetters",
             "SmileyGlyphsFoldToAnEmoticon",
@@ -70,8 +71,12 @@ class StructuralInfo(StructuralInfoBase):
     # told by their baselines: with 3 points 42 fragments lie exactly at the
     # tolerance and 5 just beyond it, with 4 points 5 and 6, with 5 points 20 and
     # 16 (docs/Layout_vs_position/geometry_candidate.py).
+    # A first line of a page that starts to the right of the line below it sticks
+    # out by 16 points or more (none of the pages measured lies between 0 and 16): 8
+    # lies in that gap (rule IndentedTailStartsParagraph).
     geometry = GeometryDeclaration(
         baseline_tolerance=4,
+        first_line_indent_in_points=8,
         raised_mark_sizes_in_tenths=frozenset({58}),
         raised_mark_maximum_offset=5,
         initial_sizes_in_tenths=frozenset({286}),

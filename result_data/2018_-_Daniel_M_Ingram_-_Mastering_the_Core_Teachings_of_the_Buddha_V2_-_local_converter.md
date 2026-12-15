@@ -155,9 +155,11 @@ If you have not yet read the Foreword and Warning, please do so now. The Buddhis
 To inspire a broader audience, I will use both spiritual and practical language when discussing some of the elements concerning the Buddhist path. My preference, however, is generally for the practical language. You could throw out many of the religious trappings of the Buddhist path and still have a set of basic practices that lead to the expected effects. You could also keep all the religious trappings, do the basic practices, and produce the same results, assuming of course that you had the extra time and resources necessary to do both. That said, sorting out which elements are disposable and which are vital for getting the experiment to work is not always straightforward.
 Some reformative movements can easily go too far when their proponents attempt to remove all elements that don't fit with their current cultural preferences, aesthetics, and biases. So, it will be for you, me, and our fellow practitioners and adventurers to help sort this out by our own practice.
 
-In this same pragmatic vein, there has arisen a global movement, inspired by numerous things and promoted by many people, now often referred to as the "Pragmatic Dharma" movement--which I hope one day will be called something more welcoming of those allergic to words such as dharma. This movement can be characterized as embracing a worldview that includes the following ideas: We can improve the way our minds function and the way they perceive and process reality, in numerous skillful ways.
+In this same pragmatic vein, there has arisen a global movement, inspired by numerous things and promoted by many people, now often referred to as the "Pragmatic Dharma" movement--which I hope one day will be called something more welcoming of those allergic to words such as dharma. This movement can be characterized as embracing a worldview that includes the following ideas:
 
 <!-- page reader=4 pdf=28 -->
+
+We can improve the way our minds function and the way they perceive and process reality, in numerous skillful ways.
 
 What works is key. Specifically: it doesn't matter at all where you draw useful things from if they are effective, meaning that they provide the specific benefits sought.
 
@@ -2947,9 +2949,11 @@ The ten corruptions of insight are:
 - exertion
 - assurance
 - equanimity
-- attachment To quote the great meditation master Sayadaw U Pandita's excellent book, On the Path to Freedom, "As for the practicing yogi, he will at once recognize the above as imperfections of insight not representing dhamma breakthrough and are only to be noted off, remembering the teacher's advice as to what is path and not path.
-  <!-- page reader=205 pdf=229 -->
-  Being disabled by the ten imperfections, he would not be capable of observing the triple characteristics in their true nature; but once freed from imperfections, he is able to do so."
+- attachment
+
+<!-- page reader=205 pdf=229 -->
+
+To quote the great meditation master Sayadaw U Pandita's excellent book, On the Path to Freedom, "As for the practicing yogi, he will at once recognize the above as imperfections of insight not representing dhamma breakthrough and are only to be noted off, remembering the teacher's advice as to what is path and not path. Being disabled by the ten imperfections, he would not be capable of observing the triple characteristics in their true nature; but once freed from imperfections, he is able to do so."
 
 In short, we might feel we are a very mighty meditator and that we should try to hold on to these qualities of experience forever; that is, we stop doing insight practices and instead solidify these pleasant qualities as concentration practice objects. Thus, the advice given about deconstructing and investigating the positive factors of the shamatha jhanas, particularly the second one, is also very helpful when trying to stay on the narrow path of the progress of insight, though in truth, and as noted before, basically everyone alternates to some degree from insight territory to concentration territory and back even if they are trying to stay to one side or the other; this is normal.
 
@@ -4204,9 +4208,11 @@ The degree to which we feel hot or cold in our bodies also varies by stages. Thi
 
 -4 Dissolution Re-Observation
 
--5 Ñana The degree to which we clearly perceive sensations at the center of our attention becomes more developed as we move up the early nanas, peaks at the A&P, drops suddenly as we shift into the third jhana and Dissolution, increases just a bit as the energy comes back in Fear and Disgust, plummets again in Re-observation, and increases in Equanimity, though not to the degree that it was present in the A&P, oddly enough.
+-5 Ñana
+
 <!-- page reader=289 pdf=313 -->
-5 4 Re-Observation 3 Fear Misery Disgust DfD Equanimity 2 1 C&E 3C A&P 0 Mind and Body 01 2345678910 11 12
+
+The degree to which we clearly perceive sensations at the center of our attention becomes more developed as we move up the early nanas, peaks at the A&P, drops suddenly as we shift into the third jhana and Dissolution, increases just a bit as the energy comes back in Fear and Disgust, plummets again in Re-observation, and increases in Equanimity, though not to the degree that it was present in the A&P, oddly enough. 5 4 Re-Observation 3 Fear Misery Disgust DfD Equanimity 2 1 C&E 3C A&P 0 Mind and Body 01 2345678910 11 12
 
 -1
 
@@ -4224,9 +4230,11 @@ The intensity of clarity regarding the periphery of attention, on the other hand
 
 -4 Dissolution
 
--5 Ñana The speed of our minds increases dramatically in the early stages of insight, peaks in the A&P, drops dramatically in Dissolution, ramps up again in Fear, drops back in Misery, peaks again in Re-observation but mostly around the periphery, and oddly is back to what feels like near-baseline in Equanimity, whose strengths are more integrative, accepting, and flowy than rapid-fire analysis.
+-5 Ñana
+
 <!-- page reader=290 pdf=314 -->
-5 4 Arising and Passing Away 3 3C 2 Cause and Effect Re-Observation 1 Fear 0 0 123456789DfD 10 11Equanimit12y
+
+The speed of our minds increases dramatically in the early stages of insight, peaks in the A&P, drops dramatically in Dissolution, ramps up again in Fear, drops back in Misery, peaks again in Re-observation but mostly around the periphery, and oddly is back to what feels like near-baseline in Equanimity, whose strengths are more integrative, accepting, and flowy than rapid-fire analysis. 5 4 Arising and Passing Away 3 3C 2 Cause and Effect Re-Observation 1 Fear 0 0 123456789DfD 10 11Equanimit12y
 
 -1
 
@@ -4238,10 +4246,12 @@ The intensity of clarity regarding the periphery of attention, on the other hand
 
 -5 Ñana
 
-Energetic phenomena, often referred to as kundalini phenomena, begin in Cause and Effect, peak in the A&P, drop off dramatically in Dissolution, may increase a bit in Fear, drop off for most of the Dark Night, may occur a bit in Re-observation, and are generally not happening in Equanimity. 5 4 Arising and Passing Away 3 2 Mind and Body Dissolution 1 Fear Equanimity 0 Cause and Effect 0 1 2 3 4 5 6 7 8 9 10 11 12 -1 -2 Misery -3 Disgust DfD -4 Three Characteristics Re-Observation -5 Ñana The degree of pain and pleasure (vedana) we generally experience in our bodies also varies by stages.
+Energetic phenomena, often referred to as kundalini phenomena, begin in Cause and Effect, peak in the A&P, drop off dramatically in Dissolution, may increase a bit in Fear, drop off for most of the Dark Night, may occur a bit in Re-observation, and are generally not happening in Equanimity. 5 4 Arising and Passing Away 3 2 Mind and Body Dissolution 1 Fear Equanimity 0 Cause and Effect 0 1 2 3 4 5 6 7 8 9 10 11 12 -1 -2 Misery -3 Disgust DfD -4 Three Characteristics Re-Observation -5 Ñana
+
 <!-- page reader=291 pdf=315 -->
-In Mind and Body our body tends to feel good. Shortly thereafter, in Three Characteristics, it often feels tense and painful. The A&P is typically the peak of pleasure, insight stage-wise, being second jhana-based. Dissolution also feels good, but in a much more relaxed way. Fear generally doesn't involve much pain, and the physical feeling of our body in Fear is typically slightly pleasant in the thrills and chills if we can notice this. Pain returns as the Dark Night progresses, and our body and mind may feel progressively worse as the restlessness and irritation at phenomena in general peak in Re-observation. The edgy, restless, irritating pain of Re-observation tends to differ in quality from the hard, stiff pain of the state of the Three Characteristics.
-Equanimity may involve mild pain, but there is also something nice about the neutrality of body feel we can notice in Equanimity, so I give it a slightly positive rating. 5 4 Arising and Passing Away 3 2 Equanimity 1 Mind and Body Fear 0 C&E Dissolution 01 2 345678910 11 12 -1 3C Misery -2 Disgust -3 DfD -4 Re-Observation -5 Ñana
+
+The degree of pain and pleasure (vedana) we generally experience in our bodies also varies by stages. In Mind and Body our body tends to feel good. Shortly thereafter, in Three Characteristics, it often feels tense and painful. The A&P is typically the peak of pleasure, insight stage-wise, being second jhana-based. Dissolution also feels good, but in a much more relaxed way. Fear generally doesn't involve much pain, and the physical feeling of our body in Fear is typically slightly pleasant in the thrills and chills if we can notice this. Pain returns as the Dark Night progresses, and our body and mind may feel progressively worse as the restlessness and irritation at phenomena in general peak in Re-observation.
+The edgy, restless, irritating pain of Re-observation tends to differ in quality from the hard, stiff pain of the state of the Three Characteristics. Equanimity may involve mild pain, but there is also something nice about the neutrality of body feel we can notice in Equanimity, so I give it a slightly positive rating. 5 4 Arising and Passing Away 3 2 Equanimity 1 Mind and Body Fear 0 C&E Dissolution 01 2 345678910 11 12 -1 3C Misery -2 Disgust -3 DfD -4 Re-Observation -5 Ñana
 
 The stages most prone to spontaneous powers are the A&P and Equanimity. They are very unlikely in the Dark Night and the least likely in Re-observation unless we have unusually strong concentration skills or a strong natural inclination in that direction. Some propensity to powers may return in Equanimity, but the motivation for them often drops off, thus partially modulating this stage's remarkable powers potential.
 
