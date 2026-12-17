@@ -56,7 +56,7 @@ class StructuralInfo(StructuralInfoBase):
             "RunningHeaderIsRemovedByPattern",
             "IlluminatedLettering",
             "FootnoteMarkIsDropped",
-            "NonBreakingSpaceIsKept",
+            "FragmentSpaceIsKept",
             "BulletFoldsToAMarkdownDash",
             "HyphenatedWordsAreRepaired",
         }
@@ -342,7 +342,7 @@ class StructuralInfo(StructuralInfoBase):
             )
             return f"Part {part.group(1)}: {title}"
 
-        def extract_chapter_name(self, extracted_page, chapter_name) -> None:
+        def extract_chapter_name(self, extracted_page, _chapter_name) -> None:
             if self.PART_PATTERN.search(extracted_page.text):
                 extracted_page.text = ""
 
