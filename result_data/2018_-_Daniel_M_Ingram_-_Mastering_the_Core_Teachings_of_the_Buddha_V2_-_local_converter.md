@@ -1,6 +1,18 @@
 
 # MASTERING THE CORE TEACHINGS OF THE BUDDHA
 
+<!-- Converter note: page dropped, page reader=Cover pdf=1 -->
+<!-- Converter note: page dropped, page reader=ii pdf=2 -->
+<!-- Converter note: page dropped, page reader=iii pdf=3 -->
+<!-- Converter note: page dropped, page reader=iv pdf=4 -->
+<!-- Converter note: page dropped, page reader=v pdf=5 -->
+<!-- Converter note: page dropped, page reader=vi pdf=6 -->
+<!-- Converter note: page dropped, page reader=vii pdf=7 -->
+<!-- Converter note: page dropped, page reader=viii pdf=8 -->
+<!-- Converter note: page dropped, page reader=ix pdf=9 -->
+<!-- Converter note: page dropped, page reader=x pdf=10 -->
+<!-- Converter note: page dropped, page reader=xi pdf=11 -->
+<!-- Converter note: page dropped, page reader=xii pdf=12 -->
 <!-- page reader=xiii pdf=13 -->
 
 ## Preface and Foreword
@@ -15,6 +27,7 @@ The first print edition that was widely available came out in 2008, yet much of 
 
 Numerous sections have been considerably expanded, particularly the section on concentration, and many things have been rearranged. I have also added an autobiographical section at the end that hopefully will help explain the backstory of some of what you will find in this book. People kept asking for those sorts of details, as well as getting parts of my history very wrong in the absence of that information. Hopefully these points will help clarify things of some xiii practical value.
 <!-- page reader=xiv pdf=14 -->
+<!-- Converter note: running header dropped: 'xiv PREFACE TO THE SECOND EDITION', page reader=xiv pdf=14 -->
 On the other hand, some people pleaded with me to remove even the small autobiographical details that were in MCTB1. I have clearly gone in the other direction, with the basic underlying principle being that I think we should talk (and write) openly about these topics, and not doing so in the previous book clearly had a hypocritical element to it and failed to convey some points that I think are useful for practice and life.
 
 I have also added more map geekery, as that technical information doesn't appear in many other places that I am aware of, so I just basically let it rip. Again, these were the details that I wanted when I was coming up in dharma, so I pass these on assuming someone else out there will appreciate them as I did. If it is too much for you, then ignore it, as the basic practices work regardless of whether you are a map-freak like I am.
@@ -37,6 +50,7 @@ I had a friend named Kenneth Folk who played bass in the Motown and soul band th
 We spent a lot of time playing Frisbee late at night and philosophizing, and finally began looking carefully at what other philosophers had done when they came to the same point, and noted that some of our favorites had turned to mystical practices. We reasoned some sort of xv non-dual wisdom arising from direct experience was the only way to go, but acquiring that sort of wisdom seemed a daunting, if not impossible, task.
 
 <!-- page reader=xvi pdf=16 -->
+<!-- Converter note: running header dropped: 'xvi FOREWORD AND WARNING', page reader=xvi pdf=16 -->
 
 Kenneth was a bit further along in his spiritual crisis and finally had no choice but to give serious meditation a try. He quit the music business, moved back to the little agricultural desert town of Winchester (near Hemet), California, and lived in a rundown old mobile home his parents owned, driving pizza to save money so he could deepen his spiritual quest. He also was lucky enough to run into a guy named Bill Hamilton. On Bill's somewhat radical advice, Kenneth did a three-month intensive insight meditation retreat, and then eventually took off to Asia for a year of intensive practice under the guidance of meditation masters in the Burmese Theravada Buddhist tradition.
 When he came back, the benefits of his practice appeared obvious to me, and a few years later I began to try to follow a similar path.
@@ -52,6 +66,7 @@ Empiricism has always appealed to me, and Buddhist meditation at its best allows
 Thus, as promised, the simple and ancient practices of the Buddha and his followers revealed more and more of what I sought. I found my experiences filling in the gaps in the texts and teachings, debunking the myths that pervade the standard Buddhist dogma, and revealing the secrets meditation teachers routinely keep to themselves. Finally, I came to a place where I felt comfortable writing the book that I had been looking for, the book you now hold in your hands.
 
 <!-- page reader=xvii pdf=17 -->
+<!-- Converter note: running header dropped: 'FOREWORD AND WARNING xvii', page reader=xvii pdf=17 -->
 
 This book is for those who really want to master the core teachings of the Buddha and who are willing to put in the time and effort required. It is also for those who are tired of having to decipher the code often found in modern and ancient dharma books, as it is designed to be honest, explicit, straightforward, and rigorously technical. Like many of the commentaries on texts in the Pali canon, it is organized along the lines of the three basic trainings that the Buddha taught: morality, concentration, and wisdom.
 
@@ -67,6 +82,7 @@ If I say something that offends you based on your rigid allegiances to your part
 
 That basic problem of sorting out the gold nuggets of the pragmatic, universal, applicable, technical, helpful, useful, and true from the dogma, proprietary branding, obscure and alienating terminology, religious craziness, ancient taboos, archaic paradigms, primitive and inaccurate biological assumptions, needlessly rigid frameworks, and other unfortunate aspects of old (and new) traditions is a perpetual problem.
 <!-- page reader=xviii pdf=18 -->
+<!-- Converter note: running header dropped: 'xviii FOREWORD AND WARNING', page reader=xviii pdf=18 -->
 This work must be done with care and intelligence, realizing that most of the time we will not get it quite right, as whatever background we come into this task with will limit us to some degree, and this applies to me as much as anyone. So, for those who can go into the old texts, traditions, techniques, communities, cultures, lexicons, and conceptual frameworks with an eye to gleaning why they got so excited about whatever it was that they were doing that they thought was so good (and very likely may be in ways), there is a rich journey of discovery that awaits you.
 
 One side of me very much wants to write something that is purely secular, utterly devoid of any explicit reference to any ancient frameworks, totally scrubbed of anything religious, and free of any term that is in any way alien to the predominant linguistic sensibilities in the area of the world where I reside. Were this book free from those terms, I naively imagine that it could serve as a general textbook in schools and for scientific study without raising any red flags related to its religious and spiritual references.
@@ -79,6 +95,7 @@ In this second edition, I have added a more extensive autobiographical section f
 
 I have also written this book in what is clearly my own voice. Those who have read this work and who know me tell me that they can almost hear me saying it. I have also left in a lot of my neurotic stuff and made it as obvious as I can. I will assert that anyone who writes puts their neurotic stuff in there even if they try to hide it, so at least you should be able to see it clearly rather than it being hidden and covert.
 <!-- page reader=xix pdf=19 -->
+<!-- Converter note: running header dropped: 'FOREWORD AND WARNING xix', page reader=xix pdf=19 -->
 If you want a book that is just the straight dogma and theory without this sort of voice, there are lots to choose from and I will mention a number along the way.
 
 I have also included a modicum of social commentary, some of which has a definite bite to it. Some of you may find it not only unhelpful, but even quite distasteful and off-putting. Some of you may quickly dismiss it as harsh or wrong speech. I am torn between the feeling that there really are some important points in those sections, yet understanding that not everyone will be able to make good use of information and opinions presented in such strong terms. Thus, I ask you to please skip over those chapters and get to the friendlier or more technical sections beyond them if you don't find them helpful. To facilitate doing so, I have included a lightning bolt in the titles of those chapters that contain potentially inflammatory material so that they may be treated appropriately.
@@ -92,6 +109,7 @@ I have also been accused of being uncompassionate because I have refused to spea
 
 I have had other motivations for writing this book. A few people have attempted to have me be their meditation teacher. I have done what I can to encourage them to practice well, go on retreats and explore, but as soon as I get the sense that they are not into really doing the work or are trying to idolize or deify me in even small ways, I go out of my way to return them to themselves, point out distortions caused by transference, and refer them to resources elsewhere.
 <!-- page reader=xx pdf=20 -->
+<!-- Converter note: running header dropped: 'xx FOREWORD AND WARNING', page reader=xx pdf=20 -->
 I greatly prefer the company of fellow adventurers who wish to explore the mysteries of this life together than any other sort of relationships, particularly those that potentially disempower one or more of the parties involved.
 
 Dharma friends may be at different stages in the practice and one friend may teach another something useful, but this has a very different feel from people who are formally ascribed "teacher" and "student". Thus, writing this book allows me to hand them the better part of what I know and to say, "If you are really into it, there is more than enough here and in the included references to allow you to plunge as deeply as you care to." If not, I have wasted little of my time and can avoid being put on some strange and dangerous pedestal or pillory, at least to my face.
@@ -107,6 +125,7 @@ On that same front, it is a very strange thing to have such a completely differe
 
 Reading between the lines, you should take this admission as yet another warning. If you go way into this stuff, you will discover this same loneliness. Luckily, the online world allows communities of those who wish to take this deep to gather and support each other.
 <!-- page reader=xxi pdf=21 -->
+<!-- Converter note: running header dropped: 'FOREWORD AND WARNING xxi', page reader=xxi pdf=21 -->
 That said, meatspace is still generally far behind these specialized communities at this point, and so the warning remains valid.
 
 This should be seen as another warning: this book and the path presented in it are not for those who at this time find that they are unstable spiritual seekers. Meditation at the levels I am about to describe requires a baseline mental and material stability; and with respect to the latter, not necessarily wealth or even a 401(k), but ethically acquired requisites such as food and a safe, conducive shelter. You must have your psychological trip very together to be able to handle and integrate the intense techniques, side effects, and results I am about to discuss.
@@ -121,6 +140,7 @@ By "frying yourself", I mean explicitly severe mood instability and psychotic ep
 Some who have read this book apparently have only noticed the former message, that being to find the depths of power and resolution you are capable of (a message put in to counterbalance a culture full of people who are underutilizing or not recognizing their inherent potential), and they missed the parts that discuss how and when to back off, a message found in numerous places in this book, much to their chicken-fried detriment. Hopefully putting this here right up front will again help people to hear both messages and find the balance between the two that works, as I am a firm believer in people being informed not only of the benefits but also of the risks so that they can make informed decisions and practice accordingly.
 You wouldn't want to do power lifting without proper training, spotting, and technique, nor run marathons without lots of careful training, stretching, hydration, great nutrition, and the like: same with hardcore meditation practice.
 <!-- page reader=xxii pdf=22 -->
+<!-- Converter note: running header dropped: 'xxii FOREWORD AND WARNING', page reader=xxii pdf=22 -->
 You also would be naive to imagine that you can push your body to its limits without risk: same with your brain and hardcore meditation practice.
 
 I hope that you will find my take on the dharma refreshing, empowering, clear, practical, honest, fair-minded, and open. I have done my best to make it so.
@@ -138,14 +158,17 @@ Should a reader disagree, I hope that he/she will find a way to forgive me, or a
 
 I must also admit that I am somewhat erratic in my use of capital letters, and you may just have to Live with It. I have left in only a few diacritical marks above a few Pali and Sanskrit words, removing most of the rest, as I felt that they are slightly off-putting for many who are not very familiar with them already and thus don't need them. If you want to look up a specific word and its diacriticals, this information is all widely available on the internet and in libraries.
 <!-- page reader=xxiii pdf=23 -->
+<!-- Converter note: running header dropped: 'FOREWORD AND WARNING xxiii', page reader=xxiii pdf=23 -->
 I have also gone slightly rogue in my positioning of commas and periods in relation to quotation marks, mixing a bit of US and UK styles, as I prefer some aspects of both, so my apologies to anyone this disconcerts.
 
 May this work be for the benefit of all beings. May your practice be for the benefit of all beings. May you aspire to be of benefit to all beings. May you realize what you are truly looking for, pursue it relentlessly despite all obstacles, and find it.
 
+<!-- Converter note: page dropped, page reader=xxiv pdf=24 -->
 <!-- page reader=1 pdf=25 -->
 
 ## Part I: The Fundamentals
 
+<!-- Converter note: page dropped, page reader=2 pdf=26 -->
 <!-- page reader=3 pdf=27 -->
 
 ### INTRODUCTION
@@ -158,6 +181,7 @@ Some reformative movements can easily go too far when their proponents attempt t
 In this same pragmatic vein, there has arisen a global movement, inspired by numerous things and promoted by many people, now often referred to as the "Pragmatic Dharma" movement--which I hope one day will be called something more welcoming of those allergic to words such as dharma. This movement can be characterized as embracing a worldview that includes the following ideas:
 
 <!-- page reader=4 pdf=28 -->
+<!-- Converter note: running header dropped: '4 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=4 pdf=28 -->
 
 We can improve the way our minds function and the way they perceive and process reality, in numerous skillful ways.
 
@@ -180,6 +204,7 @@ Thus, I will do my best to make them clear, particularly in Part Two ("Light and
 
 While I think that each part of this book contributes to the whole, there are reasons you may want to skip to certain sections first and fill in the rest later. For instance, if you are having powerful visions or kundalini experiences, you might want to read the first few chapters of Part Four and then go back and read the rest.
 <!-- page reader=5 pdf=29 -->
+<!-- Converter note: running header dropped: 'INTRODUCTION 5', page reader=5 pdf=29 -->
 If you are simply interested in the maps of the stages of insight, go straight to the chapter called "The Progress of Insight". If you just want to get right to some core insight practices, read the chapters on "The Three Characteristics" and "The Seven Factors of Awakening". Should you be in a mood for some social commentary, the beginning of Part Two is for you. If you just want to hear my take on awakening, then "Models of the Stages of Awakening" might be a good place to start. That said, skipping sections is likely to lead to misunderstandings, as plenty of sections that are not close to each other are yet designed to counter excesses that could arise from some other section being read on its own.
 
 I struggled for a long time over whether to present at the beginning or at the end of the book the maps that detail what these practices lead to. I have included them at the end, but you might be the sort who wants to see them first, and if so firstly you should read the chapter called "The Three Characteristics" and then skip to Part Three.
@@ -196,6 +221,7 @@ When we commit to a non-harming and benevolent livelihood, build a healthy marri
 I should add a qualifier here, relating to what a life well-lived might mean. For some, that is a life of riches, decadence, and hedonism. That is not what I am talking about. It is not that wealth is inherently bad, though there are strong moral arguments to be made for a vastly more equitable distribution of wealth. It is not that all decadence is inherently bad, and I would hate to make someone feel terrible for having a second dessert occasionally, but clearly there is a great degree of spending on luxury that is contributing to the destruction of the planet and behavior that simply leads to more misery for all concerned in the name of "fun".
 It is not that we shouldn't enjoy our lives, as an enjoyable life is a much easier one to accept, but clearly plenty of the pathways people go down seeking enjoyment do predictably lead to more suffering than they produce pleasure or fulfillment.
 <!-- page reader=7 pdf=31 -->
+<!-- Converter note: running header dropped: 'MORALITY, THE FIRST AND LAST TRAINING 7', page reader=7 pdf=31 -->
 So, with those qualifiers in mind, ponder what a life well-lived would mean and aspire to that.
 
 The third training, called wisdom, as understood within the Theravada framework, has limits, in that you can only take it so far, and it can be fully mastered. Interestingly, this cannot be said of the first two trainings of morality and concentration. There is no limit to the degree of skill that can be brought to how we conduct ourselves in the world. There are so many ways we can develop, and no obvious ways to define what one hundred percent mastery of even one of these might be. Thus, morality is also the last training in the sense of being the training we need to cultivate throughout our lives.
@@ -211,6 +237,7 @@ It is worth realizing that defining "negative" and "positive" action is often ve
 
 Thus, the Buddha taught that what we think, say, and do has consequences for our subsequent moment-to-moment experience. When undertaking training in morality, we are proceeding from the premise that we can, if we choose, control what we think, say, and do, thus creating consequences that are pleasant and beneficial, both in terms of our experience and that of others.
 <!-- page reader=8 pdf=32 -->
+<!-- Converter note: running header dropped: '8 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=8 pdf=32 -->
 Rather than accepting our current level of intellectual, emotional, and psychological development as being beyond our power to change, we consciously and explicitly adopt the empowering view that we can work with these aspects of our lives and change them for the better. We assume that we do have the capacity to change our world and our attitudes towards our world. We take responsibility for our actions and their consequences.
 
 Further, as a part of our empowerment, we assume that the more we bring our resources and abilities to this training, the likelier we are to succeed. We have a body, we have reason, we have our intuition, we have our heart, and we can learn and remember. We have a community of others who have wisdom to share, we have books and other media that contain advice for living a good life, and we have our friends and family. We can draw on all these and more to try to live a good life, a life in which our thoughts, words, and deeds reflect as closely as possible the standards we have consciously adopted and defined for ourselves. The more consciously engaged we are with our task, the more we are likely to be successful.
@@ -225,6 +252,7 @@ These key points about training in morality naturally lead to the specific agend
 Thus, our agenda is for our intentions to be kind and compassionate, for our minds to be aware of what we are thinking, saying, and doing, and for our experience to inform us how best to craft our life to reflect our wisely informed good intentions.
 
 <!-- page reader=9 pdf=33 -->
+<!-- Converter note: running header dropped: 'MORALITY, THE FIRST AND LAST TRAINING 9', page reader=9 pdf=33 -->
 
 Training in morality tends to be discussed in terms of what we should and shouldn't do. The standard Buddhist short list of the five actions that practitioners should refrain from doing are referred to as the five precepts : killing, stealing, lying, taking intoxicants that lead to heedlessness, and sexual misconduct, which includes such actions as cheating on a partner or using sexuality in a harmful way (Sutta Nipata [SN] 2.14). These are not unique to Buddhism, and seem to be part of the basic set of standards for behavior that societies and cultures throughout the ages have found to be helpful and practical. The standard list of things that we should try to do includes being kind, compassionate, and appreciative of the successes of others.
 
@@ -240,6 +268,7 @@ There are excellent resources available online and in books; those of you who wa
 
 Training in morality at its best is grounded in a theoretical or direct appreciation of one more vital recognition, that of interdependence. Interdependence at this level means an appreciation of the fact that we are all in this together and that we all share the wish to be happy and avoid misery. When we take into consideration our own needs and the needs of those around us, we are more likely to be naturally kind and considerate of others and ourselves. Thus, we try to make it a habit to consider the welfare, feelings, and perspectives of those around us.
 <!-- page reader=10 pdf=34 -->
+<!-- Converter note: running header dropped: '10 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=10 pdf=34 -->
 The obvious potential trap here is to simultaneously fail to consider our own needs. Work on balancing both in a way that is sustainable and healthy.
 
 There are countless other pitfalls we can run into when training in morality, as mastering our behavior of body, speech, and mind is not easy, especially if we were not raised with particularly helpful role models. I will spend a lot of time in Part Two detailing some of the more common side effects and shadow sides of training in morality, but please understand it is a vast subject.
@@ -254,6 +283,7 @@ One more great thing about training in morality is that it is indispensable for 
 
 I was on a retreat in 2003 with a mighty meditation master named Sayadaw U Pandita Jr., so named to differentiate him from the late meditation master Sayadaw U Pandita, who was a senior monk and one of Venerable Mahasi Sayadaw's direct successors, and author of such classic books as In This Very Life, and On the Path to Freedom (both of which I recommend). The former gave a long talk on the Pali word danta, meaning "tamed" or "restrained". He explained it as carrying the qualities of being poised, dignified, and stable.
 <!-- page reader=11 pdf=35 -->
+<!-- Converter note: running header dropped: 'MORALITY, THE FIRST AND LAST TRAINING 11', page reader=11 pdf=35 -->
 "Restrained" means refraining from ill-conceived or harmful (to oneself and others) actions of body, speech, and mind. Practicing with a sense of ourselves as being dignified, mature, capable, balanced, poised, steady, and able to be comfortable in our own skin while doing simple things like sitting and walking: this way of working and seeing yourself is of great benefit all around.
 
 So, we now have a good, and quite large list of things to work on, and so begins the list of the axes of development. I used to play a game called Dungeons and Dragons back in the day (geek much? ), and it was and still is a fantasy role-playing game in which we take on the role of a character who has specific attributes. In the old version of the game that I played, player characters would have various degrees of strength, intelligence, wisdom, dexterity, constitution, and charisma, with standard humans having values for each of those ranging from three to eighteen, with three being the lowest possible level and eighteen being as high as humans could normally achieve.
@@ -279,7 +309,9 @@ Thus, were we to draw up a character sheet for our progress in the three trainin
 - Dedication to service
 - Ability to pace ourselves to work up to our potential without burning out
 - Support of physical health (which we might break down further into diet, exercise, sleep, etc.)
-  <!-- page reader=12 pdf=36 -->
+
+<!-- page reader=12 pdf=36 -->
+  <!-- Converter note: running header dropped: '12 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=12 pdf=36 -->
 - Academic development
 - Intellectual understanding of models of healthy human development
 - Emotional maturity
@@ -316,6 +348,7 @@ Training in concentration has had thousands of pages dedicated to it, and there 
 
 The essential point about meditation is this: to get anywhere in meditation you need to be able to steady the mind and be present in the present. That's all there is to it and it is largely a question of just doing it. There is an important shift that happens in people's practice when they really make the commitment to develop concentration and follow through with it.
 <!-- page reader=14 pdf=38 -->
+<!-- Converter note: running header dropped: '14 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=14 pdf=38 -->
 Until we do this, not much is likely to happen in our meditation practice!
 
 If you decide to do a concentration practice, stay on the chosen object like a dog with a bone until you have enough stability and skill such that the mind can rest on it effortlessly. Let me say here that there are various types of concentration, with the relevant distinction being continuous concentration versus moment-to-moment concentration. Both types develop concentration, but they feel different. For this section, I am talking about continuous concentration, which feels steady, smooth, and analog, rather than the concentration required to investigate individual sensations moment by moment that will be addressed when I discuss training in insight.
@@ -331,6 +364,7 @@ For example, let's say that some guy whose initials are something like BAW and I
 However, just as I tend to loathe eponymous medicine (e.g. Colles' fracture, Hansen's disease, etc. ), I don't like eponymous meditation terms. Hopefully, by enough non-eponymous qualifiers related to things like depths of attainment, degree of stillness, steadiness of focus (and duration, for those who like duration as a criterion), etc., we will have some idea of what we mean rather than warring over single terms that are clearly inadequate to describe the wide range of meditation territory in a way not bound up in individual practitioners and authors.
 I have this odd notion that Buddhists, who often pride themselves on their terminological sophistication, precision, and mental clarity, will come together from across the traditions and cultures (just like the chemists did back in the day to systematically standardize the nomenclature for molecules, and as mathematicians did for mathematic notation) and do the same for meditative attainments.
 <!-- page reader=15 pdf=39 -->
+<!-- Converter note: running header dropped: 'CONCENTRATION, THE SECOND TRAINING 15', page reader=15 pdf=39 -->
 That, unfortunately, would require us all getting over ourselves and getting on with the work of bringing meditation into the twenty-first century. Don't hold your breath, as it were. Back to the instructions.
 
 The essential formal concentration practice instructions are: pick an object (the list on page 13 is a great place to begin), find a place to practice where you are as free from distractions as possible, pick a sustainable posture in which the spine is relatively straight (it doesn't really matter so much, but for this training it helps if it is somewhat comfortable), focus your attention on the object as completely and consistently as possible for the duration of that practice period, allowing as few lapses in concentration as possible, and learn to stabilize all of your attention on that object. The more you practice and the better your practice, the better you will become at concentrating. Find the balance of effort and steadiness that works for you.
@@ -345,6 +379,7 @@ Sharpening your concentration may help almost everything you do, and can provide
 I will leave off describing the specific concentration attainments until Part Three to keep this section focused on the essential skills necessary for meditation, as once you gain access concentration, getting into those states is relatively easy. Until you gain access concentration, you ain't got squat. Thus, pick an object, practice well and often, attain access concentration, finish reading this book, and by that point everything should be straightforward.
 
 <!-- page reader=16 pdf=40 -->
+<!-- Converter note: running header dropped: '16 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=16 pdf=40 -->
 
 The world of concentration is vast and contains within it myriad skills that can be developed to remarkable degrees. As the number of objects that we can get good with and the many ways we can tune our minds are remarkably complex, it is hard to clearly delineate a simple and manageable inclusive list of all the things we can learn in the vast realms of concentration. However, were we to try, we might start with the following:
 
@@ -369,6 +404,7 @@ Let's begin by taking it as a wholesome given that there is some understanding t
 The given--rarely stated explicitly but often implied--is that we must be willing to stay on a sensate level, at the level of the actual sensations that make up experiences, if we wish to gain the promised insights. The corollary of this premise is that we must be willing to set aside periods of practice time during which we abandon ordinary ways of functioning in the world and even the unusual way of working with skillful altered states of consciousness that belongs to the training in concentration. We proceed from the premise that the teachings on wisdom point to universal truths that can be perceived in all types of experience without exception. We accept that if we can simply know our sensate experience clearly enough, we will arrive at fundamental wisdom.
 
 <!-- page reader=18 pdf=42 -->
+<!-- Converter note: running header dropped: '18 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=18 pdf=42 -->
 
 Most "insight meditators" spend their time doing a lot that relates to the ordinary world and/or to cultivating refined states of consciousness, and they don't realize that this is not insight practice. I define insight practice extremely narrowly, as opposed to morality, which I define extremely broadly, and concentration, which I define more narrowly but which is still a broader topic. Insight practice is all about putting those broader ways of working aside and instead grounding attention in our six sense doors and their true nature. While there are clear overlaps among the trainings, even on the cushion, I feel that to try to counterbalance our strong habits of working more broadly is of value to most practitioners.
 If you happen to be one of those rare people who can focus just on your sense doors as they arise and vanish and while setting aside focus on morality and concentration, then this paragraph is not for you.
@@ -386,6 +422,7 @@ While the three trainings share similar elements, there are important distinctio
 The gold standard for training in morality is how consciously harmless, kind, skillful, and compassionate our intentions, words, and actions are and how well we lead a useful and moral life.
 
 <!-- page reader=19 pdf=43 -->
+<!-- Converter note: running header dropped: 'WISDOM, THE THIRD TRAINING 19', page reader=19 pdf=43 -->
 
 The gold standard for training in concentration is how quickly we can enter into specific, skillful, altered states of consciousness on our own meditative power, how long we can stay in them, and how refined, complete, and stable we can make those states.
 
@@ -403,6 +440,7 @@ Thus, I will revisit this topic throughout this work, doing my best to clearly d
 
 A brief note of caution here: occasionally, when people begin to get into spirituality, they may get a bit fascinated with it and may forget some of the crucial relative wisdom, otherwise known as common sense, that they may have learned from before. Caught up in "ultimate wisdom" and their "spiritual quest", they can sometimes abandon conventional wisdom or discernment and other aspects of their "former life" to a degree that may not be particularly skillful. They falsely imagine that by training in insight they have mastered or gone beyond the training in or need for morality.
 <!-- page reader=20 pdf=44 -->
+<!-- Converter note: running header dropped: '20 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=20 pdf=44 -->
 We awaken to the actual truth of our life in all its conventional aspects, so make sure that yours is a life you want to wake up to.
 
 In summary, by seeing deeply into the truth of our own experience, profound and beneficial transformations of consciousness are possible. You guessed it--we're talking about awakening, nirvana, nibbana, the unconditioned, and all of that. The arising of this understanding is the primary focus of this book. There are many fascinating insights that typically occur even before awakening. Again, there are no magic formulae for producing ultimate insights, except for the three characteristics ...
@@ -421,6 +459,7 @@ The big message here is: drop the stories. Find a physical object like the breat
 
 All experienced phenomena, whether physical or mental, inner or outer, are impermanent. This is one of the most fundamental teachings of the Buddha and the second-to-last sentence he uttered before he died: All phenomena are impermanent!
 <!-- page reader=22 pdf=46 -->
+<!-- Converter note: running header dropped: '22 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=22 pdf=46 -->
 Work out your salvation with diligence!
 
 In his last words, he said everything you need to know to do insight practices. Things come and go. Nothing lasts for even a microsecond. Absolute transience is truly the actual nature of experiential reality.
@@ -439,6 +478,7 @@ Regarding impermanence, it is wise to reflect on our own mortality , a common re
 It has everything to do with practice! We can experience this, because the first set of vibrations we have access to isn't actually that fast. Vibrations. That's right, vibrations. That's what this first characteristic means: that sensate reality vibrates, pulses, appears as discrete particles, is like TV snow, the frames of a movie, a shower of vanishing flower petals, or however you want to say it.
 
 <!-- page reader=23 pdf=47 -->
+<!-- Converter note: running header dropped: 'THE THREE CHARACTERISTICS 23', page reader=23 pdf=47 -->
 
 Some people can get all into complex wave or particle models here, but do yourself a favor and don't. Just examine your actual experience, especially something nice and physical like the motion and sensations of the breath in the abdomen, the sensations of the tips of the fingers, the lips, the bridge of the nose, beneath the nose and above the lip, or the subtle tingling on the scalp and so on. Instant by instant, try to know when the actual physical sensations are there and when they are not. It turns out they are not there a good bit of the time, and even when they are, they are changing constantly.
 
@@ -454,6 +494,7 @@ However, I will use this dangerous term "mind" often, or even worse "our mind", 
 Each one of these sensations (the physical sensation and the mental impression) arises and vanishes completely before another begins, so it is possible to sort out which is which with relatively stable attention dedicated to consistent precision and to not being lost in stories. This means that the instant you have experienced something, you can know that it isn't there anymore, and whatever is there is a new sensation that will be gone in an instant. There are typically many other momentary sensations and impressions interspersed with these, but for the sake of practice, this is close enough to what is happening to be a good working model.
 
 <!-- page reader=24 pdf=48 -->
+<!-- Converter note: running header dropped: '24 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=24 pdf=48 -->
 
 Engage with the preceding paragraphs. They are the basis of great insight practice. Given that you now know that sensations are vibrating, pulsing in and out of reality, and that, for the sake of practice, every sensation is followed directly by a mental impression, you now know exactly what you are looking for. You have a clear standard. If you are not experiencing it, then stabilize the mind further, and develop more clarity about exactly when and where there are physical sensations. Spend time with this, as long as it takes. The whole goal is to experience momentariness directly, that is, things flickering, and what those things are doesn't matter one bit!
 
@@ -469,6 +510,7 @@ Let's say you tapped twice per syllable. That would already be up to at least tw
 
 There are faster and slower vibrations that may show up, some very fast (maybe up to forty times per second or so) and some very slow (that are actually made up of faster vibrations), but let's just say that one to ten times per second can sometimes be a useful guideline in the beginning.
 <!-- page reader=25 pdf=49 -->
+<!-- Converter note: running header dropped: 'THE THREE CHARACTERISTICS 25', page reader=25 pdf=49 -->
 Once you get the hang of it, the faster and slower vibrations are no big deal. Alternately, depending on how you practice, conceiving of this as like a shower of raindrops, an animated pointillist painting, or 3D TV snow might help. Reality is quite rich and complex, and thus the frequencies of the pulses of reality can be somewhat chaotic, but they tend to be more regular than you might expect. Also, there are not any "magic frequencies". Whatever frequency or pulse or whatever you are experiencing at that moment is the truth of that moment. However, in the beginning you should go for faster vibrations over slower ones and then later try for broader and more inclusive ones over those that are narrower.
 
 Don't worry if things look or feel solid sometimes. Just be with the solidity clearly and precisely, but not too tightly, and that pattern of sensations that implies solidity can start to reveal its impermanence. Be aware of each exact moment in which you experience solidity and its beginning and ending. Remember that each experience of solidity is a discrete, impermanent sensation. Also, some people find things like counting frequencies and using numbers totally annoying, so, if you are one of those, just ignore those parts, as direct experience is the key regardless of whether you can count beats well. Still, the general concept that you are looking for something changing moderately fast but still quite manageable is key. "Let it go," as those kooky Buddhists sometimes say.
@@ -481,6 +523,7 @@ One last thing about vibrations: exploring vibrations can be a lot like any othe
 
 I highly recommend this sort of speed in practice not only because that is how fast we must perceive reality to awaken, but also because trying to experience one to ten sensations per second is challenging and engaging.
 <!-- page reader=26 pdf=50 -->
+<!-- Converter note: running header dropped: '26 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=26 pdf=50 -->
 Because it is challenging and engaging, we will be less prone to getting lost in thoughts rather than doing insight practices. Our minds have the power to perceive things extremely quickly, and we actually use this power all the time to do such things as read this book. If you don't use that massive resolving power, you are likely to quickly get really bored and wander off to something more interesting. You can probably read many words per second. If you can do this, you can certainly do insight practices.
 
 If you can perceive one sensation per second, try for two. If you can perceive two unique sensations per second, try to perceive four. Keep increasing your perceptual threshold in this way until the illusion of continuity shatters. In short, when doing insight practices, constantly work to perceive sensations arise and pass as quickly and accurately as you possibly can. With the spirit of a race car driver who is constantly aware of how fast the car can go and still stay on the track, stay on the cutting edge of your ability to see the impermanence of sensations quickly and accurately.
@@ -496,6 +539,7 @@ You can also do this with the sides of the head, as well as the sensations that 
 
 This practice also requires a table tennis-like precision. Half an hour to an hour of this can be quite a workout until the mind speeds up and becomes more stable, but this sort of effort pays off.
 <!-- page reader=27 pdf=51 -->
+<!-- Converter note: running header dropped: 'THE THREE CHARACTERISTICS 27', page reader=27 pdf=51 -->
 As I mentioned above, when I am engaged with this practice, there is little room to be lost in thought. I have also found this a very useful practice for developing concentration and for debunking the illusions of continuity and of a separate self (more on that later). A few have reported that this exercise makes them nauseated or dizzy, which may come from applying too much effort and not gently allowing these sensations to just reveal themselves easily and naturally. If that happens to you, be gentle and let the sensations of the front and back of the head show themselves to you naturally.
 
 In another exercise, which is quite common to many meditation traditions, I sit quietly in a quiet place, close my eyes, and bring my attention to the breath. More than just concentrating on it, I know that the sensations that make up the concept "breath" are each impermanent, lasting only an instant. With this knowledge, I try to see how many individual times in each part of the breath I can perceive the sensations that make up the breath. During the in-breath I try to experience it as many times as possible, and try to be precise about exactly when the in-breath begins and ends.
@@ -509,6 +553,7 @@ In the last exercise, I take on thoughts directly. I know that the sensations th
 It is essential to try to perceive how you experience thoughts at a sensate level, otherwise you will likely flounder in their content. What do thoughts feel like? Where do they occur? How big are they? What do they look like, smell like, taste like, sound like, feel like? How long do they last? Where are their edges? Only take on this practice if you are willing to try to work at the level of trying to discern what thoughts actually are rather than what they mean, represent, or imply. If we begin to explore carefully, we will realize that thoughts are made of many types of sensations, sounds, sights, physical feelings, even tastes and smells, but they will often, though not always, be associated with one predominant sense door.
 
 <!-- page reader=28 pdf=52 -->
+<!-- Converter note: running header dropped: '28 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=28 pdf=52 -->
 
 If my thoughts are more auditory, as in inner talk, I begin by trying to perceive each syllable of the current thought and then each syllable's beginning and ending. If they are visual, as in mental images, I try to perceive every instant in which a mental image presents itself. If they seem physical, such as the memory of a movement or bodily sensation, I try to perceive exactly how long each little sensation of this memory lasts.
 
@@ -525,6 +570,7 @@ This can be a subtle business, so be patient and persevere. Remember all three t
 For five years of my practice I was mostly a "one technique freak" , and that technique was noticing how sensations flicker. I would do it as often as I could, that is, whenever I didn't have to be doing something that required concentration on the specifics of my life. I would be riding an elevator, just trying to see when I could feel each foot, or lying down to sleep and noticing how many times I could experience the sensations of my breath in each second. I also tried to notice this aspect of things for every single sensation that occurred during my formal practice.
 
 <!-- page reader=29 pdf=53 -->
+<!-- Converter note: running header dropped: 'THE THREE CHARACTERISTICS 29', page reader=29 pdf=53 -->
 
 I used lots of objects, usually those that were presenting strongly at that time, and would use some variations on the above techniques as well as some others to keep me from getting stuck that I will mention shortly, but the aspect of my world that I tried to notice, things flickering, was nearly always the same. I found that by making a commitment to understanding one of the fundamentals of insight practices, I made quick progress and gained the insights I was looking for.
 
@@ -540,6 +586,7 @@ Dukkha sounds grim or pessimistic, and perhaps deservedly so in a sense, but it 
 The point is not to be a gloomy, pessimistic, or nihilistic cynic. This sort of attitude will not help on the insight front. What does help is an understanding of something in our relationship to all things. There is no thought, mind state, or thing that provides lasting satisfaction. This is not to say that conventional day-to-day wisdom, such as taking care of ourselves and others, is not important--it very much is. Remember that awakening is not a thing or a mind state or a thought, it is an understanding of perspective without some separate entity that perceives.
 
 <!-- page reader=30 pdf=54 -->
+<!-- Converter note: running header dropped: '30 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=30 pdf=54 -->
 
 Honesty about the truth of suffering is a relief; it's a relief not to pretend away this shared and universal condition. It can validate the actual experience of our lives and give us the strength to look into the aspects of life we typically try to ignore, deny, and avoid. Even some deep and useful insights can be distinctly unpleasant, contrary to popular belief! <!-- Converter note: footnote 1 dropped -->
 
@@ -555,6 +602,7 @@ If we continue to habituate ourselves to this understanding moment to moment we 
 This misperception of reality, called ignorance, then leads to the mind inclining towards pleasant sensations ("attraction"), away from negative ones ("aversion"), and regularly tuning out in general (another meaning of the word "ignorance"). These three basic types of reactions are generally known as the kilesas in Pali (kleshas in Sanskrit), or, somewhat dramatically, the three defilements , corruptions, or mental poisons. In terms of relative reality, they can manifest in various emotional "flavors" of greed, hatred, and delusion.
 More formally, and following the classification found in the Abhidhamma, we find ten or fourteen kilesas emphasized as being the most dangerous for us, with a more complete list being: greed , wrong view, delusion, hatred, doubt, conceit, restlessness, sloth, worry, torpor, shamelessness, fearlessness (of wrongdoing), envy, and avarice. <!-- Converter note: footnote 2 dropped -->
 <!-- page reader=31 pdf=55 -->
+<!-- Converter note: running header dropped: 'THE THREE CHARACTERISTICS 31', page reader=31 pdf=55 -->
 This list bears a remarkable resemblance to the Seven Deadly Sins listed by Pope Gregory I (and later Dante) as lust, gluttony, avarice, sloth, wrath, envy, and pride. However, the more fundamental, non-story-based and even non-emotion-based sensations of attraction, aversion, and ignorance can be found to some degree in every instant, regardless of whether that instant is overtly pleasant, unpleasant, or neutral, and regardless of the presence of or lack of the states of mind listed as defilements.
 
 My favorite exercise for examining dukkha is to sit quietly in a quiet place with eyes closed and examine the physical sensations that make up any sort of desire, be it desire to get something (attraction), get away from something (aversion), or just check out or go to sleep (ignorance). At a rate of one to ten times per second, try to experience exactly how you know that you wish to do something other than simply face your current experience as it is. Moment to moment, try to discern every little uncomfortable shift, urge, impulse, and tension that prods your mind into fantasizing about the past or future or stopping the meditation entirely.
@@ -573,6 +621,7 @@ For that meditation period, they become my prey and nourishment, opportunities t
 A half-hour to an hour of this sort of consistent investigation of dissatisfactoriness is also quite a workout, particularly as we spend most of our lives doing anything but looking at these sensations to gain insight from them. However, I have found that this kind of investigation pays off in ways I could never have imagined. Later, I will explain a stage called "the Knowledges of Suffering", aka "the Dark Night". If you find yourself having trouble with that phase of practice, come back here and try this exercise, as it can turn the tables on something that otherwise might turn the tables on you.
 
 <!-- page reader=32 pdf=56 -->
+<!-- Converter note: running header dropped: '32 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=32 pdf=56 -->
 
 Exploring dissatisfactoriness may not sound as concrete as the first characteristic of momentariness or impermanence, but I assure you, it is. Even the most pleasant sensations have a tinge of misery to them, not only because they end, but also due to the strange way we hold our minds to create a sense of a stable self in a changing world, so look for it at the level of bare experience. Physical pain is a gold mine for this. I am absolutely not advocating cultivating or inducing pain, as there is already enough there. Just knowing in each instant how you know that pain is dissatisfactory and miserable can be profound practice. Don't settle for just the knee jerk reaction, "of course pain is miserable!"
 Know exactly how you know this to be true in each moment, and don't get lost in stories or interpretations about it. This is bare reality we're talking about. Just be with it, engage with it, and know it at a very simple and straightforward sensate level.
@@ -589,6 +638,7 @@ Let's talk a little bit about this concept and how the illusion of a self is cre
 We have this notion that there really is a permanent or autonomous "I". We might say, "Hello, I am ..." and be quite convinced that we are talking about a permanent, separate thing that can be found. However, if we are just a bit more sophisticated we might ask, "What is this 'I' which I am sure is 'me'?" We have grown so habituated to the fact of its definition changing all the time that we hardly notice it, but the point of insight practice is to notice that, and to see just what it is that we are calling "I" in each moment.
 
 <!-- page reader=33 pdf=57 -->
+<!-- Converter note: running header dropped: 'THE THREE CHARACTERISTICS 33', page reader=33 pdf=57 -->
 
 We may begin with the obvious assumption: I am my body. This sounds nice until I say something like "my body". Suppose someone points to my toenails. Are they "me"? It might seem that way until I clip them, and then, parts of them being no longer there, are no longer "me". Likewise, say you cut off your finger. If you are your body, "you" would cease to be if you cut your finger off, but this is not the case. So, we cannot say that this "I" we fabricate is equivalent to the body.
 
@@ -605,7 +655,9 @@ Isn't it strange how we are so used to this constant redefining of ourselves tha
 One of my teachers wisely said, "If you are observing it, then by definition it isn't you." Notice that all of what we call "reality" seems to be something we can observe. The hints don't get any better than this. Here are some more points of theory that are very useful for insight practices and our attempts to understand what no-self means:
 
 - There are absolutely no sensations that can observe other sensations. (Notice that your experiential reality is made up entirely of sensations.)
-  <!-- page reader=34 pdf=58 -->
+
+<!-- page reader=34 pdf=58 -->
+  <!-- Converter note: running header dropped: '34 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=34 pdf=58 -->
 - There are no special sensations that are uniquely in control of other sensations.
 - There are no sensations that are fundamentally split off or separable from other sensations occurring at that moment.
 
@@ -622,6 +674,7 @@ It's not that the constellation labeled "me", or "you", a grouping of physical a
 
 Another very important, related thing: the creation of the sense of an ultimate, permanent, continuous, stable self is a process of identification, not a stable entity in and of itself. It is like a bad habit, in this case a habitual misperception, but it doesn't exist as something that can be found beyond a shifting pattern of mere sensations and causality.
 <!-- page reader=35 pdf=59 -->
+<!-- Converter note: running header dropped: 'THE THREE CHARACTERISTICS 35', page reader=35 pdf=59 -->
 This is important, as this bad habit can quickly co-opt the language of egolessness and come up with phrases as absurd as: "I will destroy my ego!" But, not being a stable entity that exists to begin with, it cannot be destroyed. By understanding our bare experience more clearly the process of identification can stop, and by identification, I mean misperceiving various aspects of experience such as body and thoughts as being equivalent to a "self".
 
 Any thoughts with "I", "me", "my", and "mine" in them should be understood to be just thoughts that come and go. They are simply qualities of manifestation, like flavors of ice cream. It is not that chocolate is good and vanilla is bad; all flavors of experience are just flavors, and sometimes the flavor of the moment is "I", "me", "mine", and the like, and even those flavors don't constitute a real "I", "me", or "mine". So, if those qualities arise, just notice them come and go like everything else. They never were an "I", "me", or "mine" and never could be.
@@ -638,6 +691,7 @@ Now that I have made the possible seem mystical and abstruse, hopefully I will a
 This practice may sound difficult until you think about it and then perhaps it might seem so obvious as to appear trite. But it is neither difficult nor trite, and understanding it again and again, moment to moment, can bang the truth into us, and when we fully get it we will be free. In fact, just letting whatever happens happen is so easy that people can quickly get bored or distracted, thinking there must be something more than this, but this is a key part of realizing what is going on.
 
 <!-- page reader=36 pdf=60 -->
+<!-- Converter note: running header dropped: '36 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=36 pdf=60 -->
 
 Start and perhaps remain with obvious sensations, such as physical sensations. They just show up and check out, don't they? Tune in to this. Allow this quality of things arising and passing on their own to show itself. Notice that whatever is observed is not "me" or "mine". Notice this again and again and again at a rate of one to ten times per second as before.
 
@@ -651,6 +705,7 @@ There is an apparent paradox here relating to effort and surrender. In many ways
 
 For day-to-day reality, the specifics of our experience are certainly important, but for insight into the truth of things in meditation they largely are not. Said another way, it is neither the object of meditation, the causes of the object of meditation, nor the significance of the object of meditation, but the truth of the sensations that make up that "object" which must be understood. Once you can distinguish what is mind and what is body, that's for the most part enough. So, don't get lost in the drama and stories, but know that things come and go, they don't satisfy, and they ain't you.
 <!-- page reader=37 pdf=61 -->
+<!-- Converter note: running header dropped: 'THE THREE CHARACTERISTICS 37', page reader=37 pdf=61 -->
 That is the truth. It is just that simple. If you can just not get caught up in the content and know these simple, basic, and even obvious truths moment to moment, some other wordless and profound understanding may arise on its own.
 
 A useful teaching is conceptualizing reality as six sense doors: touch, taste, seeing, hearing, smelling, and thought. It may seem odd to consider thought as a sense door, but this is much more reasonable than the assumption that thoughts are a "me" or "mine" or in complete control. Just treat thoughts as more sensations coming in which must be understood to be impermanent, unsatisfactory, and not-self. In this strangely useful framework, there are not even ears, eyes, skin, nose, tongue, or mind. There are just sensations with various qualities, some of which may imply these different sense doors for an instant.
@@ -677,6 +732,7 @@ Let's start with faith and wisdom. Lack of faith can lead to cynicism, giving up
 
 Wisdom can become distorted by the intellect and this can lead to harmful or treacherous cleverness and vanity about our insights, which can lead to spiritual bullying and megalomania, rather than mature, heartful wisdom.
 <!-- page reader=39 pdf=63 -->
+<!-- Converter note: running header dropped: 'THE FIVE SPIRITUAL FACULTIES 39', page reader=39 pdf=63 -->
 Lack of wisdom can lead to an overemphasis on acquiring knowledge over practice and direct experience, and desperate attempts to think your way to enlightenment. (Note: Zen koan training at its best is something else entirely.)
 
 You can see that an excess of intellect is often a sign of a lack of faith, and an excess of faith is often marked by a lack of wisdom. When faith and wisdom are in balance there is a heartfelt steadiness, a quality of balanced and genuine inquiry, an ability to persevere, and with these an unmistakable humility. Faith at its best produces deep gratitude for life in all its richness, for its lessons, difficulties, and blessings, and for the chance to awaken. It provides enthusiasm, galvanizes energy, serves as a support in times of trouble, and allows us to move forward without holding back. Faith allows us to realize that some truly brilliant, dedicated, and wise people have come before us and left effective methods and maps that we can follow to achieve what they achieved.
@@ -695,6 +751,7 @@ With insufficient concentration, the mind won't stay with its chosen meditation 
 
 Pay attention to how your practice is going and adjust the levels of energy and concentration accordingly. Finding the balance takes time, and may require regular readjustment as we learn to use the power of our minds. Sometimes it is helpful to be very gentle with our attention, as if we were trying to feel the wind on our skin from the flapping of a nearby butterfly's wings.
 <!-- page reader=40 pdf=64 -->
+<!-- Converter note: running header dropped: '40 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=40 pdf=64 -->
 Sometimes it is helpful to use our attention like a machine gun. Often, we do just fine somewhere in between.
 
 A willingness to tinker with various combinations of energy and concentration produces the necessary personal experience to figure out what helps and what is too much or too little. Many of the problems that meditators ask meditation teachers about relate directly to balancing energy and concentration, so engage with what that might mean and see if you can apply this powerful teaching to help you see clearly.
@@ -711,6 +768,7 @@ A cultivated mind is like a fire. The hotter the fire, the more it can accomplis
 
 Mindfulness is in a category all by itself, as it can potentially balance and perfect the remaining four spiritual faculties. This does not mean that we shouldn't be informed by the other two pairs, but that mindfulness is extremely important.
 <!-- page reader=41 pdf=65 -->
+<!-- Converter note: running header dropped: 'THE FIVE SPIRITUAL FACULTIES 41', page reader=41 pdf=65 -->
 Mindfulness means knowing what is as it is right now. It is the quality of mind that knows things as they are. Really, it is the quality of sensations manifesting as they are, where they are, and on their own. However, initially it appears to be something we create and cultivate, and that is okay for the time being. <!-- Converter note: footnote 4 dropped --> If you are trying to perceive the sensations that make up your experience clearly and to know what they are, you are balancing energy and concentration, and faith and wisdom. Due to energy, the mind is alert and attentive. Due to concentration, it is stable. Faith here may also mean acceptance, and wisdom here is clear comprehension.
 
 Notice that this has nothing to do with some vague spacing out in which we wish that reality would go away and our thoughts would never arise again. I don't know where people get the notion that vague and escapist aversion to experience and thought are related to insight practice, but it seems to be a common one. Mindfulness means being very clear about our human, mammalian reality as it is. It is about being here now. Truth is found in the ordinary sensations that make up our experience. If we are not mindful of them or reject them because we are looking for "progress", "depth", or "transcendence", we will be unable to appreciate what they have to teach, and be unable to do insight practices.
@@ -723,6 +781,7 @@ With respect to training in concentration, we may have faith that we might be ab
 With the faith borne of the experience yielded by strong concentration, we begin to think it might be possible to awaken, so we energetically explore all the sensations that make up our world. With an alert and energetic mind, we mindfully explore this heart, mind, and body just as it is now. Reality becomes more and more interesting, so our concentration grows, and this combination of the first four produces fundamental wisdom. Wisdom leads to more faith, and the cycle goes around again.
 
 <!-- page reader=42 pdf=66 -->
+<!-- Converter note: running header dropped: '42 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=42 pdf=66 -->
 
 The teaching of the five spiritual faculties has also been explored at great length in many books, and there really is a lot of depth and nuance to it. In its simple form, you can easily apply it, and at critical times it can really help. Balance and strengthen. Strengthen and balance. These are the cycles we go through with these faculties, and there is no limit to the level at which they can be mastered.
 
@@ -751,6 +810,7 @@ The seven factors of awakening might be regarded as a pyramid with mindfulness a
 Mindfulness has been covered above, but in terms of practice I will say that mindfulness can be very useful in sorting out which sensations are mental and which are physical. We need to know the elemental sensations that make up our world. This is the crucial foundation of insight practices. Not surprisingly, the first classic insight that leads to all the others is called "knowledge of mind and body" and arises when we learn to clearly distinguish between the two as they occur.
 
 <!-- page reader=44 pdf=68 -->
+<!-- Converter note: running header dropped: '44 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=44 pdf=68 -->
 
 So, with mindfulness we sort out what is somatic, what is visual, what is mental, what is auditory, what is pleasant, what is unpleasant, what is neutral, etc. We can know what is a mental sensation and what is a related physical feeling. We can know what specific mental and physical sensations make up our emotions and where they occur. We can know each physical sensation and the mental impression that follows it. We can know a sight and the mental impression that follows it, a physical sensation that follows it, even a thought and the mental impression that follows it. We can know the intentions that precede physical and mental actions.
 We can know the sensations that imply mind-states, knowing a clear mind as a clear mind, a dull mind as a dull mind, an agitated mind as an agitated mind, a focused mind as a focused mind, an expansive mind as an expansive mind, etc., as each of those mind-states and mental qualities are implied by various aspects of the myriad sensations that arise.
@@ -765,6 +825,7 @@ Noting is the exercise that gained for me the most breaks and insights in my ear
 The practice is this: make a quiet, mental one-word note of whatever you experience in each moment. Try to stay with the sensations of breathing, which may occur in many places, noting these quickly as "rising" (as many times as the sensations of the breath rising are experienced) and then "falling" in the same way. These are the fundamental insight practice instructions. When the mind wanders, notes might include "thinking", "feeling", "pressure", "tension", "wandering", "anticipating", "seeing", "hearing", "cold", "hot", "pain", "pleasure", etc.
 
 <!-- page reader=45 pdf=69 -->
+<!-- Converter note: running header dropped: 'THE SEVEN FACTORS OF AWAKENING 45', page reader=45 pdf=69 -->
 
 Note these sensations one by one as they occur and then return to the sensations of breathing. When walking, note the feet moving as "lifting" and "placing", or as "lifting", "moving", and "placing" as you perceive each of the many sensations of all those processes, noticing other sensations as they arise and returning simply to the sensations of the feet walking.
 
@@ -785,6 +846,7 @@ One of my best insight meditation teachers, Venerable Sayadaw U Rajinda, would h
 
 It was amazing how easy it was to forget that simple instruction, and equally amazing how extremely useful it was when I remembered to follow it. He didn't seem to care about anything other than that I grew to know my reality as it was with great precision and consistency. I knew very little theory then, but during those two weeks I practiced noting quickly all day long and made the fastest progress I have ever made in my life, getting all the way to the very brink of first awakening in a mere fourteen-day retreat.
 <!-- page reader=46 pdf=70 -->
+<!-- Converter note: running header dropped: '46 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=46 pdf=70 -->
 Since that time, I have been a big fan of this particularly direct and down-to-earth method.
 
 There are many techniques for waking up to the truth of our experience, of which noting is just one. I have found noting practice to be extremely powerful and fast, but each person must find what works for them. The trick is to get to know our reality as it is, and what techniques we use to do this do not matter much so long as they work and bring results. What is meant by "results" will be clearly spelled out in The Progress of Insight in Part Four.
@@ -801,6 +863,7 @@ The problem is that labeling something "mindfulness meditation" seems to imply t
 
 In addition to the categories of sensations mentioned above under "Mindfulness", we could also consider consistent investigation of all sensations that seem to have to do with the direction and movement of attention, as well as investigating all sensations that have to do with questioning, wanting, exerting energy, and even the individual sensations that make up the process of investigation itself.
 <!-- page reader=47 pdf=71 -->
+<!-- Converter note: running header dropped: 'THE SEVEN FACTORS OF AWAKENING 47', page reader=47 pdf=71 -->
 These are very interesting objects, as are what are traditionally called the "hindrances".
 
 Texts on meditation generally go into detail about the hindrances to meditation. Here I will mention them only briefly. The hindrances are an extremely important topic, but they can easily begin to seem more ominous than they really are. The hindrances are formally listed as:
@@ -821,6 +884,7 @@ Specifically, noticing the many little rapid sensations that make up sensory des
 
 There is an important shift that happens when we go from caring so much about what is going on, such as judgment, boredom, restlessness, or whatever, and switch to caring about whether we knew the sensations of what was going on. A meditator who doesn't get this might get all stressed about their mind wandering. A more seasoned insight meditator is excited when they can note, "wandering" and perceive the wandering as sensations.
 <!-- page reader=48 pdf=72 -->
+<!-- Converter note: running header dropped: '48 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=48 pdf=72 -->
 See the difference? The same goes for all the other "hindrances", since, if you note them, they aren't hindrances. "Doubt", "fear", "irritation", "dullness", and the like are all great notes to make whenever those arise. You can note them again and again if they tend to linger, and that noting of those qualities is solid insight practice. Yay, noting! In this way, we gradually transform the hindrances from an impediment to practice into a reason to practice, then we transform them into an integral part of the practice itself, and finally we find them as much a basis of wisdom as anything else.
 
 The Buddha was a master of teaching through stories and analogies that were easy for listeners to understand. I am certainly not in his league in this regard, as will be clearly demonstrated by the coming analogy relating to investigation. However, it has its points, and so after much consideration, I have included it here.
@@ -836,6 +900,7 @@ Further, the speed, precision, and playful attitude required for video games is 
 Be like the gamer, not the critical adult. Have fun with your reality and blaze!
 
 <!-- page reader=49 pdf=73 -->
+<!-- Converter note: running header dropped: 'THE SEVEN FACTORS OF AWAKENING 49', page reader=49 pdf=73 -->
 
 When our mindfulness and investigation are on hair trigger, being aware of every little sensation that arises and passes, we are bound to win sooner or later. The motto, "note first, ask questions later," is so helpful if we are to keep practicing precisely without getting lost in the stories. Again, off the cushion the stories can have some value if not taken too seriously. On the cushion, take no prisoners: "Note 'em all, and let God sort 'em out!" This is seemingly extreme but actually very powerful and profound advice. Do not dismiss lightly "The Analogy of Shootin' Aliens".
 
@@ -853,6 +918,7 @@ Should you find that the many instructions and avenues of inquiry I present are 
 We diligently investigate the ultimate truth of our experience, and this can be invigorating once we get into it. Just as playing video games can be very exciting, we have lots of sensations coming in all the time that are just screaming to be understood. When we rise to this challenge, things can really begin to jump.
 
 <!-- page reader=50 pdf=74 -->
+<!-- Converter note: running header dropped: '50 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=50 pdf=74 -->
 
 Once we have sorted out what is mind and what is body and have begun to see a bit of the three characteristics, this can produce lots of energy, the third of the seven factors. This can be a bit scary until we get used to how quick and powerful our minds can be. As mentioned in the five spiritual faculties, energy is a good thing, as it obviously fuels and invigorates our practice. We can almost always call up just a bit more energy when we need it, and this is a good thing to realize. However, being mindful and investigating diligently can also increase energy, so now you have more than one way to go about this. Thank you, seven factors of awakening!
 
@@ -875,6 +941,7 @@ All the above may figure into your reasons for mobilizing energy in practice, an
 
 When energy comes online with mindfulness and investigation, this can produce something called "rapture", which has two general meanings, the first of which relates to deep joy, pleasure, and enthusiasm. These are valuable spiritual qualities. Ye of dark puritanical tendencies take heed of this!
 <!-- page reader=51 pdf=75 -->
+<!-- Converter note: running header dropped: 'THE SEVEN FACTORS OF AWAKENING 51', page reader=51 pdf=75 -->
 It is much easier going on the spiritual path if we are generally enthusiastic, and not overly grim about what we are doing.
 
 This should be no surprise, but somehow it is often overlooked. I'm not advocating hedonistic Epicureanism here (nor particularly condemning it either, if done skillfully), but to walk the spiritual path with a sense of joy, a sense of wonder, a bit of a smile and especially a sense of humor is good for you and everyone who must be near you. Sure, there will be hard times and difficulties that can have good lessons to teach us, but be open to the joy and happiness life can bring.
@@ -890,6 +957,7 @@ All the strange physical sensations, pains, pleasures, movements, visions, light
 Many of these lessons show up once and never again.
 
 <!-- page reader=52 pdf=76 -->
+<!-- Converter note: running header dropped: '52 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=52 pdf=76 -->
 
 Some people can get so serious and fixated on suffering that they fight the pleasant raptures and even cling to the difficult ones. Don't do this! The joy and pleasure that may arise in meditation have wonderful healing aspects to them, and can lead to deep tranquility, concentration, and equanimity, which are all good things that support further practice. On the other hand, you don't want to cling to pleasant states either, as you will just get stuck and be frustrated when they end, which they always do. In general, if you try to fight or cling to raptures you will get stuck, and if you can accept them as they are, you will benefit.
 See equanimity at the end of this list, as well as the expertly written chapter nine of A Path with Heart, by Jack Kornfield , whose whole book is well worth reading.
@@ -908,6 +976,7 @@ Being kind and moral also help develop tranquility, as moral conduct lessens har
 
 This does not mean that agitated, non-tranquil moments are not "spiritual", or that we must adopt some sort of restrained and artificial flatness. Remember, all types of sensations, mind states, and actions are valid phenomena for investigation and real expressions of what is going on.
 <!-- page reader=53 pdf=77 -->
+<!-- Converter note: running header dropped: 'THE SEVEN FACTORS OF AWAKENING 53', page reader=53 pdf=77 -->
 Authentic tranquility comes from a deep understanding of this, but all too often this ideal becomes a dehumanizing exercise in passivity or robotic lack of emotional affect. Real tranquility often comes naturally, though it may be skillfully cultivated as well, such as by just tuning in to that quality as an exercise in calm abiding, or more formally by doing concentration practices and cultivating deep states of stillness and peace, the afterglow of which can be very useful for investigation if we can rouse up a little energy and interest afterwards. Cultivating equanimity of the kind mentioned later is helpful for developing tranquility, as is deepening in pure concentration practices, the second spiritual training. Tranquility, concentration, and equanimity are intimately related.
 
 #### CONCENTRATION
@@ -922,6 +991,7 @@ In this way, we have stability in our ability to investigate, in that it can hap
 As mentioned before, concentration can produce great stability and consistency of mind, and this can lead to equanimity, which is that quality of mind that is okay with things; or balanced in the face of any internal or external painful, pleasurable, or neutral condition, including a lack of equanimity. This may sound a bit strange, but it is well worth considering. Equanimity also relates to a lack of struggle even when struggling, to effortlessness even in effort, to peacefulness even when there is no tranquility. When equanimity is well developed, we are not frightened of being afraid, concerned by being worried, irritated by being annoyed, pissed off by being angry, etc. Phenomena do not disturb space or even fundamentally disturb themselves from a certain point of view.
 I have wept and yet been very equanimous about it, if that helps clarify what I am talking about.
 <!-- page reader=54 pdf=78 -->
+<!-- Converter note: running header dropped: '54 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=54 pdf=78 -->
 Equanimity can be regarded as a meta-perspective able to hold everything else. There are lots of different technical uses of the term equanimity in Buddhism, so watch for its various meanings in different contexts.
 
 There are entire spiritual traditions that involve just tuning in to this basic truth. There can be great value in learning to include the space that holds things, rather than just being caught up in the things themselves. A useful phrase from one of these traditions is "cultivating space-like meditative equipoise". The more we habituate to this way of being, the more we connect with the truth of our minds. Real equanimity has a spaciousness to it, an openness, a flowing, volumetric component that is important.
@@ -937,6 +1007,7 @@ Once again, we are back to knowing this moment just as it is. This "just as it i
 From a pure insight practice point of view, you can't ever fundamentally "let go" of anything, so I sometimes wish the popularity of this misleading and apathy-producing admonition would decline, or at least be properly explained or challenged. However, if you simply investigate the truth of the three characteristics of the sensations that seem to be solid, you will come to the wondrous realization that reality is continually "letting go" of itself. Thus, "Let it go" means, "Don't artificially solidify a bunch of transient sensations." It does not mean, "Stop feeling or caring," nor does it mean, "Pretend that the noise in your mind is not there."
 
 <!-- page reader=55 pdf=79 -->
+<!-- Converter note: running header dropped: 'THE SEVEN FACTORS OF AWAKENING 55', page reader=55 pdf=79 -->
 
 If people start with "just open to it" yet don't develop both strong mindfulness and careful investigation into the three characteristics to gain deep insights, their practice may be less like meditation and more like psychotherapy, day dreaming, cultivated passivity, denial, or even self-absorbed, spiritually-rationalized, neurotic indulgence in mind noise. Noticing again and again the prevalence of this activity and the pervasive and absurd notion that there is no point in trying to get awakened has largely demolished my vision of being a happy meditation teacher in some mainstream meditation center.
 
@@ -951,6 +1022,7 @@ If you are frying yourself on the path of insight, as evidenced by becoming upti
 
 One last thing about equanimity: its near enemy, its deadening impostor, is indifference or apathy. Real equanimity is accepting the full range of the heart and experience, whereas indifference is dry, flat, chilly, dissociative, robotic, and heartless. Real equanimity is extremely honest about what is going on. It is very human, very down-to-earth, very full-spectrum, and very ordinary in most ways. This point is frequently misunderstood. However, being accepting of the full range of the heart doesn't mean acting on whatever impulse comes up. Act only on the impulses of the heart that seem genuinely skillful and kind.
 <!-- page reader=56 pdf=80 -->
+<!-- Converter note: running header dropped: '56 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=56 pdf=80 -->
 Real equanimity is even accepting of the fluxing sensations that make up flatness, strangely enough, but it is more honest about them. This is a fine line, but the point remains.
 
 Plenty of people practice based on a model that idealizes objectifying all feelings and sensations. Because of this ideal, they hold their emotions at arm's length and cultivate immunity or passivity to them. The ideal of "letting it all come and go without attaching any importance to any of it" sounds so very nice, so very "Buddhist". However, instead of cultivating actual equanimity, they accidentally cultivate denial, repression, dissociation, depersonalization, derealization, and a stabilized illusion of some split-off and distant or "objective" observer. This indifference and denial can easily flip over into ugly and treacherous forms of passive aggression.
@@ -966,6 +1038,7 @@ We can use this framework during sits to try to re-calibrate our practice as we 
 It is important to note that only one of the seven factors, namely investigation of the three characteristics, distinguishes training in concentration from training in fundamental insight. When intentionally training in concentration, we decide to be mindful of a limited and specific concentration object, such as the breath, a mental image, or even a rarified state of consciousness. We do not, however, investigate the individual sensations that make up the state of meditating with that object, as the object of focus would dissolve under that investigation and produce insights. If we are not looking for ultimate insights at that point in time, then we should avoid investigating that state.
 However, we do apply energy to stabilize our concentration, and this produces rapture, a characteristic of the early concentration states. We also strongly cultivate concentration, along with tranquility and equanimity, which help us stabilize early states and attain to higher ones.
 <!-- page reader=57 pdf=81 -->
+<!-- Converter note: running header dropped: 'THE SEVEN FACTORS OF AWAKENING 57', page reader=57 pdf=81 -->
 Thus, six of the seven factors of awakening are cultivated by training in concentration, and so concentration practices are often recommended by some teachers as a preliminary training before training in insight for this and other reasons. <!-- Converter note: footnote 6 dropped -->
 
 Training in morality also develops some of the seven factors of awakening, though in a less formally meditative way. To work well in the ordinary world, it is helpful to be extremely mindful of our actions of body, speech, and mind, as well as what effects these actions might produce in the world, so that we can consciously work to craft to the best of our ability the life we want to lead. For obvious reasons, it is helpful to exert energy as we craft our life. We can cultivate rapture with life that allows natural and playful curiosity about the remarkable fact of experience itself. We also cultivate tranquility, the ability to not take life too seriously, to relax, to find a balance between focus and ease that makes for a good life.
@@ -986,6 +1059,7 @@ First, I will consider happiness in the context of the scopes of the three train
 Being able to access as much happiness and peace as we wish when we wish reduces our anger at the everyday world for not providing us with these, making us less needy and greedy. There is also the happiness that comes from seeing the true nature of the sensations that make up our world and thus attaining stages of realization by fundamentally eliminating perceptual distortions that impede appreciation of even the most pleasant experiences.
 
 <!-- page reader=59 pdf=83 -->
+<!-- Converter note: running header dropped: 'THE THREE TRAININGS REVISITED 59', page reader=59 pdf=83 -->
 
 #### RENUNCIATION
 
@@ -1001,6 +1075,7 @@ Still, sometimes people feel that the ordinary concerns of the world require att
 There is also the type of renunciation associated with insight practices, in which we are willing to break from the gross conceptual way of working that is helpful for the scope of the ordinary world, break from the more restricted and refined conceptual and attentional way of working that is necessary to attain stable concentration, and move to perceiving sensations individually and directly, seeing their true nature, however they may present. It is a radical antithesis to the way that some might conceive of renunciation, which can sometimes become aversive, as it involves a commitment to being here, in this body, in this space, in this life, at this time, and making this radical commitment again and again.
 
 <!-- page reader=60 pdf=84 -->
+<!-- Converter note: running header dropped: '60 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=60 pdf=84 -->
 
 This insight-associated renunciation is a subtler and more sophisticated form of renunciation than the other two, yet it is not always easy to convince people that having the option of being with reality is a good idea. While "awakening" generally sounds very appealing, it suddenly sounds strange in the context of seeing all sensations as being utterly transient, a source of pain if we make artificial dualities out of them, and if we mistake transient sensations for an experientially stable, independent self.
 People often conflate the three kinds of renunciation, the most common error being the idea that they must "give up" aspects of the first two trainings (a happy life and fun concentration states) to renounce them in the insight way, in which they see the true nature of the sensations that make up these things. They imagine that they must give up their job or relationship to see their true nature, or that they must not enter high concentration states to see their true nature. This basic conceptual error causes many of the problems that people find on the spiritual path, which brings me to the three forms of suffering.
@@ -1015,6 +1090,7 @@ This form of suffering is gradually relieved by the stages of awakening, as clar
 
 The suffering of the ordinary world can be extremely unpredictable, and working to relieve it is a very complex business, the work of a lifetime, or, for those who emphasize rebirth, the work of eons. The suffering related to being unable to access refined altered states of consciousness is mitigated by simply taking the time to learn the necessary skills and then refining them until they are accessible to us when we wish.
 <!-- page reader=61 pdf=85 -->
+<!-- Converter note: running header dropped: 'THE THREE TRAININGS REVISITED 61', page reader=61 pdf=85 -->
 Practically, there are some limits to these states, particularly as they are transient and thus end.
 
 The basic states attainable by training in concentration can be very thoroughly mastered within a lifetime and even within a few years or perhaps months for those with talent and diligence. The stages of awakening are relatively permanent (or as permanent as they can be with a biological brain, which is clearly impermanent, but it is not necessary at this point to go into a discussion of mind and biological brain). Once the stages of awakening are attained, that aspect of our suffering is forever eliminated and never arises again. This can be accomplished by those who take the time to learn the skills necessary to see individual sensations clearly and are willing to work on that level.
@@ -1030,6 +1106,7 @@ There are three ways in which words such as "awakening" or "enlightenment" are u
 
 Some traditions endow the very high concentration states an ultimate status. I also advocate strongly against this, as did the Buddha, who saw the limits of those states during his years of practice before he became a Buddha. The concentration states can be so compelling and seductive, causing some people to imagine they are awakened in the non-dual sense when they are merely having temporary unitive, vast, or extremely subtle experiences (experiences where reality did something that was sufficiently lacking in specific qualities or intensity to be clearly discerned, here termed "unknowing experiences").
 <!-- page reader=62 pdf=86 -->
+<!-- Converter note: running header dropped: '62 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=62 pdf=86 -->
 Thus, I strongly suggest that such attainments never be associated with the language of enlightenment or awakening in any way.
 
 Rather, I define awakening as permanently eliminating the basic perceptions that either duality or unity is the answer, and thus attaining to permanent realizations that are unshakable within the limits of biology. Awakening has nothing whatsoever to do with how things manifest and everything to do with basic understanding of those things. I devote an entire chapter to explaining this more fully, but it is important for the discussion between here and there to have been introduced to the strict and formal definition of awakening that I will be using.
@@ -1044,6 +1121,7 @@ It is common to hear of people trying to apply one piece of advice to a scope fo
 I thought it would be fun to envision the three trainings as very cartoonish, westernized, postmodern characters who still have a pretty confused and conflicted conception of the Buddhist path and have them critique each other and then talk with each other about ways that they could reinforce each other. I will do this in the form of a very short play in one act. I have exaggerated and dichotomized their issues with each other for comic effect. Realize that the humorous aspects of the play arise from gross misunderstandings of the three trainings, misunderstandings that are very common as the teachings of the Buddha come into the West, and also persist to some degree in their countries of origin. Hopefully, you will see through the humor to the important points being illustrated.
 
 <!-- page reader=63 pdf=87 -->
+<!-- Converter note: running header dropped: 'THE THREE TRAININGS REVISITED 63', page reader=63 pdf=87 -->
 
 #### THE PLAY
 
@@ -1070,6 +1148,7 @@ Insight : Who cares is exactly my point! There is no separate, permanent self th
 Morality : I know you are, but what am I?
 
 <!-- page reader=64 pdf=88 -->
+<!-- Converter note: running header dropped: '64 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=64 pdf=88 -->
 
 Insight : Exactly!
 
@@ -1116,6 +1195,7 @@ The first truth is the fact of suffering , dissatisfactoriness, misery. Hey, did
 
 Plenty of people balk at this, and say that they do lots of things because of reasons other than suffering. I suppose that to be really correct I should add in ignorance and habit, but these are intimately connected to suffering or dissatisfaction. Perhaps there is something more to this first truth that they may have missed on first inspection, as it is a deep and subtle teaching.
 <!-- page reader=66 pdf=90 -->
+<!-- Converter note: running header dropped: '66 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=66 pdf=90 -->
 To understand this first truth is to understand the whole of the spiritual path, so take the time to investigate it.
 
 The basic gist of this truth from a relative point of view is that we want things to be other than they are, and this causes pain. We want things that are nice to last forever. We want to get what we want and avoid what we don't want. We wish bad things would disappear faster than they do. These are all contrary to reality. We all age, get sick, die, have conflicts, constantly scramble to try to get something (greed), get away from something (hatred), or tune out from reality altogether (ignorance). We are rarely if ever perfectly content with things just as they are. These are the traditional, relative ways in which suffering is explained.
@@ -1131,6 +1211,7 @@ They reject the valid insights that they themselves have gained through valid pr
 
 There is a flip side to suffering that can help, and that is compassion, the wish to be free of suffering. Wherever there is suffering there is compassion, though most of the time it is distorted by the confused logic of the process of identification and illusory separation which is based on poor perception.
 <!-- page reader=67 pdf=91 -->
+<!-- Converter note: running header dropped: 'THE FOUR NOBLE TRUTHS 67', page reader=67 pdf=91 -->
 More on this in a bit, but it leads directly to the second truth of the noble ones, the cause, or source, of suffering.
 
 #### TRUTH NUMBER TWO: THERE IS THE CAUSE OF SUFFERING
@@ -1147,6 +1228,7 @@ As stated earlier, a helpful concept here is compassion, a heart aspect of the p
 We might conceive of this as compassion having gotten caught in the loop of the illusion of duality. This is sort of like a dog chasing its tail. Pain and pleasure, suffering and satisfaction always seem to be "over there". Thus, when pleasant sensations arise, there is a constant, compassionate, deluded attempt to get over there, to the other side of the imagined split. This is fundamental attraction. You would think that we would just stop imagining there is a split, but somehow that is not what happens. We keep perpetuating the illusory sense of a split even as we try to bridge it, and so we suffer.
 
 <!-- page reader=68 pdf=92 -->
+<!-- Converter note: running header dropped: '68 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=68 pdf=92 -->
 
 When unpleasant sensations arise, there is an attempt to get away from "there" (or even "here"), a mental pressure that attempts to widen the imagined split. This will never work, because the split doesn't exist, but the way we hold our minds as we try to get away from that side is painful, and this is fundamental aversion.
 
@@ -1165,6 +1247,7 @@ This is sometimes referred to as the "Law of Karma". "Karma" is a word with many
 When taking action of body, speech, or mind, examine what the consequences might be for yourself and others, and then take responsibility for those consequences. It's a tall order and an important practice to engage in, but don't get overly obsessive about it. Remember the simplicity of the training in morality, which boils down to: if you can't help, at least do no harm. Train in kindness, generosity, honesty, and clarity, and gain balance and wisdom from the other two trainings as you go.
 
 <!-- page reader=69 pdf=93 -->
+<!-- Converter note: running header dropped: 'THE FOUR NOBLE TRUTHS 69', page reader=69 pdf=93 -->
 
 Sometimes exploring suffering and desire can be overwhelming. Life can sometimes be extremely hard. In these moments, try turning towards the heart side of the equation: compassion and kindness. Connect with the part of your heart that just wishes the suffering would end and feel that deeply, especially as it manifests in the body. Just this can be profound practice. There are also many other good techniques for cultivating a spaciousness of heart that can bear anything, such as formal loving-kindness practices. I recommend Sharon Salzberg's Loving-Kindness: The Revolutionary Art of Happiness for instructions on basic practices designed to help us connect to the heart side of practice.
 Finding these techniques and practicing them can make the spiritual path much more bearable, pleasant, and rewarding, and this can help us to persevere, gain deep insights, be able to integrate them into our lives, and use them to benefit others. <!-- Converter note: footnote 8 dropped -->
@@ -1179,6 +1262,7 @@ Done is what has to be done. Gone, gone, gone beyond, and all of that. All being
 
 Now, it must be said that the Buddha also praised those who had mastered the other two trainings to some degree and thus eliminated what suffering could be eliminated by those methods. Even very accomplished and transformed beings can benefit from mastering the concentration states. However, there are some complex and difficult issues related to eliminating all the ordinary suffering in the world while there are still living beings (such as yourself), and these issues are thus related to mastering the first training, which is an ongoing undertaking.
 <!-- page reader=70 pdf=94 -->
+<!-- Converter note: running header dropped: '70 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=70 pdf=94 -->
 It is because of this issue that such teachings as the bodhisattva vow arose.
 
 #### TRUTH NUMBER FOUR: THE NOBLE EIGHTFOLD PATH
@@ -1223,6 +1307,7 @@ Choiceless awareness practice, in which we investigate whatever arises without a
 For those taking a more structured approach, some of the axes we can move along are the degree to which we include physical or mental sensations in meditation, whether we focus narrowly or use a more open field of attention, and whether we move the attention around or keep it in roughly the same place, and what we do with that attention when objects arise and vanish.
 
 <!-- page reader=72 pdf=96 -->
+<!-- Converter note: running header dropped: '72 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=72 pdf=96 -->
 
 The main advantage of trying to focus primarily on physical sensations, such as the breathing process, the sensations of walking, the points of contact with the floor, or the sensations of our physical body in general, is that these are much less susceptible to story-making than observing mental sensations. As my friend Vince wanted me to point out, the location of the physical sensations we choose can have important energetic implications. Noticing the top of the head or the breath at the nostrils may be more energy-producing than noticing the sensations of our feet or of breathing in the abdomen.
 Similarly, noticing the breath in our abdomen and the sensations of our feet may be more grounding and centering than noticing our breath at the nose area or paying attention to the top of the head.
@@ -1238,6 +1323,7 @@ There are many other types of physical objects that may be investigated, includi
 We may also take sights as object, such as the colors on the back of our eyelids or, if our eyes are open, whatever visual sensations present themselves. These are also impermanent, and if we are good at this we may even see our visual world presenting itself like the frames of a movie or a complex, flickering, organic patchwork of shifting impressions.
 
 <!-- page reader=73 pdf=97 -->
+<!-- Converter note: running header dropped: 'OBJECTS FOR INSIGHT PRACTICES 73', page reader=73 pdf=97 -->
 
 Another consideration is whether to use a narrow or broad focus of attention. The advantage of a narrower focus of attention for beginners is that it can exclude many distractions. We may get very good at seeing certain types of objects, such as the sensations of breathing in the abdomen or beneath the nostrils, and this is just fine and even a very good idea. Such one-pointed practice is routinely recommended, and some people, such as myself, have a natural inclination toward this style.
 
@@ -1252,6 +1338,7 @@ That said, some teachers only teach one practice, usually the one that worked fo
 
 On a related note, I have advocated figuring out what works for you, considering how you are built and where you are. I do, however, recommend moderation in this. For instance, you might sit down to meditate and then decide that you are just a bit sleepy, so you stand up, and then you settle down a bit, and a few minutes later you sit down again. Then a minute later you decide you really don't like that little pain in your knee and so you lie down, and so it goes. Such practice, if you can call it that, is unlikely to be of benefit, so try to pick a posture and stick to it within reason. Patience with pain and discomfort is the doorway to achieving higher levels of equanimity later, albeit in some medically safe way.
 <!-- page reader=74 pdf=98 -->
+<!-- Converter note: running header dropped: '74 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=74 pdf=98 -->
 The ability to stay with our chosen practices also applies to meditation objects, particularly when you are starting out. There is a lot to be said for cultivating this basic level of self-control and discipline. Without it, we can end up shifting our practice habits every time our investigation begins to hit too close to home.
 
 #### WHEN, WHERE, AND FOR HOW LONG?
@@ -1269,6 +1356,7 @@ Luckily, meditation is an extremely portable endeavor. You don't have to lug aro
 
 While I have come to appreciate "ideal" meditation conditions and their obvious benefits, I have also had profound insights and extraordinary experiences in places that would hardly be considered ideal (such as in the break room at work, or while brushing my teeth).
 <!-- page reader=75 pdf=99 -->
+<!-- Converter note: running header dropped: 'OBJECTS FOR INSIGHT PRACTICES 75', page reader=75 pdf=99 -->
 While I appreciate the additional depth of long periods of uninterrupted practice, I am certain that being able to make use of little bits of time here and there has done much to move things along.
 
 I have sometimes meditated when reclining before sleep, when reclining in the morning before I get up, when I wake up in the middle of the night, before catnaps on the couch, during lectures and meetings (noting boredom), and in the lounge of the school I attended before afternoon classes. Walking down the hall between patients is a great time to meditate, center, reconnect with loving-kindness, and steady attention. I have concluded that five minutes of really engaged, clear, and focused practice in poor circumstances can often produce more benefits for me than an hour of poor, vague, and distracted practice in "optimal conditions".
@@ -1288,6 +1376,7 @@ Some may stress traditional renunciation or even ordination into a monastic orde
 
 Hierarchy is a huge topic when dealing with any organization, community, and teacher-student situation. Hierarchies vary widely in the degree to which they promote real spiritual development, growth, and good practice in those who enter them. Some hierarchies are very natural. When I was in calculus class in high school, the teacher knew calculus, while I did not. I wanted to learn calculus, and she taught me calculus. Roles and expectations were straightforward.
 <!-- page reader=77 pdf=101 -->
+<!-- Converter note: running header dropped: 'ON TEACHERS 77', page reader=77 pdf=101 -->
 I followed along with her lectures, did the homework, and took the tests. She got paid from the community's taxes. Good learning occurred. If anything, she was the one who was exploited, given how little teachers are paid where I grew up. Still, it was healthy as teaching situations go.
 
 Similar situations occur in good, healthy hierarchical meditation teaching situations, and those can be found. To pretend that we must dispense with hierarchies altogether is therefore naive and simplistic. If we did then we could never learn anything from another who undeniably had more training and experience than we do. It's a ridiculous idea if you parse it out with some clear thinking.
@@ -1303,6 +1392,7 @@ Some teachers will speak openly about attainments, and some may not. Some teache
 
 Some may seem to have serious personality disorders, and others may seem highly self-actualized in the psychological sense: sane and mature. Some are charismatic, while others may be distinctly lacking in social skills and charm.
 <!-- page reader=78 pdf=102 -->
+<!-- Converter note: running header dropped: '78 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=78 pdf=102 -->
 Some may readily give us extensive advice, and some just listen and nod. Some may really "look the part" with robes, hats, and whatever hairstyle you associate with a guru, while others look more like something that just crawled out of a dive bar, prison, mental institution, dark alley, or corporate boardroom. Some seem the living embodiment of gentleness and love, and others may piss us off on a regular basis. Some teachers may instantly click with us, while others just leave us cold. Some teachers may be willing to teach us, and some may not.
 
 As far as I can tell, none of these apparent features of various teachers are related in any way to their meditation ability or to the depths of their understanding or attainment. While it is basically guaranteed that you will judge meditation teachers by their covers, recognize this and try to do better. It's possible that all these aspects appear to us to help us identify within ourselves the habitual projections and expectations within which we operate. It's well worth getting to know ourselves in relation to whatever it is a given teacher might kick up in us. However, if they are kicking up too much stuff, maybe that is just a poor fit and you need to find another one.
@@ -1316,6 +1406,7 @@ Even worse are the teachers that engage in spiritual bullying and who may even e
 
 Another thing about teachers is that they only know what they know. If we use the scopes of the three trainings to examine this, we may find that some teachers may have a good grasp of some of these scopes and not have a good grasp of the others. In fact, mastery in each area guarantees nothing about mastery in the others. It is worth being realistic about this fact, and so I will go on and on about it later. I know some great insight teachers whose concentration skills suck.
 <!-- page reader=79 pdf=103 -->
+<!-- Converter note: running header dropped: 'ON TEACHERS 79', page reader=79 pdf=103 -->
 I know teachers who have awesome concentration skills but are still somewhat lacking in deep insight. I know some paragons of morality that are not that well developed in meditation. I know some extremely strong meditators who are not that well-developed in morality. In other words, it is easy to imagine that just because someone may have meditation skills in one specific area that they might magically know and be good at all sorts of other things. I have great skepticism about these sorts of assumptions and plenty of real-world evidence upon which to doubt them.
 
 It is easy to imagine that just because they are ethically impeccable that they have some understanding of deep wisdom, and conversely it is easy to imagine that just because they have some deep wisdom they will be moral. As the ongoing Pragmatic Dharma experiment has shown in spades, it is easier to develop strong concentration and insight than it is to develop strong morality, or simply basic kindness for that matter. There are those who have a strong degree of mastery of all three, and those are people to seek out and learn from whenever possible.
@@ -1328,6 +1419,7 @@ However, were a Rated XXX teacher to behave like the Rated XXX teacher they are,
 
 When we interact with teachers, we may wish to consider which of their areas of expertise we wish to draw from, that is, which of the three trainings we want help with. In fact, I think it's very important to be clear about this from the outset, so that when we go in to talk with a teacher, we can ask questions from the correct conceptual framework and fit their advice back into the correct framework.
 <!-- page reader=80 pdf=104 -->
+<!-- Converter note: running header dropped: '80 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=80 pdf=104 -->
 If we ask a teacher about how to attain to some high state and they mention tuning in to boundless joy during meditation, and we then try to do this when driving to work and crash into the rear of the car of the poor commuter in front of us, we have not followed their advice properly or skillfully.
 
 Similarly, we may wish to explicitly ask our teachers if they are skilled in the aspect of the specific training we are interested in mastering and to what level. Obviously, not all will be honest when answering this question for various reasons. If they say something like, "No, I don't know enough to speak on that level, as my own abilities are not that strong yet," then at least you know to seek advice elsewhere, unless of course they are lying to you. I have much more respect for a teacher who once told me that he didn't feel qualified to teach me than for the numerous teachers who were not qualified to teach me who either didn't realize this or tried to pretend otherwise.
@@ -1352,6 +1444,7 @@ This sort of straightforward approach to spirituality is extremely practical, gr
 Traditional monastics will almost never discuss their practice directly, though some will give hints, some of which are glaring, and the talk and gossip around monasteries will often involve guesses and rumors about who knows what.
 
 <!-- page reader=81 pdf=105 -->
+<!-- Converter note: running header dropped: 'ON TEACHERS 81', page reader=81 pdf=105 -->
 
 Teachers can generally tell if you are serious and if you have clearly thought through what you want. For instance, it takes about ten seconds of someone asking a meditation teacher for advice on their emotional stuff for the teacher to realize that this person is interested in working on conventional happiness, that is, psychological or emotional well-being, and not in learning or doing insight practices. There is nothing wrong with working on emotional well-being, and you certainly need a baseline of it to be able to progress in meditation practice; but, if it's your priority, you may need to first focus on strengthening your training in morality before embarking on insight practices.
 Similarly, it takes few conversations with a student to figure out if they are following your advice or not, so don't think you can fool them. If you don't like their advice, better to tell them that and explain why, so that they can address the issue either by modifying their advice or by further explaining why they feel their advice might be helpful.
@@ -1365,6 +1458,7 @@ So, if you have some odd interaction with someone in a teacher role, it might be
 
 Their own practice might be in a strange or difficult place and they might not be able to fully control the bleed-through from that. So, if something seems off in an interview or interaction, consider gently asking what is going on. They might not tell you, and they might not even know or be able to identify the reason for the difficulty at that moment or ever (check out Blink, by Malcolm Gladwell, for fascinating information on how we try to retrospectively explain our behavior and just make things up).
 <!-- page reader=82 pdf=106 -->
+<!-- Converter note: running header dropped: '82 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=82 pdf=106 -->
 It might be that that's the way they are, but at least considering the issue shows that you have enough of a meta-perspective to come up with a broader assessment of what is happening at that moment rather than personalizing it and backsliding to reactivity.
 
 However, it is also possible that something about that interaction is in fact personal in relative terms, meaning that the reaction is about you and your way of being in that interaction. What personal, meditative, psychological or other things were going on that influenced each part of this book as I wrote it? I am certain I couldn't tell you everything that influenced the tone and presentation of each part, and in person in real-time my assessment would probably be just as inaccurate and incomplete.
@@ -1379,6 +1473,7 @@ They deny crediting the rigorous path they followed with their current realizati
 
 It's an unfortunate, if unconscious, form of deception and undermines the precious real estate of others' minds. There are also those with previously cultivated training who claim to have never practiced anything.
 <!-- page reader=83 pdf=107 -->
+<!-- Converter note: running header dropped: 'ON TEACHERS 83', page reader=83 pdf=107 -->
 It's just a question of time to see if their approaches and teachings will lead to sustainably realized, behaviorally-transformed followers.
 
 There is also a subtle (or perhaps overt) form of what I will loosely term arrogance on the part of some teachers who now teach from some impressively high perspective just to highlight what they have attained and even though the perspective they are currently teaching from wasn't one that would have remotely helped them when they were coming up in their practice. However, as this new way of perceiving reality is now at the forefront of their experiencing, it is very compelling and fascinating. Never underestimate the mind's ability to grip tightly the fruits of practice and cause serious trouble with them.
@@ -1393,6 +1488,7 @@ As the practices of those in teaching roles develop and change, they may go off 
 This can cause a lot of confusion and resentment in those who don't appreciate the fact that we each are developing our minds and our hearts to fit with our visions of what we think is possible and skillful, and this applies equally to people we think of as dharma teachers or dharma friends.
 
 <!-- page reader=84 pdf=108 -->
+<!-- Converter note: running header dropped: '84 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=84 pdf=108 -->
 
 Similarly, it is not that uncommon these days for teachers, mentors, or role models to declare that some previous thing that they believed and spoke of with such certainty no longer feels to be completely or even partially true, be it something on the nature of reality, practice, or their own attainments. Predictably, this too can cause much confusion, judgment, anger, and resentment. The dilemma faced by mature and advanced practitioners, who understand and are sympathetic to the fact that this can cause a lot of confusion, is how to respond to this situation.
 
@@ -1409,6 +1505,7 @@ I have known very advanced teachers who were better at teaching students in the 
 It is not always obvious to which part of the funnel a teacher is teaching. I had a teacher who liked to read the Frog and Toad children's books during her dharma talks. Her style would have seemed about as wide-ended as it gets. Yet, the gently spoken and simple words she spoke had great profundity on many levels, and some points she made would only make sense to me years down the road and much farther along my path. As Kenneth points out, there is room in the meditative ecosystem for teachers in all parts of the funnel. As you practice, you will likely move from the wide end to the narrow end, and, as you move, you may need to draw on the support of different teachers and communities who are more suited to where you find yourself.
 
 <!-- page reader=85 pdf=109 -->
+<!-- Converter note: running header dropped: 'ON TEACHERS 85', page reader=85 pdf=109 -->
 
 We need kindergarten teachers as much as we need graduate school teachers, as well as all the teachers for the grades in-between. We also wouldn't necessarily expect graduate school professors to do a good job teaching kindergarten and vice versa, though some do both well. I am implying no hierarchy with this funnel model, just pointing out the general issues so that you may better understand how to interact with teachers.
 
@@ -1429,6 +1526,7 @@ I began Buddhist meditation practice with a nine-day intensive retreat and I am 
 
 I often think of the momentum that retreats generate in terms of rolling a boulder up and over a hill. If you get a long running start, pushing hard the whole way, you are more likely to be able to get the boulder rolling fast enough so that it rolls over the hill in one straight shot.
 <!-- page reader=87 pdf=111 -->
+<!-- Converter note: running header dropped: 'DAILY LIFE AND RETREATS 87', page reader=87 pdf=111 -->
 If you push intermittently or half-heartedly, the boulder is likely to roll back when you get to the steep part of the hill, but you have worn the hill down a bit, and you may also be a bit stronger for the exercise. Thus, it is possible to wear down the hill given enough time, but it is much faster to simply power over it the first time and move on to the next hill. I know of no obvious benefits from slow practice that fails to gain some footholds in the territory of concentration or insight.
 
 Those who take the "wear down the hill" approach may eventually lose faith and interest, having done much work to little effect. Those who really apply themselves and cross a few hills early on through focused and consistent effort, such as retreats or solid daily life practice, will have more of a sense of accomplishment and empowerment, and may have even put in less total time and effort than those who tried to wear down the hill. This irony should not be lost on those who want to be smart about developing their meditative skills.
@@ -1452,6 +1550,7 @@ Second, every retreat center and tradition has its shadow aspects and downsides.
 I have been to another center where at times I have been the only meditator in the meditation hall, requiring me to have more self-motivation and discipline. Another monastic center I have been to has the whole male hierarchy thing going on which can trigger all sorts of reactions from both male and female retreatants.
 
 <!-- page reader=89 pdf=113 -->
+<!-- Converter note: running header dropped: 'A FEW ODDS AND ENDS ABOUT RETREATS 89', page reader=89 pdf=113 -->
 
 Then there are the neurotic issues around food, a huge topic, of which vegetarian versus non-vegetarian is just the tip of the iceberg. As an aside, I personally don't think that eating meat is likely to interfere with most people's meditation abilities, but it certainly is not great for the animals or the environment, or likely to strengthen our efforts at advocating for and living by a non-harming ethic. I personally have waxed both vegetarian and omnivorous along the way, and can't predict what I will eat in the future with certainty. Take your best guess about what balances your health with the health of the planet.
 
@@ -1465,6 +1564,7 @@ There is nothing like interacting with others to show us our blind spots in rela
 
 The crucial point is to realize that great practice can occur in conditions far from perfect, particularly if we realize that all the sensations that make up these inputs and our reactions to them are all worthy of investigation and thus as much a source of ultimate and often relative wisdom as any other sensations. I have rarely had what I considered perfect practice conditions, but I have done well and you can, too. That said, some centers, retreats, and teachers are better than others, and it is worth exploring and asking around. The quality of retreat centers can also vary with time, since institutions, like people, can also mature, morph, and decay; so this can add further confusion.
 <!-- page reader=90 pdf=114 -->
+<!-- Converter note: running header dropped: '90 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=90 pdf=114 -->
 All these aspects can be particularly distracting and distressing for a first-time retreatant who may have naive hopes, however unacknowledged, of walking into the Garden of Eden, sitting with the Buddha, and hanging out with the most evolved individuals on the planet.
 
 When off-retreat, progress is still possible, particularly if we have used retreats to get past some of the initial hurdles (hills) and gotten a taste of what is possible. Do not underestimate the value of careful and honest awareness of what we are going through during our life off the cushion. I know a few very solid practitioners who did it all in daily life without retreats, but with very strict technique for every second they could spare along with good time-management skills and innate talent.
@@ -1479,6 +1579,7 @@ I personally haven't been to Burma as of writing this, though I have been to ple
 
 I should also mention that it is common these days for logistical and financial reasons for people to go on retreats at centers and with teachers that teach a technique different from the one they decide to practice when they go there. To use a common example, people go on easily accessible and financially doable ten-day retreats in the Goenka tradition, which teaches meditation on the breath for three days followed by a body scanning meditation technique, yet do some other practice, such as noting.
 <!-- page reader=91 pdf=115 -->
+<!-- Converter note: running header dropped: 'A FEW ODDS AND ENDS ABOUT RETREATS 91', page reader=91 pdf=115 -->
 Or people go to an IMS or Spirit Rock retreat with a laid-back teacher advocating a more relaxed version of practice than we might get out of a book such as this one, and, instead of following along with that center and teacher's approach and instructions, might have a hardcore attitude involving rapid, blazing investigation.
 
 There are ethical and practical problems with using available and more affordable retreat facilities to do your own practice. For example, if you are doing some technique other than what the teacher is teaching, that teacher might not be able to identify the territory you are likely to get into and the potential traps and side effects of the practice you are doing, so you reduce the chances that you will get good guidance if you run into anything unusual, complex, difficult, or destabilizing. For example, the laid-back teacher with a gentler style may not be expecting or even know how to handle the potential energy imbalances and irritability that more rapid and hyper-investigative styles can produce.
@@ -1494,6 +1595,7 @@ Thus, discord, prejudice, disharmony, tension, disconnection, resentment, bitter
 For all these reasons, I ask that you please avoid using centers for practices other than those they teach. While logistics, finances, and scheduling issues may make you think using centers in this way is a really good idea, please don't. I recommend that you try to find places to practice that embrace the style you practice, the attitudes you bring, the techniques and concepts that you use, as things will go much better and the world of meditation will be happier and hopefully healthier.
 
 <!-- page reader=92 pdf=116 -->
+<!-- Converter note: running header dropped: '92 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=92 pdf=116 -->
 
 The flip side of this advice is, if you have access to retreats where they are doing something other than what you generally do but that is still reasonable and time-tested, give that a shot. You might just be surprised by what happens. While there is something to be said for cross-pollination, at this point the meditation world is not quite there, and so instead bad feelings and possibly bad outcomes are increased.
 
@@ -1528,6 +1630,7 @@ Meditation Schedule
 - 10:30 p.m. Recline
 
 <!-- page reader=93 pdf=117 -->
+<!-- Converter note: running header dropped: 'A FEW ODDS AND ENDS ABOUT RETREATS 93', page reader=93 pdf=117 -->
 
 Reminders:
 
@@ -1562,6 +1665,7 @@ Gradually reintroduce yourself to situations that involve more interaction and s
 
 If you find yourself experiencing bad effects after a retreat due to overly quick re-entry, do your best to find time when you can close your eyes, lie down, and reduce the stimulation. Bringing the energy down from the upper parts of your body (head, eyes, mouth, throat) to the lower parts (chest, stomach, pelvis, legs, feet, hands) will likely help. Warm baths help. Soothing music and mellow surroundings may help. Silence is golden. As a voice said to me once in a dream, "There are very few problems in your life that don't benefit from the proper application of silence."
 <!-- page reader=95 pdf=119 -->
+<!-- Converter note: running header dropped: 'POST-RETREAT ADVICE 95', page reader=95 pdf=119 -->
 Post-retreat is one of those times.
 
 Retreat settings can also normalize unusual language, concepts, behaviors, modes of dress, and paradigms in us to such a degree that we may forget that the rest of the world wasn't on that retreat and didn't just go through what we did. Thus, it can be easy to assume that everyone in the world will now be as excited as you are about meditation and about your experiences, an assumption that rarely works out. Similarly, descriptions of experiences we have on retreats may not sit well with those who weren't there, so be sensitive to this and employ appropriate discretion in what you share and with whom about the more unusual aspects of the retreat, or you, like me, may learn the hard way how socially toxic this can be.
@@ -1589,6 +1693,7 @@ Sitting has the quality of being more energy-producing than reclining, and less 
 There are many postures even within the category of sitting, for example in a chair with our back off the backrest or with our back on the backrest (a totally reasonable option for those with musculoskeletal issues that prevent sitting for long periods of time in other postures), in lotus position, in half-lotus position, sitting "Indian Style" with our legs crossed, in the "Burmese" or "friendly" position which is like the cross-legged position except that our feet are both on the floor one in front of the other, in a kneeling position with or without a bench, etc.
 
 <!-- page reader=97 pdf=121 -->
+<!-- Converter note: running header dropped: 'POSTURES 97', page reader=97 pdf=121 -->
 
 Many traditions, for unique and often valid reasons, make a big deal about exactly how you should sit, with some getting particularly picky about such things. The aspects that seem to matter most are that you can sustain the posture, that your back be fairly straight so that you can breathe well, and that you are not causing permanent damage to your body. Aches and pains are common in meditation, but if they persist for a long time after you get up from sitting, particularly in your knees and back, seriously consider modifying your sitting posture. Don't underestimate the damage you can do to your body by pushing through too much pain and what is reasonable for your body.
 At a more advanced level, sitting posture is a whole complex art and science, and it is true that sometimes extremely subtle changes in your sitting posture can produce profound changes in your energetics, awareness, and practice in general. Certain stages of practice can also cause profound changes in how well we sit and how it feels, as will be explained in detail later.
@@ -1601,6 +1706,7 @@ In my own practice, I started out walking very slowly and ended up walking relat
 
 Walking is a great time to check out intentions and their relationship to actions, as walking involves a complex and interesting interplay between these. Deconstructing how the sense of a doer is created is directly related to noticing how intentions arise naturally and lead to actions that arise naturally, and this is something that walking teaches well.
 <!-- page reader=98 pdf=122 -->
+<!-- Converter note: running header dropped: '98 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=98 pdf=122 -->
 If you are having problems staying grounded when walking, I recommend focusing primarily on the physical sensations in the feet and legs, particularly the sensations of contact between the soles of the feet and the ground or floor. Really watch it on the turnarounds if you are walking back and forth, and when going through doors if there are doors, as these are times when people tend to space out. Don't! These moments are excellent for giving rise to insights. I tend to prepare for turnaround about two steps before I get there, ramping up the awareness to not space out, and have found this helps a lot.
 
 Do not underestimate walking meditation. In fact, most people who go on retreats where there is walking practice totally blow it when it comes to the walking, as they don't think of it as being useful or as powerful as sitting, but in this they err. Walking has so many obvious, clear, strong, complicated, full, rich sensations occurring that it would seem hard to really screw it up. Yet, as the strength of people's effort at moment-to-moment concentration and investigation can paradoxically fall off in comparison to sitting, this break in the continuity of mindfulness can cause people to regress in their practice and throw away many easy opportunities for insight. Of all the insights I ever had in my whole practice to date, the very most important one happened while walking.
@@ -1623,6 +1729,7 @@ I resolve that for this hour I will consistently investigate the sensations that
 liberating insights for the benefit of myself and all beings.
 
 <!-- page reader=100 pdf=124 -->
+<!-- Converter note: running header dropped: '100 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=100 pdf=124 -->
 
 Resolutions like this add a great deal of intentionality to practice. They galvanize energy and seem to work at some more subliminal or subconscious level to help keep us on track. I have also found that I can use resolutions in my daily life to good effect. For instance, when I was studying for a medical school exam, I would resolve, "For this hour, I will study this hematology syllabus so that I may increase my knowledge and skill as an aspiring doctor and thus be less likely to kill patients and more likely to help them live."
 
@@ -1634,6 +1741,7 @@ I would like to thank Joseph Goldstein for his soft-spoken instruction to dedica
 
 ## Part II: Light and Shadows
 
+<!-- Converter note: page dropped, page reader=102 pdf=126 -->
 <!-- page reader=103 pdf=127 -->
 
 ### INTRODUCTION TO PARTS TWO THROUGH FIVE
@@ -1646,6 +1754,7 @@ The practical reason for including Part Two at all is that what often happens be
 Thus, as one small dissenting voice against the tide, I have included Part Two to help those who want to go deeper than many around them and avoid the numerous cultural sidetracks and disempowering voices that will keep them from achieving their goals. It is as much a laundry list of my pet peeves as it is anything else, but I am happy to own my neuroses in part by openly disclosing them to you. While I may be fooling myself, I think this section, while appearing a bit harsh and perhaps disrespectful to those uncomfortable with examining their assumptions, is likely to be helpful to those who wish to go against the stream and become an actual meditation master.
 
 <!-- page reader=104 pdf=128 -->
+<!-- Converter note: running header dropped: '104 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=104 pdf=128 -->
 
 The real dangers that come from using a forthright tone are that it could alienate readers for whom such a tone is simply not helpful as well as those who could really benefit from such a tone but do not want to admit this. Worse, it may cause others to agree too strongly, thinking, "Oh, yes, even though that Daniel guy sometimes writes like a raving lunatic, he and I are really on the same side. We know what's going on. Those over there are the ones who really need to hear this." Such polarized attitudes are contrary to the cultivation of actual wisdom. My purpose here is to raise awareness and inspire dialogue.
 
@@ -1662,6 +1771,7 @@ In these next five parts, I will often mention very specific high states and att
 
 It has become almost taboo to mention any degree of actual attainment or mastery, even the lowest levels of mastery, among many meditation communities, and this is extremely unfortunate, which is to say it is completely ridiculous and frighteningly ironic.
 <!-- page reader=105 pdf=129 -->
+<!-- Converter note: running header dropped: 'INTRODUCTION TO PARTS TWO THROUGH FIVE 105', page reader=105 pdf=129 -->
 There are those who hold the view that attainments will always speak for themselves and that people will be able to tell, but this is not always true. There are others that point out that plenty who claim attainments are either being deceptive or err in their assessment of themselves. Perhaps it is purely my time and cultural conditioning that creates my view that reasonable, open discussions of attainments and qualifications to teach are reasonable and valuable. However, imagine if people were afraid to admit that they had graduated from the first grade or that they learned to read: that is what some meditation communities are like.
 
 Some reasons for this will be touched on occasionally, as well as some of what might be done about it. However, if we are to have a clear standard for whether these techniques and teachings are working for us, it is vital that we have a thorough knowledge of what is possible and even expected of those who practice well. That is the primary reason for Parts Three through Six. Remember, you are reading a book called Mastering the Core Teachings of the Buddha. It has been written on the assumption that its readers want to do this.
@@ -1686,6 +1796,7 @@ It is also true, however, that many worthwhile and practical variations on the f
 In general, as contemplative teachings become religions, all sorts of elements are added on to them depending on the prevailing cultural norms, the current government's attitude toward the teachings, how well or poorly the teachings are understood by those teaching them, and socioeconomic pressures. Christianity as a dogma (rather than as a mystical tradition or set of spiritual practices such as sitting alone in the desert for forty days, facing our demons, and finding the kingdom of God within) is just one scary example of this, but perhaps no scarier than the sects within Buddhism.
 Just as some self-identified Christian institutions seem to have little to do with what Jesus was talking about (and practically nothing to do with the practices he did or living the kind of life he led), just so, some aspects of institutionalized Buddhism often seem to have largely forgotten the core teachings of the Buddha.
 <!-- page reader=107 pdf=131 -->
+<!-- Converter note: running header dropped: 'BUDDHISM VERSUS THE BUDDHA a 107', page reader=107 pdf=131 -->
 As Buddhism enters the West, a whole new layer of cultural dust is being added to it, much of which is related to the shadow sides of Western psychology and the New Age movement. However, there are also signs that new life and health are being breathed into aspects of Buddhism that had become somewhat moldy and calcified in their countries of origin.
 
 The diverse trappings are not necessarily all harmful in and of themselves, and some may be very skillful, but they may also dilute the amount of practical information about how to awaken with all sorts of other information that may have little to do with awakening and may even distract from it. This may then lead to a less than comprehensive emphasis on the three fundamental trainings of morality, concentration, and wisdom, which are quite a handful and a great undertaking even in their most basic and direct forms. I was extremely lucky, in that I learned some great Buddhist meditation technology long before I really got to know the culture of mainstream Western Buddhism. I have much use for the former, and as for the latter, well, read on.
@@ -1699,6 +1810,7 @@ However, these conceptual frameworks and trappings may also produce the huge amo
 Every time I leave my sheltered little life and enter the rough and tumble world of endlessly petty, sectarian dharma scenes, I am again stunned at how fixated people can be on the miniscule differences between their tradition and traditions that are so like theirs they can only be differentiated by the clothes people wear and the labels they affix to things. I can't tell you how tiring and discouraging this can be. Sometimes I wonder how these otherwise kind and reasonable people can stand themselves or each other when they behave this way. We all want to be special but, I beg you, find a way to be special that honors others as equally, if not more, special. That which all the great contemplative paths have in common is what makes them special.
 
 <!-- page reader=108 pdf=132 -->
+<!-- Converter note: running header dropped: '108 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=108 pdf=132 -->
 
 The differences are one hundred percent guaranteed to be fundamentally irrelevant. That said, I am going to turn around and bust on cultural aspects of traditions that are not about awakening and mastering what the Buddha was teaching. This is hardcore Buddhism, after all, and so it seems only natural that I should be into what the dear old chum was into.
 
@@ -1716,6 +1828,7 @@ Thus, their "meditation" or "dharma practice" is largely a devotional or social 
 
 It is good for a person to slow down to take time out for silence. There is some science coming out that seems to show that small doses of not particularly good practice may confer various physiological and psychological benefits.
 <!-- page reader=109 pdf=133 -->
+<!-- Converter note: running header dropped: 'BUDDHISM VERSUS THE BUDDHA a 109', page reader=109 pdf=133 -->
 Yet, I claim that many who would have aspired to much more are being shortchanged by not being invited to really step up to the plate and play ball, to discover the profound and extraordinary capabilities hidden within their own minds that the Buddha realized and pointed out.
 
 This book is designed to be just such an invitation, an invitation to step far beyond the increasingly ritualized, bastardized, and gutless mock-up of Buddhism that is rearing its fluffy head in the West and has a stranglehold on many a practice group and even some of the big meditation centers.
@@ -1738,6 +1851,7 @@ The second odd phenomenon I have noticed has occurred in situations when we migh
 They tend to mention things like impermanence, suffering, and no-self, and tend to advocate trying to understand these qualities of all experience directly without the elaboration of thought.
 
 <!-- page reader=111 pdf=135 -->
+<!-- Converter note: running header dropped: 'CONTENT AND ULTIMATE REALITY a 111', page reader=111 pdf=135 -->
 
 They mention time and time again that we should not be lost in our stories and tape loops, that is, in mentally rehashing our past or future scenarios. They may have traveled thousands of miles at great expense to help people understand these teachings that they themselves may have spent many years learning. For the hundreds of dollars in retreat fees, donations, and spent vacation time, students will perhaps get three to five meetings with the teacher during a ten-day retreat and perhaps get fifteen to twenty precious minutes of time to talk to an actual meditation master, assuming they are lucky enough to be sitting with one.
 
@@ -1753,6 +1867,7 @@ So, for those who are in the latter category, their fixation on their stuff may 
 Healing deep trauma is not my core skill set, but there are many resources available these days, and if you need them, find and use them. That important exception aside, two things are clear: most of these people have spent too little time in therapy (or perhaps too much time in bad therapy), and somehow have not heard one word of what the teacher has been talking about regarding insight practice.
 
 <!-- page reader=112 pdf=136 -->
+<!-- Converter note: running header dropped: '112 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=112 pdf=136 -->
 
 Now, it is true that we all have our issues, pains, traumas, scars, and quirks. We should learn to deal with these somehow if we want to be happy and live the good life we all want to live. We should find ways to deal with the content, to heal, to grow, to mature, but we can also learn when to shift to seeing things on a completely different level. I am a big fan of trying to sort out these important content aspects of our lives, believe me, but there is a time and a place for everything. Some have read this book and concluded that I believe we should just dissolve into vibrations and ignore the specifics of our lives and our psychological aspects, but nothing could be further from the truth.
 My emphasis on also making time for insight practices is to counterbalance the general trend for most insight practitioners' practice to be almost entirely about moderately neurotic, largely ineffective, spiritually rationalized, hyper-idealistic wallowing in their emotional pain or attempting to bypass it altogether in a blinding golden haze of Buddhist-inspired fantasy. This sort of practice often impairs both real psychological and emotional maturation and deep insight.
@@ -1766,6 +1881,7 @@ If we are talking like this then we are still squarely in the territory of philo
 
 If we would just go into finely discerned sensate reality and try to see the three characteristics of each sensation that makes up experience, we might begin to understand reality at a level that makes the difference. Effectively encouraging students to shift their attention from fixation on and identification with content to working with direct experience as it arises is probably the hardest yet most important job of the meditation teacher.
 <!-- page reader=113 pdf=137 -->
+<!-- Converter note: running header dropped: 'CONTENT AND ULTIMATE REALITY a 113', page reader=113 pdf=137 -->
 I sometimes wonder how many teachers have mostly given up trying to do this.
 
 When we meditators on retreat focus on content instead of on grounding the mind in the objects of meditation (which just might produce the deep insights that will make the big difference we seek), we basically let our minds go, and go they do. After a day or two of silence and a nearly complete lack of outer distractions, the spinning of our minds on neurotic content may have accelerated like the turbine of a jet engine on full throttle. If we were a mess before, now this has been multiplied by a factor of ten to a hundred. We then hit the small group meeting like a runaway freight train of exacerbated mind noise, and all those present are bathed in the profound lack of clarity we have ironically spent so much hard cushion time cultivating.
@@ -1781,6 +1897,7 @@ Moreover, we can go on like this for enough time that we develop quite a retreat
 But we feel we do, as we have spent so much time hearing about it, parroting it, and being "spiritual". We talk about "letting go" and "mindfulness" as if we are the experts.
 
 <!-- page reader=114 pdf=138 -->
+<!-- Converter note: running header dropped: '114 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=114 pdf=138 -->
 
 We may even begin to teach, and to do so we find ourselves having to subtly or overtly rationalize that we completely understand what we are teaching. After all, we want to encourage faith and devotion in our beautiful tradition, and so try to appear clear and unbefuddled. We get stuck in the muck of our rationalizations, the misapplied lingo, the sugarcoated dogma, the role of teacher, and the cultural trappings about which we have become experts. From this point, it can become nearly impossible for us to learn anything, as we are now trapped in the very teachings that were originally designed to free us from just such a situation.
 
@@ -1797,6 +1914,7 @@ However, there is a cultural factor in Western Buddhism that insight into the fu
 
 Thus, most teachers won't say something as straightforward as, "Well, when I was meditating, I spent some time lost in the stories and tape-loops of my mind. This was terrible and I got nowhere but nutty. However, one day a senior teacher straightened me out and convinced me to ground my mind in the specific sensations that make up the objects of meditation and examine impermanence. After some days of consistent and diligent practice using correct technique, I began to directly penetrate the three illusions of permanence, satisfactoriness, and self, and my world began to be broken down into the mind-moments and vibrations that I always thought were just talk.
 <!-- page reader=116 pdf=140 -->
+<!-- Converter note: running header dropped: '116 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=116 pdf=140 -->
 By paying careful attention to bare phenomena arising and passing moment after quick moment, I progressively moved through the stages of insight and got my first taste of awakening. Thus, if you spin in content and don't realize the three characteristics, you are wasting your time and mine. This is just the way it is. If you develop strong concentration on the primary object and investigate the three characteristics consistently, this will almost certainly produce insight. This is just the way it is. Any questions?"
 
 Most meditation teachers just won't say this, and there are several reasons for that. First, they may not wish to alienate their student base. They may believe that if students are led into this "gently" and with great lenience toward their gross misinterpretations of the practice and teachings, that they might be more likely to persevere. Another possible reason may have to do with the fact that making a living as a dharma teacher can be tough, and more students means more donations. In short, the reality of what practice really is and entails doesn't tend to sell well despite the potential for extraordinary benefits, as students tend to relish their delusions and fascinations more than they realize.
@@ -1811,6 +1929,7 @@ Some students may be there to further their psychotherapy, which can be a fine a
 
 A quick digression here: awakening is about understanding the fundamental nature of all sensate experiences, and what they happen to be is ultimately completely and utterly irrelevant to awakening.
 <!-- page reader=117 pdf=141 -->
+<!-- Converter note: running header dropped: 'WHAT WENT WRONG? a 117', page reader=117 pdf=141 -->
 Thus, very awakened beings understand something fundamental about whatever arises or however their lives manifest, that is, its impermanence, emptiness, luminosity, groundlessness, or however they wish to describe it. However, they have no more knowledge about the specifics of the world than they have acquired in just the way that anyone else acquires knowledge about the specifics of this world. They can even have all sorts of psychological baggage to deal with, and this is probably the norm.
 
 Awakened beings will often know a lot about the territory of insight, having had to navigate it, but this is a strangely specialized skill and an esoteric body of knowledge that is useful only in helping others navigate it. I should qualify that by saying not all will have good language or conceptual frameworks to describe the nuances of insight territory. True, being awakened does provide by degrees deeper levels of extreme clarity into the workings of the mind, and this can be helpful. By understanding their own mind, they will have some level of insight into the basics of the minds of others by extrapolation.
@@ -1826,6 +1945,7 @@ Another quick digression here: a dangerous notion that pervades many spiritual c
 Anyone who has really gotten into any Buddhist teachings, whether Theravada, Mahayana, or Vajrayana, will know firsthand that all require a tremendous amount of effort just like every other spiritual path.
 
 <!-- page reader=118 pdf=142 -->
+<!-- Converter note: running header dropped: '118 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=118 pdf=142 -->
 
 As one of my teacher's teachers put it, "In the end, you must give up even the desire for awakening, but not too soon!" Sutta 131 in the Middle Length Discourses of the Buddha (MN 131) is called "One Fortunate Attachment", and in it the Buddha clearly states that making effort to realize the truth of your experience is an extremely good idea. He also goes on and on about the three characteristics--fancy that!
 
@@ -1839,6 +1959,7 @@ However, when it comes to insight practice, fixation on content must be suspende
 
 It doesn't matter what the quality of your mind is, or what the sensations of your body are; if you directly understand the momentary sensations that make these up to be impermanent, unsatisfactory, and not a self or the property of any self, then you are on the right path, the path of liberating insight. However, as mentioned before, off the cushion the quality of your mind, your reactions, your words and deeds all matter. There is no contradiction. Insight practice is about ultimate reality, the true aspects that apply equally to all sensations regardless of what they are.
 <!-- page reader=119 pdf=143 -->
+<!-- Converter note: running header dropped: 'WHAT WENT WRONG? a 119', page reader=119 pdf=143 -->
 Morality and concentration are about relative reality, about creatively crafting a mind, body, and karmic traces that are as good and skillful as we can make them, and thus the specifics are everything. Learning to be a master of both ultimate and relative is what mastery is all about.
 
 Another reason that people don't make progress is possibly that they are being taught by people who have little or no insight, and so are taught by those who are themselves fascinated by content and unskilled in going beyond it into insight practices. The scary truth is that there are far more people teaching insight meditation that don't know what insight is than those that do, though this tends to be less the case in large, well-established retreat centers. Thus, even if students learn what they are taught, if those who lack insight are teaching them, then what they learn is unlikely to be correct or helpful. While the teacher may have learned to parrot the language of ultimate reality, this is absolutely no substitute for direct realization of it.
@@ -1855,6 +1976,7 @@ There are only three doors, that's how. I don't care what tradition you subscrib
 "But there are many valid traditions that do not talk about the three characteristics!" That may appear to be the case, but if the tradition is a valid one, you will find these teachings there somewhere, in some other language or formulation, as these are the only way. You will find them in the works of Rumi, Kabir, and Krishnamurti. You will find them in the Bible and the Koran. You will find them in the writings of St. John of the Cross and many other Christian mystics.
 
 <!-- page reader=120 pdf=144 -->
+<!-- Converter note: running header dropped: '120 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=120 pdf=144 -->
 
 You will find them in all the branches of Buddhism. You will find them in the Upanishads. You will find them wherever you find a true spiritual path, and that is just all there is to it. It can help to consider that to completely understand compassion is to understand suffering and vice versa, as these are really two sides of the same coin. Also, to understand true-self practices to their end is the same as understanding no-self practices, as these are also two sides of the same coin.
 
@@ -1869,6 +1991,7 @@ Thus, the practice and tradition become a disposable foundation for insight in t
 
 It may be true that people are not in a position at a specific time in their lives to do insight practices. Insight practices are not for everyone. One of the clear marks of whether insight practices are appropriate for a given individual is simply that person's ability to do them after having properly understood the instructions on how to do them. If, despite clear instructions and appropriate support, a would-be insight meditator is simply unable to do anything but mentally spin in content, "processing", and fixation, they should dedicate themselves to carefully cultivating ethical conduct through at least observance of the five precepts until they can hear, understand, and then follow the extremely basic yet precise instructions of insight practices.
 <!-- page reader=121 pdf=145 -->
+<!-- Converter note: running header dropped: 'WHAT WENT WRONG? a 121', page reader=121 pdf=145 -->
 The Buddha iterated and reiterated that the first training of morality forms the foundation for the latter two trainings.
 
 People often imagine that this readiness for insight has something to do with intelligence, but I don't think that is particularly true. I have known people with doctoral degrees from prestigious universities, who, having been told, "Notice the many sensations of your body breathing and of your feet walking arising and vanishing moment to moment," were as incapable of believing that those were the instructions that could produce awakening as they were of following them. I have also known people of no great intelligence or education who clearly understood that those were the instructions and diligently followed them moment after moment, hour after hour, day after day, and so made great progress in insight.
@@ -1891,6 +2014,7 @@ I do not write this lightly. It is vital that your motivation be as clearly unde
 
 Knowing what is possible, what each of the trainings can and cannot accomplish, helps. I will spell out the details in Parts Three through Six. The specifics of our goal may change with time as we become more familiar with the realities of these trainings, but the core motivation for practice never changes. That is quite a statement, given that all things are impermanent, and about as big a hint as can be given.
 <!-- page reader=123 pdf=147 -->
+<!-- Converter note: running header dropped: 'A CLEAR GOAL 123', page reader=123 pdf=147 -->
 Whatever ultimate truth you want on the spiritual path is to be found in the sensations of the wanting itself.
 
 Thus, don't look out there except to find wise guidance about how to look in here, for what you are looking for is "nearer than near". It is in the looking. It is in the motivation. It is in the suffering, which is why this was the first noble truth that the Buddha taught. He went right for the heart of the problem. It is in the question itself, which is why koan training can work. The experience of the sensations of the question contains the answer to the content of the question. It is in the love that drives our every wish for happiness.
@@ -1905,6 +2029,7 @@ With enough stability and clarity (concentration and insight), this natural, com
 
 This is something that cannot be accomplished by an act of will alone, though in relative terms the set-up and conditions for awakening often seem to have been created by what in the unawakened state appear to have been many acts of "will". Awakening arises only when the level of basic sensate clarity is developed enough, which usually takes lots of work, and the heart accepting enough of things as they are.
 <!-- page reader=124 pdf=148 -->
+<!-- Converter note: running header dropped: '124 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=124 pdf=148 -->
 We might say that grace favors the well-trained mind. The pronounced tenaciousness of this process of defending an illusory and arbitrary "self" demonstrates clearly just how much confused compassion and how much delusion there is in this. Work at perceiving your sensate world clearly so that the knot may begin to untie itself.
 
 I include all of this in the section called "A Clear Goal" because the very sense of a drive to find something is the thing it is seeking. The motivation is looking for itself. In those sensations is something very powerful and amazing if they are clearly comprehended. However, to see this, a shift must happen in which the drive becomes driven to understand the sensations of that drive itself rather than looking to future sensations for satisfaction and understanding. As straightforward as that sounds, it is a completely unintuitive thing to do, and this is one reason that meditation practices can seem so awkward at times.
@@ -1921,6 +2046,7 @@ Similarly, we could try to be kind, honest, or generous that hour or that day, t
 
 Wishing to become awakened or more awakened is only helpful if it leads us to live in the present as it is. The same goes for training in morality and concentration, as articulated in Part One.
 <!-- page reader=125 pdf=149 -->
+<!-- Converter note: running header dropped: 'A CLEAR GOAL 125', page reader=125 pdf=149 -->
 An old dharma friend of mine once forgot these basic rules of goal-oriented practice and strived with great energy for months to attain a goal that had nothing to do with the reality that he was experiencing at that time. The results were disastrous, and decades later the dark consequences of his error ring on, the best consequence of which was providing a striking example of why purely future-oriented practice is a terrible idea. Don't get burned by the shadow side of goal-oriented practice. Avoid competition and comparing your practice to others. Stay present-oriented whenever possible, and always avoid purely future-oriented or results-oriented goals!
 
 Thoughts of the past and future occur only in the present, which is natural and straightforward. These sensations are worthy of investigation. "Future mind" is only a problem if the sensations that make it up are not understood as they are. A fun practice to try is to think consciously those thoughts whose content is purely past- or future-oriented. Notice that they are occurring now and are part of this sense-field, this space here and now. There is something profound about this sort of practice that might be missed on first inspection, and doing this well enough can deconstruct how the sense of time is created, which is liberating in and of itself.
@@ -1933,6 +2059,7 @@ When on intensive retreats, there are a few basic ways to sail too far out there
 If you are the sort of person who would drop LSD when out in public, then the altered states that fasting might bring on might not be a problem for you. On the other hand, if you are on retreat with other people, consideration for the fact that they may not want to deal with the potential side effects of your vision quest is warranted.
 
 <!-- page reader=126 pdf=150 -->
+<!-- Converter note: running header dropped: '126 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=126 pdf=150 -->
 
 Another way to go off the deep end is to stop sleeping. Sleep deprivation can eventually lead to very altered states of consciousness and visionary experiences. The exact same considerations that come into play with not eating apply here as well. While it may be true that, when doing intensive practice, the need for sleep may go down to perhaps four to six hours or less at a time, try to get at least some sleep every night. I would strongly advise against going more than forty-eight hours without sleep while doing intensive practice (or most other things, for that matter).
 
@@ -1947,6 +2074,7 @@ Given that there is some significant overlap between those who use entheogens an
 
 I know people who claim to have dropped literally hundreds of hits of acid over their lifetimes who clearly don't have any profound insights to show for it, but I must also admit that I have a few friends who did get some useful low- to mid-level insights from doing similar substances.
 <!-- page reader=127 pdf=151 -->
+<!-- Converter note: running header dropped: 'A CLEAR GOAL 127', page reader=127 pdf=151 -->
 This demonstrates that whether substances will expedite or yield insights is highly unpredictable, so don't for an instant take this as my recommending that you do any such things. You are presumably an adult and any decision to do anything rests totally on you. As a good friend with extensive personal experience with the heavy end of hallucinogens once said, "Doing hallucinogens is like trying to fix a Swiss watch with a sledgehammer." <!-- Converter note: footnote 2 dropped -->
 
 I have found that simply doing insight or concentration practices consistently and well can quickly produce altered states and strange experiences that have taken me to the very brink of what I could skillfully handle and sometimes beyond. Further, there are reasons to learn to see things from different perspectives on our own power so that these may become a part of who and what we are rather than some transient side effect brought on by tinkering with our neurochemistry.
@@ -1959,6 +2087,7 @@ When on retreat or practicing hard in some other context, should those with more
 Should you find yourself way out there in Crazyland and unable to figure out how to get back to balance despite the skillful help of good teachers, seriously consider relying on standard medical psychiatric services and treatments for support. Remember back in the Foreword and Warning when I said that some people would unfortunately ignore the various paragraphs that tell them to avoid frying themselves? These are some of those paragraphs. There will be many more specific details about mental illness and adverse practice side effects later to help flesh out the points made here.
 
 <!-- page reader=128 pdf=152 -->
+<!-- Converter note: running header dropped: '128 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=128 pdf=152 -->
 
 The last point about having a clear goal I make reluctantly, as I am afraid that I will justify the very thing I wish to speak out against. Here goes ...
 
@@ -1981,6 +2110,7 @@ Further, these potentially useful emotional energies will continue to arise like
 Remember that these practices and teachings are not about becoming a nonexistent entity devoid of emotions, but about clearly understanding the truth of our humanity and life. Becoming fluent in the true nature of all categories of sensations, including the sensations that make up all categories of emotions, is a particularly good idea and highly recommended. This might even be undertaken as a systematic practice by those who are dedicated to thorough understanding. Thus, if you are doing noting practice, which I highly recommend, try to note precisely which emotions you are feeling, such as fear, boredom, anger, confidence, restlessness, joy, jealousy, dread, elation, envy, frustration, doubt, etc.
 For those who want more information on the many and interesting mental factors that can be investigated, consider reading A Comprehensive Manual of Abhidhamma, translated and explained by Bhikkhu Bodhi, which also contains many other useful bits of information woven in with a bit of archaic physiology that can be ignored.
 <!-- page reader=130 pdf=154 -->
+<!-- Converter note: running header dropped: '130 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=130 pdf=154 -->
 The Abhidhamma also outlines very clearly how to investigate and identify the triggers for the emotions.
 
 I personally gave the emotions what I now consider not nearly enough attention in my early practice years, preferring to break reality down into little buzzing blips of pulsing, fluxing phenomena, which was powerful for insight purposes, but left the emotions insufficiently addressed on their own terms. As a result, they were less transformed or carefully integrated than they might have been had I given the feeling life more attention. I found that when I went back and gave the emotions more basic, bare, honest attention, rather than sidestepping them by prematurely breaking them down into blips and pulses, it really helped to provide balance and equilibrium in my practice.
@@ -1995,6 +2125,7 @@ Those who are passionate about practice and learning to practice correctly are m
 
 It is common for people to feel badly about their lack of perceived progress. This can cause extreme frustration, self-judgment, self-hatred, jealousy, depression, extremes of blind faith, and rigid adherence to dogma. It can paralyze their practice if they get caught up in these or in thinking that desire for awakening is a problem when in fact it is the most compassionate wish that someone could have for themselves and others. The whole trick is to channel this energy into actual practice using good technique rather than into thoughts of progress or comparison.
 <!-- page reader=131 pdf=155 -->
+<!-- Converter note: running header dropped: 'HARNESSING THE ENERGY OF THE DEFILEMENTS 131', page reader=131 pdf=155 -->
 Simply allow yourself to examine the sensations that make up this frustration, self-condemnation, depression, and jealousy, etc. In other words, don't stop investigating when certain categories of sensations arise. Instead, rejoice in each "negative" feeling that you clearly identify in your sensate experience, not because it is a "negative" feeling, but because you had an honest moment of clarity about what was going on. Then, do something skillful with that feeling.
 
 Try this little exercise the next time a strong and seemingly useless, scary, dangerous, embarrassing, or "unskillful" emotion arises:
@@ -2011,7 +2142,9 @@ Try this little exercise the next time a strong and seemingly useless, scary, da
 - Remember that this same quality of compassion is in all beings, in all their unskillful and confused attempts both to find happiness and to put an end to their suffering.
 - Sit for a while with this reflection as it relates directly to your experience.
 - Then, examine the mental sensations related to the object that you either wish to have (attraction), wish to get away from (aversion), or wish to ignore (ignorance).
-  <!-- page reader=132 pdf=156 -->
+
+<!-- page reader=132 pdf=156 -->
+  <!-- Converter note: running header dropped: '132 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=132 pdf=156 -->
 - Examine realistically if this will fundamentally help yourself and others and if these changes are within your power to bring about. If so, then plan and act with as much compassion and kindness as possible.
 - Remember that all the rest of the suffering of that emotional pattern is created by your mind and its confusion, and vow to channel its force into developing morality, concentration, and wisdom.
 
@@ -2026,6 +2159,7 @@ Note that the fundamental rule when applying emotion-derived effort in practice 
 
 I remember some time ago when I realized that something I thought I had thoroughly understood was only partially understood. I was extremely unhappy about this, and decided to put the fullness of this compassionate rage into relentless, focused investigation of the three characteristics during whatever periods of time I could find during the day to do so. It was only two months later that I came to understand what I wished to, and I was grateful for the power of the emotional life and what it can lend to practice.
 <!-- page reader=133 pdf=157 -->
+<!-- Converter note: running header dropped: 'HARNESSING THE ENERGY OF THE DEFILEMENTS 133', page reader=133 pdf=157 -->
 Remember, there is love and wisdom mixed into even our "worst" emotions. If that is what we have to work with, let's use it wisely.
 
 Some may then say, "That is not right motivation! You cannot proceed without right motivation." Well, aside from the fact that this simply isn't true, such people trap themselves in a catch-22. To attain this "very pure" motivation, to use dangerously misleading language, we must understand what it is that we want to use this "pure motivation" to understand. Thus, were we unable to proceed based upon our somewhat deluded motivations, awakening would be impossible.
@@ -2044,7 +2178,9 @@ Sutta 20 in The Middle Length Discourses of the Buddha (MN 20) is called "The Re
 
 - If the meditator is paying attention to something that is causing these unskillful thoughts, then he or she should give attention to something wholesome that does not produce unskillful thoughts.
 - If this fails, then the meditator should reflect on the danger in those unskillful thoughts and thus try to condition him or herself not to think such thoughts in this way.
-  <!-- page reader=135 pdf=159 -->
+
+<!-- page reader=135 pdf=159 -->
+  <!-- Converter note: running header dropped: 'RIGHT THOUGHT AND THE AUGEAN STABLES 135', page reader=135 pdf=159 -->
 - If this fails, then the meditator should try to ignore those thoughts and not give them any attention.
 - If this fails, he or she should give attention to quieting the mind and to stilling these thoughts.
 - If this fails, the meditator should bear down with full will and "crush mind with mind", forcing the thoughts to stop with unremitting and unrestrained effort.
@@ -2061,6 +2197,7 @@ Thus, a sophisticated examination of our hearts, desires, aversions, and confusi
 
 The last problem comes from not understanding that the only way to bring some lasting relief from persistent and sometimes uncontrollable thoughts is to become awakened. Until this happens, even in the early stages of awakening, the poor perception of various difficult patterns of emotions will continue to produce all kinds of unhelpful thoughts and mind noise that are easy to get duped by and snagged in. Thus, while training in thought restraint can be very helpful and is highly recommended, it should not be viewed as being more powerful than it is. Remember that training in morality and concentration does not produce awakening without training in insight.
 <!-- page reader=136 pdf=160 -->
+<!-- Converter note: running header dropped: '136 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=136 pdf=160 -->
 This point is mentioned again and again, but somehow continues to be overlooked.
 
 A useful analogy is that of the Augean Stables. The story goes that one of Hercules' tasks was to clean the Augean Stables. These housed a very large number of cattle that continually produced great heaping mounds of dung. He tried again and again with superhuman strength to remove them, but there were too many cattle producing too much poop too fast for even Hercules to keep up. As soon as he had cleaned one area, the other areas became piled high with manure, and so he despaired. However, when he diverted a great river through the stables, it flushed clean the whole of the stables at once, and his task was accomplished. While the sensations that make up our reality are still misunderstood, we can feel a bit like Hercules before he diverted the river.
@@ -2086,6 +2223,7 @@ Notice that the person assumes the permanence, solidity, and continuity of Big I
 "I sat down on the cushion, and I had barely begun to practice noticing my breath when a thought about my Big Issue arose. I tried to ignore it, but then more thoughts about Big Issue arose, and my stomach began to feel queasy. I tried to focus on the breath again (which had quickened, as had my heart rate), but then I found myself thinking about the Big Issue again, thought after thought, mostly the same old thoughts repeating again and again."
 
 <!-- page reader=138 pdf=162 -->
+<!-- Converter note: running header dropped: '138 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=138 pdf=162 -->
 
 This person is already making progress towards using the thoughts and physical sensations around Big Issue as a basis for insight by beginning to apply the assumptions of insight practices to direct experience. He is trying to focus on a physical object, trying to notice the individual sensations that make up his thoughts and physical sensations. However, he has poor concentration and has not learned to see the true nature of the sensations that make these up.
 
@@ -2101,6 +2239,7 @@ spaciousness to my Big Issue, bring more intelligence and gentleness to my Big I
 If I can do this, it will be of great benefit to me and therefore to others. If I continue to wallow in my circular thoughts about this Big Issue (which should by now be shrinking to Issue) that get me nowhere, I will simply experience unnecessary pain to little good effect. This is my plan and my resolve. Though I may fail again and again to be able to do this, eventually I will break the habit of not being able to see the true nature of 'Big Issue' and thus will grow in wisdom and happiness!" That's the way the game is played.
 
 <!-- page reader=139 pdf=163 -->
+<!-- Converter note: running header dropped: 'FROM CONTENT TO INSIGHT 139', page reader=139 pdf=163 -->
 
 Just for fun, I will give two more examples from even more advanced practitioners and how they might describe their practice.
 "I sat down on the cushion and began noticing the three characteristics of the sensations that make up experiential reality. There were physical and mental sensations, all arising and vanishing quickly and effortlessly. I could perceive perhaps five to fifteen sensations per second, primarily in the abdominal region, but there were many other little sensations coming into awareness from all over, colors on the inside of my eyelids, sounds from other meditators' breathing. Occasionally, there were some quick sensations interspersed with these about the Big Issue, like little phantoms vanishing in a sea of flickering color and form. They caused no interruptions to my investigations, being just more sensations for investigation."
@@ -2115,6 +2254,7 @@ This last example is a description of practice from a particularly strong and ad
 
 "I stabilized on the vision, noticing the feeling of it, and before I knew it I was out-of-body, traveling in a strange realm, having interactions that replayed Big Issue in symbolic or mythic form. I saw something about this issue that I never had before: how an old, unexamined, and fictitious train of associations led to my inability to come to some more balanced understanding of this issue. This epiphany broke my concentration, and I returned to my body. I then dropped out of the formless realms, allowing a new insight cycle to begin again. When I got up off the cushion, I noticed that the psychological insights that arose in the other realm gave me an increased sense of humor and a more compassionate perspective towards those involved in this issue.
 <!-- page reader=140 pdf=164 -->
+<!-- Converter note: running header dropped: '140 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=140 pdf=164 -->
 They were just trying to be happy, just as we all are. It will be interesting to see how this plays out."
 
 This practitioner has talent and a wide range of skills. She is not only an advanced insight practitioner, but also has strong concentration skills and can even chance into some of the more unusual concentration attainments. Further, she seems to be able to use her ability to "travel" out-of-body to gain relative insights into the content of "her" stuff, which is not necessary but can be very skillful if consciously done. Last, she is on the lookout for the subtle signs of the limits of her insights. She is not only skilled, but acknowledges what she does not yet know. She is well on her way to mastering the core teachings of the Buddha.
@@ -2123,6 +2263,7 @@ This practitioner has talent and a wide range of skills. She is not only an adva
 
 ## Part III: The Shamatha Jhanas
 
+<!-- Converter note: page dropped, page reader=142 pdf=166 -->
 <!-- page reader=143 pdf=167 -->
 
 ### INTRODUCTION TO PART THREE
@@ -2135,6 +2276,7 @@ The eight-jhana classification system, while elegant in its simplicity, also req
 Bill's system looks at fundamental aspects of the jhanas as well as how those might be noted in a huge range of experiences that span various objects, degrees of concentration, practitioners, and styles of practice. I am extremely grateful to Bill for teaching me this system, as it opened worlds of possibility in terms of meditative development and has made it much easier to get a sense of what is going on with my own or others' practice. It has also allowed the use of much ancient meditation theory to attain great insights and stages of concentration in contemporary practice. I am deeply grateful to all the teachers and practitioners who have contributed to this body of literature and practice technology.
 
 <!-- page reader=144 pdf=168 -->
+<!-- Converter note: running header dropped: '144 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=144 pdf=168 -->
 
 From my point of view, the jhanas are more fundamental modes of attention than the stages of insight or the concentration states. They are core aspects of our attentional anatomy, a description of something basic about the nature of a specifically tuned mind. This second edition of the book will use the jhanas as the fundamental framework for discussing the stages of mastery to a greater degree than the original version did. Hopefully this will solve a host of problems in the first edition. I received many excellent questions about specifics that I later realized I had not made very clear, and hopefully this structural adjustment will serve to address at least some of those questions.
 It is also much closer to the way I think about practice and jhanas, though it will appear to some readers to diverge from orthodoxy even more than the first edition did.
@@ -2155,6 +2297,7 @@ Very traditional shamatha jhana practitioners with a love of the Pali canon and 
 Please note that I will not always specify what type of jhana I am referring to, as seeing "vipassana jhana" or "shamatha jhana" again and again in the same paragraph can be tiring, so sometimes I will just say jhana, and the context of the paragraph should always be enough to tell you which type I am discussing.
 
 <!-- page reader=146 pdf=170 -->
+<!-- Converter note: running header dropped: '146 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=146 pdf=170 -->
 
 As the differences in emphases imply, these fundamental jhanic modes of attention can superficially appear quite different if they arise using different techniques, different objects of meditation, or if they occur at varying depths of development or with varying aspects being emphasized. Thus, jhanas that arise in relation to these various factors can appear to be so different that it may seem preposterous to think that they could possibly be related. If you pay attention to one aspect strongly, other aspects may be much less obvious or seem entirely absent.
 
@@ -2170,6 +2313,7 @@ Some traditions emphasize developing the axes independently, and other tradition
 
 At least in theory, concentration practices are meditations on a concept or a seemingly continuous aggregate of many transient sensations, whereas insight practice is meditation on the transient sensations as they are. When doing concentration practices, we consciously focus our attention in a specific concentration state. While reality cannot be frozen in this way, the illusion of solidity, continuity, and stability certainly can be cultivated to still attention.
 <!-- page reader=147 pdf=171 -->
+<!-- Converter note: running header dropped: 'THE WIDE WORLD OF JHANA 147', page reader=147 pdf=171 -->
 This is concentration practice.
 
 The various progressive states that are then obtained by doing this are called "absorptions", "shamatha jhanas", or "dhyanas". Early English translations of the Pali canonical literature used the term "trances". The term "samadhi" is used by some traditions to express any of the concentration states, with some terms added to qualify the degree of samadhi, while other traditions use the term only to refer to very high attainments that contain elements of both concentration and insight. I personally use "samadhi" to mean concentration states, but, if you run into people who use the term the other way, hopefully there will now be no confusion or conflict.
@@ -2185,6 +2329,7 @@ Concentration practices develop concentration but they don't on their own yield 
 It is easy to get stuck in the habit of dropping into them and staying there for very long periods of time, such that if you wish to shift to insight practices you find the draw of blissful concentration practices preventing that.
 
 <!-- page reader=148 pdf=172 -->
+<!-- Converter note: running header dropped: '148 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=148 pdf=172 -->
 
 When we are very clear about which side of our experience is more related to concentration practice and which to insight practice--an understanding that is not so easy to come by-- focusing on the concentration practice side of practice can be helpful for the insight practitioner. In fact, some schools of meditation, such as many from Sri Lanka, consider strong concentration skills to be essential prerequisites for insight practices. I didn't happen to initially train in one of those schools, but they are out there and have valid points to make about the benefits of the concentration-first approach.
 
@@ -2201,6 +2346,7 @@ This is a very tricky balance. As the insight-first schools rightly point out, i
 In recent years and by participating in online forums of hardcore practitioners, I have seen literally hundreds of examples of those who simply ran too dry too hard for too long and completely fried themselves. Please do everything possible to avoid this. You won't reach your goals quicker or at all if you can't pace yourself or handle the territory. Forcing is not only imbalanced but also dangerous, as it can cause a person to give up practice for a long time or perhaps for the rest of that lifetime. Take in the implications of that for a moment.
 I have also met plenty of people who just got stuck in the concentration states, as these were just such a great high that they lost all motivation or incentive to look for anything else, much like those finding themselves in the poppy field in The Wizard of Oz, a fancier high but also a dead end with possible repercussions for your longer term evolution.
 <!-- page reader=149 pdf=173 -->
+<!-- Converter note: running header dropped: 'THE WIDE WORLD OF JHANA 149', page reader=149 pdf=173 -->
 Therefore, I refer to practitioners stuck in concentration states as "jhana junkies".
 
 Sometimes spiritual openings can be extreme and dramatic, and being able to intentionally slow our practice down and calm ourselves can be very useful and skillful if we must deal with being actively engaged in the "real world" and also with these openings at the same time. In short, if you want to temporarily postpone your insight practice because you need to collect yourself so as to be able to get on with your life or not completely flip out, such as to study for medical school boards, one way to do this is to train well in concentration states, and this can be a very skillful postponement that can also become a period of crucial integration.
@@ -2215,6 +2361,7 @@ Each of the jhanas has its subparts, as mentioned briefly in the previous chapte
 That said, there is a vast range of strange and interesting experiences that can occur spontaneously and/or because of strong mental development that may not easily fit into any system, so beware of trying to fit every single experience into any model, which can be tempting when people begin to learn a new way of thinking about things. One of the "four imponderables" (or the acinteyya, as described by the Buddha in the Acintita Sutta, in the Anguttara Nikaya [AN 4.77]) is "the depths of meditation", meaning that ultimately the depths of jhana are beyond mapping. <!-- Converter note: footnote 1 dropped --> That said, the maps still have a lot to offer.
 
 <!-- page reader=150 pdf=174 -->
+<!-- Converter note: running header dropped: '150 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=150 pdf=174 -->
 
 I will start with a basic description of each of the jhanas in their more generic aspects, identifying their essential characteristics so that they can be recognized regardless of the type of meditation being done. I realize that some practitioners are not going to like my descriptions, as they have come to think of these things some other way. Please hear me out and hopefully you will see why this system has its uses.
 
@@ -2232,6 +2379,7 @@ For example, if you are focusing entirely on the color white, your attention mig
 The first jhana is not particularly fast, nor is it broadly inclusive, generally. If you are visualizing a red dot: there it is, bright and clear. If you are noting, you note the breath second after second; you can stay with it while attention is focused on it. If you are reciting a mantra, you can stay with it while effort is directed to it. That said, the first jhana tends to be unstable initially, reverting to the pre-jhanic, less stable mode of attention until we get good at it.
 This is a formal list of its flaws: it requires effort, it can easily revert to pre-jhanic attention modes, and it is relatively narrow, being just about the object of attention (rather than things like the space the object occupies, the background sensations, and the sensations that seem to form the sense of "subject").
 <!-- page reader=151 pdf=175 -->
+<!-- Converter note: running header dropped: 'THE WIDE WORLD OF JHANA 151', page reader=151 pdf=175 -->
 However, it beats the pants off the mode of attention that preceded it.
 
 A digression about the jhanas: various people and schools of practice have widely varying standards for what they consider the first jhana (and the rest of them), and thus different ways of describing and diagnosing it and the others. I realize that high standards can be very useful at times, just as low standards can be useful at times. I remember an interview with a meditation teacher who is known for her natural, deep concentration abilities and high standards for the jhanas. During that very brief and quite tense (for me) interview, she said, "What [famous jhana teacher] would consider the fourth jhana, I wouldn't even consider access concentration!"
@@ -2247,6 +2395,7 @@ Lastly, it is worth getting good at recognizing the gross and subtle core elemen
 The second jhana is an improvement over the first in that significantly less effort is required to keep the attention on the meditation object, and clarity is increased. The descriptive phrase in the tradition is, "with the dropping of applied and sustained thought or effort [depending on the translator], one abides in the second jhana," but it does take some little bit of attention to stay with it, depending on how solidly it is developed and exactly which phase of the second jhana you are in (more on subjhanas in a bit). The second jhana is the phase where jhanic qualities and side benefits begin to show up on their own, and meditation seems much more something that happens than something you must make happen.
 
 <!-- page reader=152 pdf=176 -->
+<!-- Converter note: running header dropped: '152 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=152 pdf=176 -->
 
 This significant decrease in the mental processing power required to keep the attention on the object of meditation makes it a lot easier to perceive clearly, such that details of the object that previously may have been unclear tend to appear much more clearly, and the object tends to seem more interesting, rich, nuanced, and complex. In fact, in the second jhana the center of attention is the clearest of all the jhanas, with the most fine-grained resolution and greatest brightness of mind. You would think it would be the higher jhanas about which this is the case, but strangely it is not.
 The later jhanas add elements that the second jhana lacks, such as space, background, and the like, but the second jhana is the star when it comes to centralized, focused clarity and ability to discern subtle details with respect to the meditation object itself.
@@ -2262,6 +2411,7 @@ The third jhana is significantly different from the first and second in many way
 
 Some of you might ask here, "But what about the fourth?" Well, if you attain the third, the fourth strangely is no big deal in comparison, and if you don't discern what is so different about the third, you are unlikely to attain the fourth, particularly if you are the sort of person to force things into narrow boxes and categorical ways of perceiving things. If you are naturally able to broaden and relax into it, rather than forcing it, then the third will probably not be a big deal for you.
 <!-- page reader=153 pdf=177 -->
+<!-- Converter note: running header dropped: 'THE WIDE WORLD OF JHANA 153', page reader=153 pdf=177 -->
 But if you can't relax into it, then giving a lot of attention to this section will pay off in large ways and is essential for real progress into the higher modes of attention.
 
 The problem with the third jhana is that it is broad, and not just broad, but sensations at the center of attention also tend to be the least clear of any of the jhanas. This can be extremely confusing for those who wish to keep looking at the center of attention for answers since, in the third jhana, that is not where the party is. The party is in the periphery of attention, those areas around the center of attention, but we may tend to think of "good attention" as being "one-pointed", "tightly focused", and the like.
@@ -2276,6 +2426,7 @@ After the glory of natural, easy, focused, centralized clarity that is the secon
 Despite our ideals of steady, focused one-pointedness, the third jhana is a significantly more sophisticated form of attention, and learning how to pay attention in it is the necessary set-up for the fourth jhana. We learned a lot about the center of attention and about objects "over there" in the first and second jhanas, but the third jhana begins to include spacious elements, however initially vague, and peripheral and background elements, however initially unclear.
 
 <!-- page reader=154 pdf=178 -->
+<!-- Converter note: running header dropped: '154 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=154 pdf=178 -->
 
 Without learning about spacious sensations and the background, you won't be able to put your whole experience field together in the way the fourth jhana does and thus won't get the complete picture of what is going on. For those of you who read and practice from John Yates aka Culadasa's material, the first two jhanas teach you a lot about what he terms "attention", the third jhana teaches you a lot about what he terms "awareness", and the fourth jhana teaches you how to combine these together in a balanced and complete way.
 
@@ -2293,6 +2444,7 @@ The fourth jhana has a more through-and-through vibe to it, through the center w
 Just as in the second jhana, where things were clearer as less effort was required, the more the fourth comes into its own, the less we seem to be doing anything, and thus the whole field of attention can show itself directly to us in some substantially less-filtered, less-processed, more direct way.
 
 <!-- page reader=155 pdf=179 -->
+<!-- Converter note: running header dropped: 'THE WIDE WORLD OF JHANA 155', page reader=155 pdf=179 -->
 
 The hallmark of the fourth jhana is equanimity, though certain emphases in practice may not play up this quality as strongly as in others, and when equanimity really develops, it may not be all that noticeable. Bliss, rapture, happiness, as well as pain and strange occurrences may all stand out in the earlier stages, but equanimity may just feel normal and undramatic, making it subtle at times, or so unremarkable that people may miss it. It is generally described as having a neutral feeling tone (vedana), though paradoxically there can be something really nice about the flavor and tone of that neutrality. Why is it that very pure water can taste great even though it has no obvious taste at all? That is the sort of pleasant neutrality that we find in the fourth jhana.
 
@@ -2314,6 +2466,7 @@ Some of these texts (particularly the first two) go into long and sophisticated 
 If you are not up for often lengthy and occasionally laborious reading, start with Path to Deliverance and Path of Freedom.
 
 <!-- page reader=157 pdf=181 -->
+<!-- Converter note: running header dropped: 'THE CONCENTRATION STATES (SHAMATHA JHANAS) 157', page reader=157 pdf=181 -->
 
 Many traditions use the breath as the primary object of concentration initially and when the concentration is strong, shift to the qualities of the states themselves when they arise as the object. The quality of a jhana can either be "soft", "hard", or somewhere in between depending on how stably we are in the state. In soft jhana, the qualities of that state are recognizable in a way that is different from the ordinary experience of those qualities to the degree that we are confident we are in the altered state defined by those qualities.
 
@@ -2328,6 +2481,7 @@ This list of qualities above may also help you in describing your jhanic experie
 Another practitioner might feel massive amounts of rapture and bliss pervading their body, see a strong white light beaming towards them, and sit in that state effortlessly for two hours, which is also second jhana, but clearly a very different level of that same jhana. Again, the range of what is possible in the wide world of jhanas is vast, and not easily encompassed by single terms such as "second jhana" without more explanation, unless you are working in a tradition that already has very narrow definitions of jhana and you are comfortable with those.
 
 <!-- page reader=158 pdf=182 -->
+<!-- Converter note: running header dropped: '158 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=158 pdf=182 -->
 
 For detailed instructions in practices that use certain types of external objects called "kasina", Bhante Gunaratana's The Path of Serenity and Insight, and Buddhaghosa's Path of Purification chapters four and five (extremely useful and highly recommended) provide such a good treatment that you should obtain and read those sources if you want to familiarize yourself with this material. However, the basic instructions are these: stabilize your concentration by gazing steadily at an external object (such as a kasina) until you can perceive a mentally created version of it with your eyes closed or when you are not looking at it. The mental image may not look quite the same as the external kasina object, and is often more refined and simplified.
 Take that mental image as the new object and stabilize your attention on it until your concentration is like a rock, and then gradually expand that image out as far as it goes for as long as you can.
@@ -2343,6 +2497,7 @@ However, when talking about jhana explicitly, I sometimes drop the js so, for ex
 Further expansions of these concepts and the terminological system that describes them will come later, but for the moment, this general concept is enough. When the concentration grows strong enough and the current jhana is no longer desirable, the mind will naturally shift to the next higher jhana and the cycle goes around again within the limits of the humanly attainable states and your current skill level.
 
 <!-- page reader=159 pdf=183 -->
+<!-- Converter note: running header dropped: 'THE CONCENTRATION STATES (SHAMATHA JHANAS) 159', page reader=159 pdf=183 -->
 
 #### THE FIRST SHAMATHA JHANA
 
@@ -2358,6 +2513,7 @@ I personally find that secluding the mind from disturbing or unpleasant sensatio
 Comfort in posture is important also, as pain makes getting into these states more difficult. A strongly concentrated mind can overcome and eventually entirely block out pain. While it is possible to get into blissful and peaceful states while in painful physical positions, I don't see the point in doing that most of the time, since many practitioners won't be able to fully appreciate what the jhanas offer if they are in a lot of physical pain. Further, it is possible to hurt your body if you push through pain and then learn to ignore it entirely, because you shut off valuable feedback mechanisms that might be telling you something important.
 
 <!-- page reader=160 pdf=184 -->
+<!-- Converter note: running header dropped: '160 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=160 pdf=184 -->
 
 Continuity of practice is very important for cultivating jhanas. The more consistent and consecutive practice you do, the better. Concentration states are much easier to get into on retreat or at high doses of daily-life practice. There are those who, having attained real mastery, can drop into concentration states just by a gentle inclination to do so. However, for most, concentration abilities can fade quickly off-retreat, which can be a real surprise for those who are not expecting this.
 
@@ -2370,6 +2526,7 @@ Those monks and nuns hundreds of years ago had no clocks and apparently did just
 
 Back to the instructions: if you are using the breath as your primary meditation object, you might try purposefully visualizing it as sweet, smooth waves or circles that are peaceful and welcome. Try breathing as if you were in a garden of fragrant roses and you wish to experience the fullness of their fragrance. Perhaps these tips will help illustrate the kind of non-resistant and peaceful presence that can facilitate attaining these states. Tune in to sensations in and around the primary object that feel good. Harbor no guilt, anxiety, or fear related to the depths of pleasure, ease, and well-being.
 <!-- page reader=161 pdf=185 -->
+<!-- Converter note: running header dropped: 'THE CONCENTRATION STATES (SHAMATHA JHANAS) 161', page reader=161 pdf=185 -->
 The spiritual life need not be a relentless, austere grind, particularly when doing concentration practices.
 
 As concentration improves, it is as though the mind "sees" the first shamatha jhana and grabs on to it like you would grab on to a slowly moving bus you were trying to hop onto. Having an idea of what you are looking for--something enjoyable and steady--can be helpful. Formally, the first jhana has the five primary factors of:
@@ -2388,6 +2545,7 @@ Here we get the first introduction to the notion that in the world of jhana, the
 For example, I remember when I was near the end of the first week of my third meditation retreat and I was doing what I thought was insight practice, as I didn't know any better at the time. I was following the breath like a rabid dog with very high, sustained effort, and I got into this state where the breath became more and more abstract, more and more subtle, but still the concentration on it was hyper-effortful, relatively tight, and very first jhana in that regard. As this deepened, the body basically vanished, then anything like the normal breath vanished, and what was left was a very abstract sinusoidal movement that once had been the breath in an otherwise essentially undifferentiated blank space, with sound, body, and the rest all completely gone.
 This was still first jhana, just a relatively refined first jhana using what had turned into an abstract object. <!-- Converter note: footnote 4 dropped -->
 <!-- page reader=162 pdf=186 -->
+<!-- Converter note: running header dropped: '162 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=162 pdf=186 -->
 The classic signs of the second jhana would show up later, albeit the second vipassana jhana, and alternating between shamatha-esque jhanas and vipassana-esque jhanas is normal for many insight practitioners.
 
 As another example, I was on a later retreat focusing on a candle flame, and after staring at it for a bit, I would close my eyes and the complementary color (generically referred to in this context as "visual purple" even if not actually purple) version of the flame would appear, then it would change into a stable, bright, pure, very circular, glowing red dot that would burn brighter and get more flawlessly round and pure as I gave it more attention. This was also the first jhana. These two objects (the abstract sinusoidal movement and the red dot) and the states of consciousness I was in while experiencing them may seem essentially nothing alike, and yet I can assure you they were the same in an important, fundamental, jhanic way.
@@ -2405,6 +2563,7 @@ One way to break down jhanas into objects of insight practice is to start noting
 
 If you investigate clearly and have strong concentration, you may get into states that have both shamatha and vipassana qualities, both blissful and quiet, yet fluxing and very rapidly precise and analytical.
 <!-- page reader=163 pdf=187 -->
+<!-- Converter note: running header dropped: 'THE CONCENTRATION STATES (SHAMATHA JHANAS) 163', page reader=163 pdf=187 -->
 These fusion states have the advantages of being a lot more fun and interesting than states supported by less mental power. They have the disadvantage of potentially having the subtler jhanic aspects gunk up your insight practice if not clearly perceived to arise and vanish. Still, the practitioner that draws on both strong shamatha and strong vipassana to cut through the trap presented by the pleasant jhanic factors will make fast and easy progress, as the mind is strong, practice is profound, investigation is keen, and hindrances are far away.
 Some mix of talent, very good conditions, sustained practice, great instruction, and very developed meditation skills is usually required for this optimal fusion of the two styles to work out, and many will find that developing one side or the other well is initially much easier, hence the insight-first and concentration-first schools of practice.
 
@@ -2418,6 +2577,7 @@ My advice to counter this trend to cling to low-level half-samatha, half-vipassa
 This brings me somewhat belatedly to a discussion of which practice to do at any given time. This is a question you must answer for yourself, though the advice of whomever you consider your more advanced friends and teachers in the meditation world can be of great value here.
 
 <!-- page reader=164 pdf=188 -->
+<!-- Converter note: running header dropped: '164 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=164 pdf=188 -->
 
 What do you want to accomplish? What really calls to you? If that is insight, then do it, and do it well. If it is concentration that beckons, spend time doing that well. I personally think that going for the first stage of awakening as understood in the Theravada system and described in more detail later by doing insight practices is critical, but if concentration is your bag, baby, and that is what really calls to you, then learn the shamatha jhanas well, be honest about what they do and don't accomplish, beware of their standard pitfalls, and use them as a basis for insight.
 More pure concentration is a valuable skill set with its own merits and, since well-developed shamatha jhana that doesn't have vipassana elements is hard to come by, chances are some insight may creep in eventually so that you get a taste of it and can see if you like it. That said, there are plenty of people who get jhana yet never gain insight, so don't count on this strategy.
@@ -2434,6 +2594,7 @@ Objects can also seem very steady, very stable, and yet still have that welling-
 
 The silence of the mind is noticeably increased, and the pleasure of this state may also increase greatly, particularly if pleasure is the focus of attention. When this state is carefully cultivated, the intensity of its associated pleasure can become as strong as you can bear it, with words like "orgasmic" commonly used for those who take the pleasant aspects of it and amplify them through intent and concentration.
 <!-- page reader=165 pdf=189 -->
+<!-- Converter note: running header dropped: 'THE CONCENTRATION STATES (SHAMATHA JHANAS) 165', page reader=165 pdf=189 -->
 Powerful bliss and rapture may show up in those who weren't expecting them nor inclining to that aspect of practice at all. Like all the other jhanas, the second jhana can be developed in many different directions depending on the focus, object, practitioner, depth, and practice style.
 
 Again, this state is a fine attainment but can be quite captivating for obvious reasons. The second shamatha jhana has very skillful elements, in that it cultivates six of the seven factors of awakening to some degree (excluding investigation, and is more focused on rapture than on equanimity). It temporarily suppresses the hindrances, creating more beneficial wiring in the brain. It is also very seductive and sticky. Some may get stuck cultivating this again and again for some period ranging from days to years. Again, the meditator also has the option to:
@@ -2453,6 +2614,7 @@ The attention is now in broad focus, like resting in the half of space that is i
 
 Moving from the second to the third jhana is like going from focusing on the donut hole to focusing on the outer edge of the donut, except that now you are sitting in the center of the donut.
 <!-- page reader=166 pdf=190 -->
+<!-- Converter note: running header dropped: '166 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=166 pdf=190 -->
 This is much easier to appreciate if one is doing a visual practice like a candle flame kasina than it is with some other objects. Remember this strange widening of perspective with its central phase problem when you get to descriptions of the "Dark Night" in the section on the stages of insight, as the Dark Night has as its foundation the third jhana but adds the three characteristics. If the three characteristics of the jhana are noticed, this focusing on the wide periphery is a more inclusive, broader, more sophisticated, and complex kind of concentration than those of the first two jhanas, like going from listening to light pop music to very complex, dissonant, chromatic jazz in some odd time signature in a room with horrible acoustics.
 
 For most, the third shamatha jhana in general is much harder than the previous two jhanas to get clearly into and understand well. I don't mean to script you into having problems, as you may find that you specifically are more easily able to advance to the third jhana than the general population. Recognizing that the broader focus is the key is very useful for getting into and moving beyond it, as it is a much lighter and more subtly diffuse and cool attention.
@@ -2467,6 +2629,7 @@ If you are taking the natural qualities of attention in the jhana themselves as 
 
 While all of the first four jhanas may fill the body with their particular distinguishing qualities--happiness and bliss in the first, bliss and happiness in the second, cool bliss and equanimity in the third, neutral equanimity in the fourth--the amount of them that we can notice at any instant varies, with attention much more narrowly focused in the early jhanas and much wider in the later ones.
 <!-- page reader=167 pdf=191 -->
+<!-- Converter note: running header dropped: 'THE CONCENTRATION STATES (SHAMATHA JHANAS) 167', page reader=167 pdf=191 -->
 However, that this is going on is not clear to all jhana practitioners. The fact that the body may be full of the jhanic qualities may preclude the fine discriminating awareness that notices how at any instant we can notice only some part of what becomes broader as the jhanas progress. Those with more advanced vipassana-based analytical skills will have an easier time noticing this change in the width of the momentary perception of these seemingly stable states.
 
 The third jhana can also be significantly more prone to possessing formless elements than the first two, such as in the sense of the body falling away, sights falling away, sounds falling away, and other similar disappearances occurring. Later, I will discuss more technical ways to map these various extended aspects of the various jhanas. While these formless elements can occur in any of the jhanas, depending on how they are developed, the third jhana is where they become more likely, as the third is naturally conducive. That this jhana can have formless elements also increases the potential for it to cause confusion in those who are trying to map their progress, as they can then conclude that they are further along than they actually are. <!-- Converter note: footnote 5 dropped -->
@@ -2481,6 +2644,7 @@ Again, from this state, meditators have a few options. They can:
 
 These qualities are not easy to let go of (read: "see the true nature of", or "release so as to move to something else"). It is often counterintuitive and difficult for many to investigate the sensations that make up jhanic aspects such as space and equanimity. Further, as we will see later, when the third jhana is dismantled by insight practice, the results typically produce some harsh and disconcerting elements. For those who choose instead to enter the jhana, leave it, and then work on insight practice, it is true that, upon leaving such a state, the mind will still have a measure of the good qualities of the state.
 <!-- page reader=168 pdf=192 -->
+<!-- Converter note: running header dropped: '168 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=168 pdf=192 -->
 This can be useful to insight practice if we are willing not to cling to these qualities. This applies to the other states as well, so some teachers have their students master concentration states before they move on to insight practice. On the other hand, such states can be intoxicating and addictive, and can result in a stagnant dead end for those that become duped by them.
 
 Thus, some teachers have their students avoid them like the plague until they have some very deep insights into the truth of things. The path of avoiding shamatha was the one I took initially, and I found it fast, hard, and edgy. I know people who took the concentration-first path, and they generally found it nice, fun, and slow. I know of a few practitioners who could balance and be strong in shamatha and vipassana simultaneously while managing to avoid their respective pitfalls, and their practice was lightning fast and easy. Most of us will not be so lucky, but it can be done, and perhaps you will be one of those who can do it.
@@ -2497,6 +2661,7 @@ The focus of attention is largely panoramic and thus even saying "focus" here is
 Since the fourth jhana is the basis of those attainments, it is common for elements from those formless jhanas to be noticed to some degree in the formed version of the fourth jhana. <!-- Converter note: footnote 6 dropped -->
 
 <!-- page reader=169 pdf=193 -->
+<!-- Converter note: running header dropped: 'THE CONCENTRATION STATES (SHAMATHA JHANAS) 169', page reader=169 pdf=193 -->
 
 Fourth is quite a high attainment, and can easily be confused with the goal of the spiritual life, though it very much is not. That said, it can seem so ordinary when it occurs in some less-developed way that people might not even notice much about it. However, when it is achieved in its hard-jhana form, it can be truly amazing in its depths of peace, vastness, openness, and silence. Like the previous jhanas, it can vary a lot in its specifics depending on the object we used to get there.
 
@@ -2514,6 +2679,7 @@ From this state, practitioners have quite a number of options:
 4) access more exotic and unusual jhanic attainments; or
 5) investigate this state while remaining in it so as to attain insight by noticing the shifting nature of the qualities of the jhana and space themselves as they occur, which tends to have a much more fluxing, flowing, inclusive quality than investigation done from within the lower jhanas.
    <!-- page reader=170 pdf=194 -->
+   <!-- Converter note: running header dropped: '170 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=170 pdf=194 -->
    When investigating this state, special attention must absolutely be given to the fact that the myriad sensations that make up equanimity, ease, peace, and spaciousness come and go moment to moment, do not satisfy or provide a permanent resting place, and are not self or its property.
 
 Again, it is very easy to get attached to the sensations that make up these high states, and so great precision, attention, and a subtle but uncompromising honesty must be exercised if the practitioner chooses to investigate this state to cultivate insight. Another alternative is to leave this state and then begin insight practice, as the qualities that this state writes on the mind linger for a short time, and this can be helpful if the practitioner does not cling to these benefits.
@@ -2531,6 +2697,7 @@ When the balance is right, forms then slip away like ghosts into thin air, and t
 
 Initially we may notice the wide-open and boundaryless quality of the fourth jhana as a formed version of the fifth jhana, <!-- Converter note: footnote 7 dropped --> like a halfway point between the two that is starting to turn from the fourth jhana to the fifth-jhana way of perceiving space, and then we take that aspect as an object to the exclusion of the aspects of experience that are no longer obviously bounded. This is the two-step approach to attaining this jhana. For most practitioners, this is closer to the way it happens. Some can just detune from form and thus go more directly to the fifth jhana from the fourth.
 <!-- page reader=172 pdf=196 -->
+<!-- Converter note: running header dropped: '172 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=172 pdf=196 -->
 Both methods are just fine, and it is interesting to play with making this transition both ways.
 
 The fifth jhana is often called "infinite space", and the following one is often called "infinite consciousness", but I prefer the word "boundless" because it is much closer to the actual experience of these stages. People imagine that they might simultaneously perceive the whole of space for billions of light years in all directions, which is obviously daunting to ponder, but what happens is that perceptual boundaries drop away and a very unitive and vast-feeling openness prevails. This open quality itself becomes the primary focus rather than what is unified in that openness. This aspect was already present in the fourth jhana, but now it predominates. The same is true of the aspects of the next formless realm.
@@ -2544,6 +2711,7 @@ Regardless of how you choose to conceive of what is going on in the fifth jhana,
 
 It is not uncommon for people to get into the fifth jhana and then retract back to the fourth when the body drops away, as they can feel ungrounded or as though they are not breathing. It is true that the breath can become very subtle or nearly imperceptible even in the fourth, but that gets much more extreme in Boundless Space, and until we get used to not being able to feel anything breathing, that can cause some initial instability.
 <!-- page reader=173 pdf=197 -->
+<!-- Converter note: running header dropped: 'THE FORMLESS REALMS 173', page reader=173 pdf=197 -->
 As we get more used to this state, we realize the body is going to breathe because that is what it does, and we can relax and go back to enjoying these jhanas. It is also worth knowing that there are some insight stages (specifically the third and fourth, described later) in which the breath sometimes does stop, and those stages can also have formless aspects. Whereas in those stages the breath does stop, in this jhana it does not stop but rather cannot be felt unless attention tunes back that way.
 
 From the fifth jhana, meditators have a few options:
@@ -2562,6 +2730,7 @@ Again, the meditator may leave this state and begin insight practices with the b
 
 If meditators wish to go further into the formless realms, they should continue to cultivate attention to Boundless Space and notice that they are conscious of it, and thus space is filled with consciousness. At some point the mind will abandon Boundless Space and shift to perceiving Boundless Consciousness, the sixth jhana. This can feel profoundly unitive, as consciousness seems to fill the whole universe, though really it just fills the field of experience.
 <!-- page reader=174 pdf=198 -->
+<!-- Converter note: running header dropped: '174 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=174 pdf=198 -->
 Again, equanimity prevails. This state has a sense of presence to it that Boundless Space doesn't, a diffuse presence that seems to be part of space itself rather than centralized on this side. It is also a great staging ground for exploration of the "psychic powers", as backtracking just slightly and adding to that conscious space, meaning bringing in just a bit of form, albeit potentially quite unusual form, can cause remarkable experiences.
 
 Some may describe this jhana as space becoming "luminous", with a pervasive bright presence or clear light, and here is where some can run into trouble. The issue is that plenty of traditions posit an "Awareness", a "Ground of Being", an "Intrinsic Luminosity", a "Buddha Nature", a "Tao", and the like, with the capital letters implying some grand, final, definitive, stable, ultimate something that is in some way distinct from the rest of manifest sensate reality. There are plenty of spiritual teachings that mention things like "True Self" and the like, as if there is some permanent, stable, creative presence that knows all of this, that is all of this, that pervades all of this.
@@ -2574,6 +2743,7 @@ They can very strongly convince people that there is a grand and final truth her
 Take this as a strong warning: if you begin to suspect that there is really some independent Ground, some super-space that Knows, let sirens blare, warning lights flash, and the earth beneath you tremble with the thunderous roaring message and preferably a large pointing finger: "Go back! This is not the way! ", which should really be interpreted as: "Investigate! See impermanence in all things, see dissatisfactoriness, and not-you even in Boundless Consciousness!" This point will be repeated later with respect to various similar attainments that can also convince us that there is some stable je ne sais quoi, but the more times you hear it, the better.
 
 <!-- page reader=175 pdf=199 -->
+<!-- Converter note: running header dropped: 'THE FORMLESS REALMS 175', page reader=175 pdf=199 -->
 
 All of that said, here is a perfectly valid counterpoint. There is something truly profound about this jhana, it is just that this profundity should not be taken to be more than it is. Seeing the intrinsic luminosity of anything is profound, and Boundless Consciousness gives us a broad and profound taste of this, writing it on the mind, and that is a good thing to have written on the mind. So, while heeding the warnings above, all of which are valid, also realize that spending time in the sixth jhana can do great things to the mind and the brain. It is showing you a valuable piece of the puzzle; just don't take it for the whole puzzle.
 
@@ -2594,6 +2764,7 @@ If the meditator wishes to attain the next formless realm, the seventh jhana kno
 They are still there somewhere, but they are not being attended to.
 
 <!-- page reader=176 pdf=200 -->
+<!-- Converter note: running header dropped: '176 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=176 pdf=200 -->
 
 Note that there must be sensations that suggest Nothingness, however subtle. I have gotten into debates with people about how they think that there is nothing going on in Nothingness, and they are certain of this based on their experience but, given that there is an experience to base this on, by definition, it must be sensate, however exceedingly refined, subtle, abstract, or vague.
 
@@ -2608,6 +2779,7 @@ You could say that the qualities of experience, however they are, and specifical
 
 Nothingness done well is truly formless, truly just as advertised (except for the ultra-subtle stuff that implies Nothingness, which is in fact something, just very subtle), truly a profound experience, and due to this profundity, even glimpses of very well-developed Nothingness can convince people it is something much higher (see "Fruition", mentioned in the next chapter).
 <!-- page reader=177 pdf=201 -->
+<!-- Converter note: running header dropped: 'THE FORMLESS REALMS 177', page reader=177 pdf=201 -->
 It is one of the common mimics confused with more significant experiences. It is one of the standard contenders for what my teacher Bill called "unknowing experiences", meaning experiences for which there is very little basis upon which to base an opinion about what they are.
 
 From Nothingness, the meditator can:
@@ -2627,6 +2799,7 @@ If you are more of a jhana practitioner and wish to try this, consider making a 
 If meditators wish to attain the eighth jhana, they can simply hang out in Nothingness until they get bored with perception entirely and understand that even the profoundly subtle perception that is Nothingness is subtly disconcerting or dissatisfying. Thus, the mind will eventually shift on its own to the state with the perplexing but thoroughly appropriate title of "Neither Perception Nor Non-Perception", hereafter "the eighth jhana" or "j8" for the sake of brevity.
 
 <!-- page reader=178 pdf=202 -->
+<!-- Converter note: running header dropped: '178 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=178 pdf=202 -->
 
 This state is largely incomprehensible. There is no reasonable way to attempt to describe it, save that it is a mind state. I am tempted to say that in it we are simultaneously focused so narrowly that we notice nothing and yet so broadly focused that we don't notice even that, but such a description doesn't do this state justice. Another way I sometimes think of this state is like what happens when you turn off an old, tube-driven black-and-white television when the screen goes blank and just before it shuts off there is this tiny pale dot in the middle of the screen.
 It is like what happens just at the moment that dot is right on the edge of being totally gone, as if you froze in time that edge right between the dot being there and not being there and had it apply to everything in your whole sensate world. One way or another, there is complete inattention to diversity, or divestment from attention to multiplicity, however you wish to think of it. The eighth jhana is the highest of the standard ordinary states of concentration that can be attained (ignoring the attainment of nirodha samapatti, also known as "the cessation of perception and feeling", and some more unusual jhanic goodies detailed later).
@@ -2639,6 +2812,7 @@ The eighth jhana may have a certain stability that Nothingness doesn't due to th
 While I recommend the traditional way to attain the formless realms, cultivating each one, then, after mastering it, attempting to get to the next, that is not how I attained to them the first time. I was on a retreat and my momentary concentration had gotten quite strong through doing insight practices and, having gotten what I was gunning for on that retreat, I finally decided to take a break and see what the jhanas were about. I simply made a resolution for the jhanas to arise, inclined my mind in the direction of the smooth and peaceful, and stayed with what happened, and jhanas one through eight showed up over about forty-five minutes.
 This is not the typical path by which people attain them, but it is worth mentioning in order to make a general point, which is that if you get your concentration strong by any method, including momentary concentration, just inclining to the shamatha jhanas might be enough for them to occur.
 <!-- page reader=179 pdf=203 -->
+<!-- Converter note: running header dropped: 'THE FORMLESS REALMS 179', page reader=179 pdf=203 -->
 The flip side of this is that if your concentration is not strong, no matter how hard you try, not much will likely happen.
 
 So, if you are having a hard time getting into jhanas, set yourself up to succeed, meaning: give yourself some high-quality protected time, pick a technique you really enjoy that has a demonstrated track record of producing strong concentration states, such as the standard kasina practices, of which a candle flame is my favorite. I have also used blue, red, and white disks and even large filled-in circles and other images such as stars with circles around them on my computer screen. Again, refer to works such as Bhante Gunaratana's writings or the Vimuttimagga or Visuddhimagga, and practice all day long every day for a week or three or longer.
@@ -2655,6 +2829,7 @@ This story, or a version of it, repeats countless times. It is a true dharma tra
 
 Unfortunately, as another good friend of mine rightly pointed out, it is almost impossible to reach such people after a while. They get trapped in temporary attainments so exquisite that they have no idea they are in prison, nor do they take at all kindly to suggestions that this may be so, particularly if their identity has become bound up in their false notion that they are a realized being.
 <!-- page reader=180 pdf=204 -->
+<!-- Converter note: running header dropped: '180 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=180 pdf=204 -->
 Chronic jhana junkies are fairly easy to spot, even though they often imagine that they are not. We are all presumably able to take responsibility for our choices in life, so if people want to be jhana junkies, that's their choice, and the jhanas clearly beat most things one could become addicted to. However, when people don't realize that this is what they have become and pretend that what they are doing has anything to do with insight practices, that's a truly lost opportunity to put those attainments into the service of achieving actual realization and true freedom.
 
 <!-- page reader=181 pdf=205 -->
@@ -2669,6 +2844,7 @@ Even a saucer, a can top, jar lid, or piece of construction paper will work for 
 For those using something like a candle or plate, place the chosen kasina object about four to five feet (about 1 to 1.6 meters) in front of you and slightly below eye level such that your gaze rests on it easily. Make sure the background setting of your image is something boring, plain, and neutral so that distracting images are not introduced. Sit comfortably and at ease with a posture that is upright and aligned, but not tense or rigid. Comfort is moderately important, as pain can be very distracting initially. I personally also like lying on a couch or on a bed and staring at an overhead light.
 If you try a strong light source, like a lightbulb, then having something that you can flop down over your eyes once you have stared at the kasina object will help block the light coming through your eyelids and allow a greater appreciation of the fine details of internally generated images.
 <!-- page reader=182 pdf=206 -->
+<!-- Converter note: running header dropped: '182 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=182 pdf=206 -->
 Fine details happen to be important in this practice.
 
 Stare at the kasina with relaxed eyes and facial muscles until you feel a shift in which the color starts to bleed around the edges of the kasina if you shift your eyes, or when you notice some visual distortion. This might take from thirty seconds to a minute or two. Then close your eyes and fix on the visual purple after-image (a general term, which doesn't imply the image will necessarily be purple, but that it will be the complementary color of the object which, if the object is yellow, will be purple), and pay attention to this to the exclusion of everything else, if possible. So, if the external kasina object is bright, the initial visual purple after-image will be dark, and if the kasina is dark, the after-image will be light.
@@ -2684,6 +2860,7 @@ At some point the created image will begin to get clearer, brighter, more refine
 
 The more refined dot (it might be some other shape, depending on what object you start with) is called the nimitta in the Pali commentaries. The nimitta will eventually start to do strange things, such as oscillate between a black dot and some greenish-yellow dot, or other variants on this theme.
 <!-- page reader=183 pdf=207 -->
+<!-- Converter note: running header dropped: 'KASINA PRACTICE 183', page reader=183 pdf=207 -->
 It may acquire all sorts of fine details, change color many times, develop into other images, and even begin to seem alive, like you are watching an animation. The larger the nimitta, the more remarkable the show that it can produce, particularly in terms of exquisite little nuances, images, colors, and shimmering variability. As practice grows stronger, you will notice that your internal intentions and inclinations have more and more control of what shapes and colors the nimitta becomes, as well as where it is in the visual field and how it moves.
 
 Eventually, the nimitta may fade entirely despite progress in concentration, only to return a bit altered, then fade, then return a bit altered, then fade, and finally will just be gone. On repeated cycles through this, you will notice that, after looking at the flame (or other object) and closing your eyes, more of the background of the candle flame will also generate after-images around the central image. Some of those more peripheral images may begin to stabilize into sheets of blue, purple, or some other color, even as the red dot itself is fading to black. Up to this point, basically everyone I know experiences nearly the same sequence when they do this practice. That cannot be said for what happens next.
@@ -2698,6 +2875,7 @@ For many people, getting to the better side of the murk requires some significan
 If you do these practices at high dose for a week or two in retreat conditions with few distractions, you are likely to be very deep into some pretty wild territory by the time you are done, and advice and appropriate warnings for that end of practice will be given in later sections.
 
 <!-- page reader=184 pdf=208 -->
+<!-- Converter note: running header dropped: '184 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=184 pdf=208 -->
 
 One of the initial qualities of the murk is that it causes us to space out, get lost in thought, and have a hard time concentrating. Until we build that wiring, our brains tend to fatigue and head off down more familiar sidetracks. We just practice to build the wiring through repetition of the cycle of looking at the object, seeing the nimitta, tracking it through all its changes until it vanishes finally, getting to the murk, tracking it until we space out, opening our eyes, staring at the object, and repeating the cycle again and again and again. With repetition, we get good at the changes. They become familiar, and the concentration power grows. We space out less. We recover more rapidly when we do. We pick up immediately after subtle state-shifts that used to throw us off our game.
 Images grow more defined and predictable, and we get used to the now familiar sequence of images and perceptual changes. Then comes the question of how far to go out into the murk and when to bail and open our eyes and look at the external kasina object again. Most people, after practicing awhile, start going longer and longer into the murk, as they begin to uncover its secrets. Still, there is nothing wrong with recharging on the external object and diving back into the colors and mysteries.
@@ -2709,6 +2887,7 @@ The first option takes moving swaths of a specific shade of the colors that aris
 
 Everywhere you see a bit of that color, even if it just seems to be part of some vague shift or swatch of moving vagueness, focus on that, attempting to cultivate a sense of rapture regarding that color. If the visual field is more like disorganized static, then just start to notice the little bits of that static that are of the chosen color. Eventually, you will start to notice that your attention reinforces the chosen color, makes it stronger, and can begin not only to move the chosen color, but to amplify it, to increase it, and finally begin to fill in the visual field with it. When you have gotten good at this, you will be able to fill in the whole of the visual field with that specific color.
 <!-- page reader=185 pdf=209 -->
+<!-- Converter note: running header dropped: 'KASINA PRACTICE 185', page reader=185 pdf=209 -->
 As the visual field will likely be pixelated at this point, fine-grained awareness of minute details across the field will help. Learning to have a wide yet fine-grained awareness is what this part of the practice is about. It just comes with repetition.
 
 When cultivating a color has been done very well for long enough, you will see the chosen color everywhere even when opening your eyes, as if you were wearing glasses of that specific color. This is one of those effects mentioned in the old texts that is still surprising, at least for me, when it actually happens. When you get even better, you will gain what I call "color control", in which you can turn the color into another color just by inclining the mind towards that other color and waiting a few seconds for it to shift to that new color. Initially you may see an irregular mix of the two colors, as the new color begins to seep in. Eventually, inclinations to change colors result in uniform, clean color transitions.
@@ -2723,6 +2902,7 @@ There is a different sort of looking that is half-daydream and half-eyelid color
 
 Objects that arise in this phase of practice tend to have repetitious elements to them. They also tend to have some depth and complexity. They can also be disturbing, with reasons for this explained later, but the short answer is that the insight practice equivalent of this territory involves some stages that can be frightening.
 <!-- page reader=186 pdf=210 -->
+<!-- Converter note: running header dropped: '186 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=186 pdf=210 -->
 In this territory, I have seen rows of narrow lines, spirals, vortices, doors, tunnels, canyons, fields of skulls , fingers and mushrooms, insects, snakes, and other strange creatures, as well as campfires, complex patterns that resembled fractals or Spirograph patterns crossed with Aztec writing, vast abstract landscapes, and many other strange images. These may spread out across the whole visual field. Recent conditioning and your own tendencies will likely determine some of this, but other aspects of the reasons for the specific forms this takes may be hard to sort out. Luckily, from one point of view, none of the reasons nor the specifics of the images really matter so long as you use them to build strong concentration.
 
 The key here is just to watch the images do what they do and follow along concentrating on the images as objects. From another practice perspective, the images do matter, particularly if you are doing something such as cultivating the image of a specific deity, dakini, symbol, Tarot card, etc. Eventually, even if the images start out doing their own thing, you will start to learn that you can modify the images, incline to images you prefer, and morph the images to suit your tastes. In this, you must learn to live with a few seconds delay between intentions and the images changing. If you try to force this you will not succeed but, if you use finesse and have patience and give the mind time to process your suggestions and nudges, you can learn to craft remarkable inner art.
@@ -2735,6 +2915,7 @@ At some point past the color swaths and patterns of the images of either fork, w
 
 One trick that can help is pre-scripting the experience by making resolutions about what you want to see before you start a new cycle, then letting the intention go and allowing the cycle to run on its own (which it should be doing easily by this point). As you get good at this, when the hyper-real territory shows up, it will be as you asked it to be and often much more, as if a master CGI specialist suddenly custom-crafted the images with a level of detail and perfection far beyond what you may have ever imagined your mind could generate and then fully immersed you in that world.
 <!-- page reader=187 pdf=211 -->
+<!-- Converter note: running header dropped: 'KASINA PRACTICE 187', page reader=187 pdf=211 -->
 At this point, the elaborate visualizations you find in some of the traditions of the Vajrayana suddenly seem and then become vastly more attainable. Ask and ye shall receive. Seek and ye shall find. Just be careful what you seek, as you may notice that images and other effects in that realm of the hyper-real can also cause proportionally strong reactions in us.
 
 Take a kasina practice far enough following the simple advice above, and whole realms of remarkable capabilities will open to you. I will later call this phase with the hyper-real CGI effects the "malleable phase", and if you get there, you will understand why. Reality can be altered to a surprising degree in this phase, and not just when on the cushion. These are some of the possible endpoints of color-based or elemental kasina practices, but certainly not the only ones. There is some difference between the traditions, with some holding the view that a stable wash of bright white permeating awareness is a good endpoint. Other traditions hold that hyper-real images and other well-developed effects of very strong concentration are their endpoints.
@@ -2748,6 +2929,7 @@ Still others of us will notice that a wide range of very specific feelings and q
 
 If you do kasina practice long enough, you will find that many strange and surprising experiences can happen along the way, with defined images being the tip of the iceberg. Realize that concentration practices can cause very interesting or unusual side effects, so be sure to read the rest of this book before entering too deep into kasina practices, as that level of perceptual alteration can be a mixed blessing.
 <!-- page reader=188 pdf=212 -->
+<!-- Converter note: running header dropped: '188 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=188 pdf=212 -->
 Practices like these can create not only jhanas, but also insight stages, particularly as we get good at noticing fine details and how the images and jhanic qualities move and shimmer, as well as how to tune the pulse and synchronize the phase of attention to really concentrate on what is going on. Those of us who learn to phase-tune the whole of our attention to the whole of the changing visual field may be richly rewarded on both the concentration and insight fronts.
 
 However, as mentioned, this phase-tuning to the pulse of flickering attention creates insight stages. Insight stages have their ups and downs, to put it gently, and more about them will be discussed in the next chapter. They tend to have less complexity while on the cushion if our concentration is strong, but that doesn't guarantee that there can't be some challenging effects when we get up off the cushion in some difficult insight stage. That said, the fusion of concentration and insight is a remarkable path to follow for those who can do it, which is probably more people than the number that think they can do this. Try it! See what happens. You just might be amazed at your capabilities.
@@ -2761,16 +2943,19 @@ By moving attention, we can move energy, though sometimes energy held in one are
 
 Speaking of elements, those who do one element, such as the fire element , for a long time (say, 150 hours at eight to fifteen hours per day as a rough guide for a competent practitioner) may start to notice that this practice can have other surprising elemental effects, such as generating heat in the body if doing a fire element practice, such as candle flame.
 <!-- page reader=189 pdf=213 -->
+<!-- Converter note: running header dropped: 'KASINA PRACTICE 189', page reader=189 pdf=213 -->
 While earlier I said that the object didn't matter so much, each kasina object, such as one based on an element or image, can generate surprising effects if practice is taken far enough, effects it takes a pretty magickal worldview to explain. If the elemental effect of, say, fire kasina, gets to be too much, add in other elements, such as water, air, and earth, or even space, spending some time focusing on those also. Literally going to a lake, stream, or ocean may help. Focusing on a glass of water would do in a pinch. Walking barefoot on the earth may help. Spending time staring at the sky or some other open space may help.
 
 Similarly, those focusing on one chakral area, such as the sixth chakra, also known as the third eye, may find they feel that, while those chakras may become strong and activated, the energy channels and other chakras may begin to feel out of balance. Those who add a mantra may notice fifth chakra effects in the throat region. If you find these to be too imbalanced, add in attention to the other chakral areas and consider balancing the kasina practice with intermittent attention to those other areas and their corresponding emotional aspects in a skillful way.
 
 For those who don't believe in such things as the traditional elements, chakras, or energy channels, you might change your mind if you do a lot of strong concentration practices, particularly element or color-based kasinas. At that point, you may find this advice helpful, as well as other advice given on those topics by resources that go into more depth than this book does. You can find more information about kasinas as well as some firsthand reports of practicing the fire kasina at www.firekasina.org.
 
+<!-- Converter note: page dropped, page reader=190 pdf=214 -->
 <!-- page reader=191 pdf=215 -->
 
 ## Part IV: Insight
 
+<!-- Converter note: page dropped, page reader=192 pdf=216 -->
 <!-- page reader=193 pdf=217 -->
 
 ### THE PROGRESS OF INSIGHT
@@ -2778,6 +2963,7 @@ For those who don't believe in such things as the traditional elements, chakras,
 The progress of insight (borrowed from the title of one of Mahasi Sayadaw's classic books on the subject) is a set of stages that diligent meditators pass through on the path of insight. These stages initially appear in the Buddhist literature in the Abhidhamma <!-- Converter note: footnote 1 dropped --> section of the Pali canon written around the third century BCE. Some of the "content-based" or psychological insights into ourselves can be interesting and helpful, but when I say "insight", these stages with their specific perceptual shifts and upgrades are what I am talking about. The formal names of the stages of insight in order are: 1. Knowledge of Mind and Body (n1, M&B) The pre-vipassana stages 1st jhana 2. Knowledge of Cause and Effect (n2, C&E) 1st jhana 3.
 Knowledge of the Three Characteristics 1st jhana (n3, 3C) 4. Knowledge of the Arising and Passing Away Vipassana formally begins 2nd jhana (n4, A&P) 5. Knowledge of Dissolution (n5) The Knowledges of Suffering, aka 3rd jhana Dark Night or dukkha nanas 6. Knowledge of Fear (n6) 3rd jhana 7. Knowledge of Misery (n7) 3rd jhana 8. Knowledge of Disgust (n8) 3rd jhana 9. Knowledge of Desire for Deliverance 3rd jhana (n9, DfD) 10. Knowledge of Re-observation (n10, Re-obs) 3rd jhana (Continued) 11.
 <!-- page reader=194 pdf=218 -->
+<!-- Converter note: running header dropped: '194 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=194 pdf=218 -->
 Knowledge of Equanimity (n11, EQ) 4th jhana 12. Knowledge of Conformity (n12) 4th jhana 13. Change of Lineage (n13) 4th jhana 14. Path (n14) 4th jhana 15. Fruition (n15) Nirvana/Nibbana (one of two meanings) 16. Review (n16)
 
 I will give detailed descriptions of these stages shortly, referring to them by their shortened names, their numbers, and occasionally shorthand slang and acronyms. These are formally known as "Knowledge of" or "Insight into" and then the stage, such as "Knowledge of Mind and Body", or "Insight into Mind and Body", but I will just use the part after the "of" or "into". They are also called nanas, which means "knowledges", and I will say, for example, "the first nana", or abbreviate it as "n1". Notice that I use the word stage rather than state. These are stages of heightened perception into the truth of all phenomena, opportunities to see directly how sensate reality is, but they are not seemingly stable states like those cultivated in concentration practice.
@@ -2789,6 +2975,7 @@ These maps, Buddhist or otherwise, are talking about something inherent to how o
 The progress of insight is discussed in many good books, such as Jack Kornfield's A Path with Heart in the section called "Dissolving the Self", which I highly recommend. A very extensive, thorough, accessible, and highly recommended treatment of it is given in Mahasi Sayadaw's works The Progress of Insight and Practical Insight Meditation, a partial version of which appears in Jack Kornfield's Living Dharma. As mentioned before, Practical Insight Meditation is my favorite dharma book of all time with no close competitors. If you ever lay your hands on a copy, do so; fortunately, it is now easily available on the web. Even the section of it that appears in Living Dharma is much better than having access to none of it at all. Again, Mahasi Sayadaw's Manual of Insight is highly recommended.
 
 <!-- page reader=195 pdf=219 -->
+<!-- Converter note: running header dropped: 'THE PROGRESS OF INSIGHT 195', page reader=195 pdf=219 -->
 
 Sayadaw U Pandita's In This Very Life also covers this territory, and is a must-read for those who like lists and straight-up Theravada, but he leaves out a lot of juicy details. The previously mentioned fifth-century text Visuddhimagga by Buddhaghosa also has a great treatment of these stages, and contains some interesting and hard-to-find information. However, it focuses largely on the emotional side effects and thus does not include many other useful points. Shaila Catherine's Wisdom Wide and Deep: A Practical Handbook for Mastering Jhana and Vipassana, is a modern re-explanation of the Visuddhimagga and is very worth reading.
 
@@ -2803,6 +2990,7 @@ I strongly recommend that you consult some of these other sources, particularly 
 Thus, working with a qualified teacher or good, qualified friends who have personal mastery of these stages (regardless of what they call them) is an extremely good idea.
 
 <!-- page reader=196 pdf=220 -->
+<!-- Converter note: running header dropped: '196 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=196 pdf=220 -->
 
 This model is used mostly in Burma but also to some degree in the other Theravada traditions. Zen is quite aware of these stages in their non-labely way, as all Zen Masters had to go through them and continue to do so, but they tend not to name them or talk about them, as is typical of their style. This can be helpful, as people can get obsessed with these maps, turning them into just another form of useless content, imprisoning identification, and competition. This is the ugly shadow side of goal-oriented or map-based practice, but it often (though not always) may be overcome with honest awareness of this fact.
 That said, Zen's persistent lack of attention to them can cause other problems, and plenty of modern reality testing has shown that some balance between intentionally ignoring them and obsessing over them works better than either extreme.
@@ -2817,6 +3005,7 @@ At the very least, the maps clearly demonstrate that there is vastly more to all
 
 The maps fill in the juicy details of the seemingly vast gap from doing some seemingly boring and simple practice to getting awakened. Further, providing this extremely precise information on exactly what to do puts the responsibility for progress or its lack clearly on you, the meditator, which is exactly where it should be.
 <!-- page reader=197 pdf=221 -->
+<!-- Converter note: running header dropped: 'THE PROGRESS OF INSIGHT 197', page reader=197 pdf=221 -->
 If after reading this book you don't put this extremely powerful information into practice, the fault is yours alone, or perhaps is the better part of valor if you feel you are currently too unstable to attempt these sorts of practices and strive for the effects they create.
 
 There is considerable evidence that the lack of this information in insight traditions that don't consult the maps has been one of the primary obstacles to progress. On the other hand, the maps can sometimes cause furious competition and arrogance in the followers of traditions that do use them (who have not trained sufficiently or adequately in morality), as well as harmful fixation on purely future-oriented goals, both of which are basically spiritual poison. Please, do your very best to avoid these sorts of problems by applying the various remedies given here and in other fine works on meditation, but recognize that problems and complexities often go with the territory, sort of like injuries in the world of athletics: common, unfortunate, but not a reason to ban all sports.
@@ -2834,6 +3023,7 @@ Each stage also tends to bring up specific aspects of our emotional and psycholo
 
 So, we sit down (or lie down, stand, walk) and begin to perceive every sensation clearly as it is. When we gain enough concentration to steady the mind on the object of meditation, something called "access concentration", we may enter the first jhana, now called the "first vipassana jhana", which is in some ways the same initially for both concentration practice and insight practice.
 <!-- page reader=198 pdf=222 -->
+<!-- Converter note: running header dropped: '198 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=198 pdf=222 -->
 However, as we have been practicing insight meditation, we are not trying to solidify this state, but rather trying to penetrate the three illusions of permanence, satisfactoriness, and self by understanding the three characteristics.
 
 We try to sort out with mindfulness what are physical sensations and what are mental sensations, and when these are and are not present in our direct experience. We try to be clear about the actual sensations, just as they are, that make up our world. We try to directly understand the three characteristics moment to moment in whatever sensations arise, be it in a restricted area of space, such as the areas in which the sensations of breathing arise; or a moving area, as in the case of body-scanning practices; or in the whole of our world, as is done in what are generally called "choiceless awareness" practices, using some other technique or object, such as noting, or just by being alive and paying attention.
@@ -2851,6 +3041,7 @@ With the sensate experience of both mental and physical phenomena being clearly 
 
 Just before or just after the first stage, there may arise odd jaw pains on one side, throat tensions, and similar unpleasant physical occurrences. Multiple other unusual experiences can arise early at the start of the first vipassana jhana, such as feelings related to what is called the "homunculus", in which our lips and mouth, as well as hands, feel very large, and our bodily shape feels like it corresponds closely to the size distribution of the way parts of the brain map onto parts of the body.
 <!-- page reader=199 pdf=223 -->
+<!-- Converter note: running header dropped: 'THE PROGRESS OF INSIGHT 199', page reader=199 pdf=223 -->
 The sense of other similar body distortions can occur, such as feeling very large or small, long or compacted, or feeling like we are sinking slowly into the floor or rising into the air.
 
 Also, it is not uncommon for people on retreats who are doing walking meditation around first vipassana jhana territory to notice things like faces in the wallpaper or marks on the floor, much in the way that we might see faces in clouds and, in fact, I have often speculated that seeing shapes in clouds correlates with extremely light first vipassana jhana territory, which is why it is nice to do that. Regardless, it soon becomes easy to see that each sensation is followed by the crude mental impression of it, and that intentions precede actions and thoughts (see the discussion of impermanence in Part One, "The Three Characteristics"), meaning we see what causes what. Thus, we come to ...
@@ -2866,6 +3057,7 @@ Remember how I recommended trying to experience one to ten sensations per second
 
 Those with stronger concentration tendencies or a bent towards more visionary aspects of life and practice may notice thoughts and perhaps even visions of insight into Cause and Effect on a macroscopic scale, where past action or circumstances led to various consequences, some event led to some rebirth, some previous life led to something today, and in general may get a sense that they are able to intuit aspects of the workings of karma in a way they did not before.
 <!-- page reader=200 pdf=224 -->
+<!-- Converter note: running header dropped: '200 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=200 pdf=224 -->
 As the meditator becomes clearer about the beginnings and endings of mental and physical sensations, of the irritation caused by this jerkiness, and notices the fact that all of this seems to be happening on its own, they come to directly perceive for themselves ...
 
 #### 3. THE THREE CHARACTERISTICS
@@ -2881,6 +3073,7 @@ There may be odd bodily contortions, movements, obsession with posture, and pain
 People sometimes describe these feelings as some powerful energy that is blocked and wants to get out or move through.
 
 <!-- page reader=201 pdf=225 -->
+<!-- Converter note: running header dropped: 'THE PROGRESS OF INSIGHT 201', page reader=201 pdf=225 -->
 
 Feelings of heat and sensations like those of a fever may sometimes accompany this stage. The neck and back may become very stiff, either on one side or both, specifically manifesting as spasmodic torticollis aka "wry neck" and/or TMJ pain. One day, the medical, developmental, psychological, and scientific disciplines will learn to recognize this insight stage with those being possible criteria. The right and left sides of the body may at times feel quite different from each other, like they are pulling in different directions, are somehow different sizes or shapes, or even have totally different feeling tones.
 The easiest way to get these unpleasant physical manifestations to stop is to keep investigating the three characteristics with high-resolution precision, of either the unpleasant sensations or of whatever primary object you have chosen.
@@ -2897,6 +3090,7 @@ Certain traditions may look at such physical manifestations as "energy imbalance
 I have learned to welcome these odd manifestations as clearly recognizable markers of progress on the path. They are clear objects for practice and reassure me that I am on the right track. Unfortunately, this lesson is hard to teach others.
 
 <!-- page reader=202 pdf=226 -->
+<!-- Converter note: running header dropped: '202 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=202 pdf=226 -->
 
 True, these manifestations are difficult, but being able to truly appreciate what is happening in the face of the difficult stages is important, and becomes much more important later. This stage can look like some similarly unpleasant later stages (the Dark Night stages, described shortly), and it is easy to confuse this stage with those later stages. This stage tends to be more physically painful and involve more muscular pathology, but sorting out which is which is often more a question of timing, sequence, and context, as some of the emotional tones can be very similar.
 
@@ -2911,6 +3105,7 @@ I recommend neither cultivating the shaking nor restraining it (unless you need 
 There is a great set of techniques explained in Robert Harry Hover's classic How to Direct the Life Force to Dispel Mild Aches and Pains that I recommend for this stage in particular, though the knowledge contained therein has many other applications. As that older book is hard to find, you can check out his memorably titled newer book, Internal Moving Healing Manual of Instruction: Stopping Your Pain & Other Unpleasant Things.
 
 <!-- page reader=203 pdf=227 -->
+<!-- Converter note: running header dropped: 'THE PROGRESS OF INSIGHT 203', page reader=203 pdf=227 -->
 
 Regardless, as meditation begins to take on a life of its own, we enter the second vipassana jhana ...
 
@@ -2928,6 +3123,7 @@ There can be an extremely broad range of variability in the A&P, and so it is no
 Just to make this point clear, I will give two brief examples from my own practice. One time my entire body and world seemed to explode like a fireworks display in a powerful lucid dream with my whole sensate world zipping around like fragmented sparks through space for a while until things settled down. Another time I had a small, second-long zap of lightning-fast energy through the back of my head while lying down on a couch in daily life, which was the whole of that A&P. My longest A&P phase was about three days of powerful shaking, sniffing, and energy craziness during a retreat, but I know people whose A&P stages lasted at the longest for a month or two.
 
 <!-- page reader=204 pdf=228 -->
+<!-- Converter note: running header dropped: '204 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=204 pdf=228 -->
 
 For those who are practicing meditation (as opposed to experiencing an occurrence in daily life), in the early part of this stage, the meditator's mind accelerates more and more, and reality begins to be perceived as particles or fine vibrations of mind and matter, each arising and vanishing utterly at tremendous speed. The traditional texts call this stage the beginning of insight practice, as from this point on there is a much more direct and non-conceptual understanding of the three characteristics. This can be confounding with respect to the numbering schemes, as some (such as the Visuddhimagga) will label this stage as insight stage one, whereas I number it insight stage four. As long as you know which numbering scheme is being used in a given context, this should cause no problems.
 
@@ -2952,6 +3148,7 @@ The ten corruptions of insight are:
 - attachment
 
 <!-- page reader=205 pdf=229 -->
+<!-- Converter note: running header dropped: 'THE PROGRESS OF INSIGHT 205', page reader=205 pdf=229 -->
 
 To quote the great meditation master Sayadaw U Pandita's excellent book, On the Path to Freedom, "As for the practicing yogi, he will at once recognize the above as imperfections of insight not representing dhamma breakthrough and are only to be noted off, remembering the teacher's advice as to what is path and not path. Being disabled by the ten imperfections, he would not be capable of observing the triple characteristics in their true nature; but once freed from imperfections, he is able to do so." <!-- Converter note: footnote 2 dropped -->
 
@@ -2966,6 +3163,7 @@ Meditation in dreams and lucid dreaming is common in this territory. The need fo
 Skilled technical meditators (which make up only a small proportion of those who cross this) may sit easily for hours dissecting their reality into fine and fast sensations and vibrations, perhaps even up to forty per second or more, with an extremely high level of precision and consistency. (Where the absurd and disheartening rumors of billions of mind-moments per second come from is beyond me.) Fine vibrations, chills, and tingles may spread over the body, revealing interference patterns between experiences in the style of moiré patterns, enabling us to know directly that when one sensation is experienced, in that instant, something else is not.
 
 <!-- page reader=206 pdf=230 -->
+<!-- Converter note: running header dropped: '206 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=206 pdf=230 -->
 
 It is very easy to confuse this stage with descriptions of stage eleven, Equanimity, especially since the stage before it, Re-observation, has some distinct similarities to stage three, Three Characteristics. A brief discussion of the fractal nature of insight stages and concentration states will follow in the chapter called "The Vipassana Jhanas". The big difference between the A&P and Equanimity is that this stage is generally ruled by quick cycles, quickly changing frequencies of vibrations, odd physical movements, strange breathing patterns, heady raptures, a decreased need for sleep, strong bliss, and a general sense of riding on a spiritual roller coaster with no brakes. The higher stages (ten and eleven) do not have those qualities.
 
@@ -2979,6 +3177,7 @@ At the bottom of these depths, however they present themselves, individual momen
 I prefer to think of the Arising and Passing Away as being purely second vipassana jhana. Since the A&P is known for its speed of sensate perception, its slow variant way of manifesting may confuse some into not realizing it was the A&P, but functionally it works the same way and leads to the same results, which raises the interesting question: are all variants of the A&P functionally the same? I would say yes, in that they all lead to the next stages. However, some variants will obviously also lead to other real-world effects owing to the specifics of the possibly dramatic presentations and people's reactions to them.
 
 <!-- page reader=207 pdf=231 -->
+<!-- Converter note: running header dropped: 'THE PROGRESS OF INSIGHT 207', page reader=207 pdf=231 -->
 
 Wild "kundalini" phenomena are very common at this point, including powerful physical shaking and releases, explosions of consciousness like a fireworks display or a tornado, visions, and especially vortices of powerful fine "electrical" vibrations blasting up or down the spinal column and/or between the ears. These vortices can be very loud. Anything that might be described as a "vortex" is nearly perfectly diagnostic of this stage. If someone is describing some sort of fast, buzzy energy that seems to want to burst out or be darting around, the vast majority of the time they are referring to this stage.
 
@@ -2993,6 +3192,7 @@ None of these manifestations are a problem unless their true nature is not under
 
 It is not uncommon for those in the height of the rapture of the A&P to associate some of these occurrences with those of an extended orgasm, and sexualized descriptions of this stage are very common.
 <!-- page reader=208 pdf=232 -->
+<!-- Converter note: running header dropped: '208 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=208 pdf=232 -->
 Hypersexual ways of looking at the world and people are common in this territory. It is the stage most prone to creating vipassana romances (VRs), in which people fixate on someone else on retreat (or in the office, class, gym or whatever) as being extremely desirable in that all-consuming crushy-love sort of way. Portlandia, the TV show, has a funny episode about VRs. Similar VR phenomena can happen at a later stage in Equanimity (n11.n4, meaning the part of Equanimity that looks a bit like the A&P). Heightened libido and increases in sexual ability may be noticed during this stage. Affairs with other meditators, teachers, and other types of people become more likely. I am not making excuses for anyone, just giving a warning about what can happen in this territory.
 Those few who notice the ability to see and manipulate emotions and/or energy channels in themselves and others who combine this ability with lovemaking during this stage may temporarily be able to achieve some truly remarkable effects, however short-lived.
 
@@ -3006,6 +3206,7 @@ This stage also tends to give people more of an extroverted, zealous, or visiona
 Finally, at nearly the peak of the possible resolution of the mind, at the peak of the A&P, some (but not all) meditators cross something called the "Arising and Passing Event" (A&P event) or "Deep Insight into the Arising and Passing Away", sometimes just called "Deep Insight", a term that may often generically be applied to this whole stage. For those who do have a specific event, it, or this stage in general, marks a profound shift in the practice, and from then on they will be somewhat changed by what they have seen, with this being the point of no return that I mentioned in the Foreword and Warning. The intensity of this A&P event can vary, though it tends to be quite clear and memorable, particularly the first time we cross it during that cycle.
 
 <!-- page reader=209 pdf=233 -->
+<!-- Converter note: running header dropped: 'THE PROGRESS OF INSIGHT 209', page reader=209 pdf=233 -->
 
 However, for some, there will simply be something that seems to have the general characteristics of the A&P territory that then fades without an obvious peak event. If you get into A&P territory and keep practicing and it fades out to something else, that still "counts" as it were, with the implications of "counts" hopefully becoming clearer in the next section on the Dark Night.
 
@@ -3021,6 +3222,7 @@ Once we have attained this event or crossed the stage of the A&P without a clear
 That said, if you are reading this book, you very well may have crossed the A&P event already even if you don't know you have, as reading long and esoteric tomes on meditation while searching for something is the sort of thing that people who have crossed the A&P are much more likely to do, though this is not diagnostic, just highly suggestive.
 
 <!-- page reader=210 pdf=234 -->
+<!-- Converter note: running header dropped: '210 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=210 pdf=234 -->
 
 When we do have a distinct A&P event, it can happen in three basic ways corresponding to some combination of the three characteristics, just as can happen at the entrance to insight stage fifteen, Fruition. The A&P and Fruition are easily confused for this and other reasons. There is great variation in the specifics of what we are seeing and feeling when we cross this profound and often intense event, but certain aspects of A&P events will be common to all practitioners. A&P events tend to manifest in a way that can mimic the three doors (described in a few chapters) at about the middle of the out-breath, leading to an "unknowing event", which consists of moments about which we know little. During unknowing events, the sensory information available to us is very sparse or vague.
 This first unknowing event or state shift halfway down the out-breath is followed by a few much clearer and more distinct moments imparting some deep understanding of the three characteristics before a second unknowing event occurs at the end of the out-breath. This is what I call a "double-dip", since we dip into something very deep twice as we travel down the out-breath. This will be important later when I talk about Equanimity.
@@ -3035,6 +3237,7 @@ Philosophy that deals with the fundamental paradoxes of duality will be less dif
 
 Some who cross the A&P may also be incorrectly convinced that they are awakened, as what they have seen was completely spectacular and profound. In fact, this is strangely common, and those who are doing some meditative practice or other practice that got them into this stage may stop practicing, not understanding that they have only begun. I wish to create no false duality, no false split between our experience and awakening.
 <!-- page reader=211 pdf=235 -->
+<!-- Converter note: running header dropped: 'THE PROGRESS OF INSIGHT 211', page reader=211 pdf=235 -->
 Yet, if we aren't yet awakened and yet think we are, there are reasons to heed warnings so that we can increase our investigation of what is going on right now to advance our practice, as mentioned previously in "A Clear Goal".
 
 The stage of the A&P is a common time for people to write inspired dharma books, poetry, spiritual songs, etc. If you are on retreat and suddenly creativity is pouring out of you, that song or screenplay or whatever is suddenly seemingly writing itself, then having a way to write the ideas down or a phone to record them on so you can remember them later can be helpful if it doesn't take too much time away from the retreat. The level of creativity that the A&P can produce is astounding. A bit of journaling here and there can be helpful in the more dramatic stages of insight, as it helps get the ideas out of our heads and it can help to process them. When we see something on a written page, we think about it differently than when it is in our brains.
@@ -3054,6 +3257,7 @@ So begins what is called the "Knowledges of Suffering" or "The Dark Night of the
 6. Fear <!-- Converter note: failing on ordered list -->
 
 <!-- page reader=212 pdf=236 -->
+<!-- Converter note: running header dropped: '212 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=212 pdf=236 -->
 
 7. Misery 8. Disgust 9. Desire for Deliverance, and <!-- Converter note: failing on ordered list -->
 
@@ -3073,6 +3277,7 @@ As the meditation teacher Sean Pritchard says, some skillful teachers will at le
 
 You see, the Dark Night typically begins with just about all the profound clarity, mindfulness, concentration, focus, equanimity, and bliss of the A&P dropping away. This is one of the hallmarks of Dissolution. So also ends the cause-and-effect-like phenomena of the breath or walking, the shaking or jerking up and down in a way related to attention and noting, as well as all the fine vibrations and vortex-like raptures.
 <!-- page reader=213 pdf=237 -->
+<!-- Converter note: running header dropped: 'THE PROGRESS OF INSIGHT 213', page reader=213 pdf=237 -->
 People who are all into the kundalini stuff are often left wondering why it just vanished. In contrast to the A&P, early on in the Dark Night stages, the frequency of vibrations disconnects from the cycle of the breath, remaining largely stable at whatever frequency is going on at that stage once they can be perceived again (in late Dissolution or Fear).
 
 Whereas we might have felt that our attention had finally attained the one-pointed focus that is so highly prized in most ideals of meditation during the Arising and Passing Away, during the Dark Night we will have to deal with the fact that our attention is quite diffuse and its contents unstable. Further, the center of our attention becomes the least clear area of experience, and the periphery now predominates. This is normal and even expected by those who know this territory. However, most meditators are not expecting this at all and so get completely blindsided and wage a futile battle to force their attention to do something that, at this part of the path, it won't do well at all. It is simply a third vipassana jhana thing, so you'd better get used to it.
@@ -3088,6 +3293,7 @@ In that same vein, those who are using some other object as a focus will notice 
 Those using a mantra may feel that the mantra is out of phase with attention, wide and complex and yet hard to stay with, and may acquire more complex harmonics and harmonies if it is in any way musical, like listening to a large, ghost chorus that is in an orchestra pit off to the sides, whereas before the mantra may have felt centered in the stereo field of attention.
 
 <!-- page reader=214 pdf=238 -->
+<!-- Converter note: running header dropped: '214 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=214 pdf=238 -->
 
 There will be individual variation in some aspects of these features, depending on object, focus, ability, and each person's proclivities, but some basic aspects will be universal, and I will talk more about these in chapter thirty-four, "The Vipassana Jhanas".
 
@@ -3106,6 +3312,7 @@ It occurs when we are in this strange in-between territory where everything is h
 In short, some of the Dark Night stages can feel like we are up serious shit creek without a paddle and headed immediately over the waterfall. My apologies for the swear words that appear in this section, but they convey a gritty emotional honesty that I feel more polite language can't capture.
 
 <!-- page reader=215 pdf=239 -->
+<!-- Converter note: running header dropped: 'THE PROGRESS OF INSIGHT 215', page reader=215 pdf=239 -->
 
 Dealing with either of these two issues, that is, our dark stuff and our fundamental identity crisis, would be a difficult undertaking, but trying to deal with both at once is at least twice as difficult and can sometimes be so overwhelming as to preclude normal functioning. It goes without saying that we tend not to be at our best when we are overwhelmed in this way.
 
@@ -3127,6 +3334,7 @@ more balance and clarity. I know that much of this is due to the inevitable stag
 light and exaggerate suffering that follow the A&P.
 
 <!-- page reader=216 pdf=240 -->
+<!-- Converter note: running header dropped: '216 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=216 pdf=240 -->
 
 I realize that I am in a less than ideal position to deal skillfully with the personal issues that are
 
@@ -3175,6 +3383,7 @@ to myself and all beings.
 One of the primary reasons that I wrote this book was to provide this important resolution. I myself and those I love have suffered needlessly and sometimes profoundly from failure to follow this resolution. Were you hearing me say these things to you in person, you would see tears in my eyes right now and hear me choking up with sorrow as I recall those past events and reflect on what is happening around me as I write this. I beg you, for the sake of all that is good in this world, please make every effort to heed this advice.
 
 <!-- page reader=217 pdf=241 -->
+<!-- Converter note: running header dropped: 'THE PROGRESS OF INSIGHT 217', page reader=217 pdf=241 -->
 
 Unfortunately, not everyone seems to be able to do so. In fact, not everyone is even willing to attempt to follow this advice, particularly those who buy into the dangerous paradigm that "whatever I feel right now is real", in the sense that their feelings at that moment must be the only possible valid perspective on their current situation, and thus those feelings are completely justified, along with the reactions to those feelings, and actions issuing from those glorified feelings. There are those who simply don't believe that such a wondrous and holy thing as insight practices could produce such profound difficulties. There are also those who do not believe in the maps or that the maps could possibly apply to their own very special and unique life.
 Lastly, there are a few whose pride and insecurity will not allow them to admit that they might be affected by the Dark Night in this way.
@@ -3191,6 +3400,7 @@ In my naive dreams, I imagine that one day there will be training on the maps an
 Here's an analogy that arose in conversation with Dr. Willoughby Britton: imagine if we didn't tell preadolescent females about menstrual periods, because somehow society in general had totally missed a pattern in which, somewhere around their teenage years, females started having approximately monthly episodes of vaginal bleeding, cramping, and mood instability.
 
 <!-- page reader=218 pdf=242 -->
+<!-- Converter note: running header dropped: '218 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=218 pdf=242 -->
 
 In this dystopian world, all these women would be wandering around dealing with this on their own, having no idea that this was totally normal and that billions of others were experiencing the same thing.
 
@@ -3206,6 +3416,7 @@ The resolution presented here and the spirit conveyed by it are an aspect of tra
 
 There are those who, while willing to conceptually buy the theory and spirit conveyed by the above resolution, are so completely overwhelmed by their personal issues and circumstances that they simply cannot follow through on the above advice after they get into the Dark Night despite their kind and skillful intention to do so. My advice to them is to diligently and quickly seek qualified support and/or professional help in the form of psychotherapists and their ilk until they can follow something like the above-mentioned resolution.
 <!-- page reader=219 pdf=243 -->
+<!-- Converter note: running header dropped: 'THE PROGRESS OF INSIGHT 219', page reader=219 pdf=243 -->
 Good friends and family can be helpful also.
 
 Realize that this is not an optimal way to go, as a lack of perspective and understanding of the Dark Night makes aspects of the therapeutic process more difficult, but for some there will be no other option and this solution is better than simply floundering. Further, only a small number of psychological professionals are currently aware of these very straightforward and predictable stages, something that I hope changes immediately. On the other hand, at least such people have tons of stuff bubbling loudly up for them to deal with, making some aspects of the therapeutic process easier, as it does break down some defenses against our deeper stuff.
@@ -3220,6 +3431,7 @@ While I have generally advised doing otherwise, I can completely understand why 
 Instead, it is a question of clear perception of--you guessed it--the three characteristics of the sensations that occur during those stages regardless of where you find yourself and how complex and overcommitted your life is. As I mentioned in Part One, in anticipation of this section, each training has a specific kind of renunciation associated with it, and they could not be more different.
 
 <!-- page reader=220 pdf=244 -->
+<!-- Converter note: running header dropped: '220 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=220 pdf=244 -->
 
 Speaking of Part One, now is a good time to go back and read the section on morality, as morality really helps in these stages, as at all other times. Behave well. Speak well. Earn a livelihood well if you can. Be polite, helpful, patient, proactive, skillful, generous, compassionate, and honest as much as possible. Avoid unskillful coping mechanisms, such as escaping into alcohol and drugs or just a needless sullen blue funk. Face your life proudly with poise and panache. Laugh. Play. Be brave, like a spiritual warrior, like a ninja. You can even wear those cute little black tabi toe socks if this helps you. Be impeccable. Give to and help others. You will be happy you did so.
 Morality, morality, morality, meaning skillful living in all its everyday aspects: this is the key before, during, and after. This is the "during" part. Learning to be functional in the face of the Dark Night is learning something of extreme value: practice this way to make this knowledge your own.
@@ -3235,6 +3447,7 @@ Additional notes to add at this point include things such as, "vague", "dissolvi
 
 In short, if we can keep practicing (familiar theme yet?) and adjust to having to work in some more subtle way to perceive things clearly, we will begin to make further progress. This time the effort will have to be with a lighter and broader touch.
 <!-- page reader=221 pdf=245 -->
+<!-- Converter note: running header dropped: 'THE PROGRESS OF INSIGHT 221', page reader=221 pdf=245 -->
 Further, there are remarkable opportunities to notice that there can be a high degree of clarity in Dissolution concerning very vague phenomena and mental wandering. I recall one meditator who was frustrated by his practice and talked to Christopher Titmuss about this during a "Sit and Enquiry" session on retreat.
 
 The meditator explained, "Christopher, I am so confused. I have no idea what is going on in my practice."
@@ -3260,6 +3473,7 @@ However, when the perception of sensations ending becomes clearer again, there a
 
 The clarity and intensity begin to return, but now the stage of Fear can involve all sorts of frightening distortions of perception when sitting, accompanied by intense feelings of unease, paranoia, terror, dread, and/or "the willies". It can even sometimes seem that our body is falling in tatters through the floor or that we are rotting away. If we have strong concentration tendencies, we may see horrifying or gruesome visions.
 <!-- page reader=222 pdf=246 -->
+<!-- Converter note: running header dropped: '222 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=222 pdf=246 -->
 Vibrations from here on out should no longer change frequency with the phase of the breath as they did in the A&P and, for the next few stages, vibrations tend to be slower than those in the A&P. Nightmares are substantially more common in this stage.
 
 The degree of fear that people experience in Fear can vary quite widely. Some people can suddenly experience extremely powerful feelings of abject terror for no obvious reason at all, but the mind has this odd tendency to create stories to explain how we are feeling, to fabricate things to be suddenly afraid of, even if those explanations and rationalizations are not the cause at all and arose after the fact of the terror setting in. Just feeling terror without an object can be very disorienting. As an example, I had a friend that hit this stage on a retreat in Asia at a center that was not very accommodating of his vegetarianism. He began to imagine that he would suddenly die of starvation and so left the retreat. That is a very classic Fear stage behavior.
@@ -3274,6 +3488,7 @@ If we ride it, flow with it, welcome it, dive down into it, play with it, revel 
 
 Regardless, Fear is part of the Whole Person Tour that these stages take us through, in which we are being given the opportunity to accept the full range of our lives here as they are and recognize the awakeness of every type of experience. Acceptance, honesty, and clear, precise awareness of the true nature of the actual sensations that make up all of this are the key in all the Dark Night stages, as before.
 <!-- page reader=223 pdf=247 -->
+<!-- Converter note: running header dropped: 'THE PROGRESS OF INSIGHT 223', page reader=223 pdf=247 -->
 The six sense doors and the three characteristics are the basis of great insight practice in this stage and all the rest. On the mild side, this stage might manifest as just a slightly heightened sense of nonspecific panic or anxiety. As Fear passes and our reality continues to strobe in and out and fall away, we are left feeling ...
 
 #### 7. MISERY
@@ -3291,6 +3506,7 @@ As things continue to fall apart, clearly demonstrating their unsatisfactoriness
 
 We become disgusted with the whole thing. This is where the buzzy ten to eighteen-plus Hz chaotic vibrations around the periphery really begin to get strong for those who are attending to the impermanence aspect of sensations, which I highly recommend.
 <!-- page reader=224 pdf=248 -->
+<!-- Converter note: running header dropped: '224 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=224 pdf=248 -->
 Through this section of the Dark Night, our ability to clearly perceive objects in the center of our attention is poor, and it may feel like our minds are being stretched wide and yet contracting at the same time. We begin to feel completely tormented by our noisy and repetitious minds (a classic sign of this stage), by a body that is full of suffering and unpleasant sensations, and by a world that is falling apart, as well as an image of ourselves, that, while seemingly growing tighter and tighter in terms of how it feels, is also paradoxically becoming more volatile, fragmented, and unstable. Perceiving thoughts as thoughts becomes harder and harder, and thus getting caught by our stuff gets increasingly more likely.
 Gone is the freedom that the insights of Mind and Body allowed us, though they tend to return later in Equanimity. However, we can intentionally remember to see thoughts as thoughts, and it can be very helpful in this stage to note "thinking" when we have harsh thoughts.
 
@@ -3305,6 +3521,7 @@ At the stage of Desire for Deliverance, we are fed up with basically everything,
 
 We can feel that, if we just go far enough out or in, we can get to something better, and the pull towards that nebulous but powerful, imagined "better" can be very strong at this stage. Often this pulling feeling has a stronger component to it of running away, meaning that it can feel more like we are fleeing unpleasant things rather than being called to salvation. Yet, that flavor of inspired stepping out of our ordinary comfort zones and into a compelling unknown can be powerful in this stage.
 <!-- page reader=225 pdf=249 -->
+<!-- Converter note: running header dropped: 'THE PROGRESS OF INSIGHT 225', page reader=225 pdf=249 -->
 I took a whole college course dedicated to spiritual practitioners from across the ages who felt "called out" of their ordinary lives--including St. Augustine and Joan of Arc. In this stage, it is easy to identify with their stories and the feeling that we are similarly "called out" of our comfort zones and to something greater, farther, higher, or at least less bad. When you know meditation map theory, it is fascinating to read the stories of some of history's great spiritual figures, as you will see these insight stages and their classic manifestations in their reports of their tribulations and transformative experiences.
 
 Desire for Deliverance is beneficial in some deeper sense, though it nearly always seems otherwise. It can cause serious problems that can appear as insurmountable. Those who know dharma map theory will no longer wish for anything but the complete ending of all sensations, that is, the first taste of Fruition (described in a bit). We just wish the noise in our minds would stop cold, but are unable to will this to happen. We wish the vibrations, which can be quite intense, harsh, and jarring by this stage, would all go away forever. We wish the unpleasant feelings that are flooding in would all just stop.
@@ -3317,6 +3534,7 @@ The technique of noting can be very helpful, as can keeping our attention at a v
 
 This is the stage at which people are most likely to quit their relationships, jobs, or school and go on a long retreat or spiritual quest. Fascination with celibacy as somehow being "a higher spiritual path" can arise. I am not making a judgment call here on the value of celibacy versus non-celibacy, just stating that it is more common for practitioners in this phase to find celibacy compelling. Our renunciation trip can be very disorienting to partners, particularly if we were going to the opposite extreme of intense sexuality during the stage of the Arising and Passing Away, which probably occurred not long before, so try to be empathic and sensitive to their needs if you can.
 <!-- page reader=226 pdf=250 -->
+<!-- Converter note: running header dropped: '226 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=226 pdf=250 -->
 If you can talk with them about meditation stage theory, even in generic or non-technical terms, it can be helpful to keep them in the loop in some way so that the contrast is not so disorienting or surprising.
 
 An awareness of the maps can help normalize and contextualize what can otherwise be a confusing and distressing process. Somewhere in here, there can arise the tendency to try to get our lives and finances in order so that we can leave the world behind for a time and have something to come back to without having to worry about such things for a while. A profound resolution to push onward can arise at this stage, driven by our powerful frustration and the powerful compassion in it. Then, we make the last push for freedom, the push against the seemingly impenetrable wall of ...
@@ -3333,6 +3551,7 @@ Now, I am about to describe all sorts of emotional or psychological manifestatio
 If our concentration is strong enough and our other factors are in balance, we may move through this stage with no problem at all at the level of vibrations or even pure, abstract patterns of light and/or sound, bypassing all the potential complexity I am about to describe.
 
 <!-- page reader=227 pdf=251 -->
+<!-- Converter note: running header dropped: 'THE PROGRESS OF INSIGHT 227', page reader=227 pdf=251 -->
 
 For those using more ordinary objects, aversion to meditation and experience can arise as we react to the vibrations in this stage, which can be fast, chaotic, and harsh. The noise in our repetitive minds can be quite irritating. By repetitive, I mean that this stage can involve repeating thoughts, songs, and stories, like we have a horrible case of the evil earworms (in the metaphorical sense of annoying songs that get stuck playing in our heads). Ever had a fever and had some irritating thought circling again and again in your head? This stage can produce similar experiences.
 
@@ -3347,6 +3566,7 @@ This can be like watching an IMAX movie of a moving technicolor spirograph in th
 
 Different objects and practitioners will most definitely produce different specifics, such as colors, images, etc., while some aspects of what happens at this stage will remain the same, and are therefore universal. It goes to illustrate a basic point: Re-observation need not be a problem if you have very solid meditation skills. Even if you don't, it still need not be a big deal if you know what to look for, what to expect, how to handle it, and that it too shall pass.
 <!-- page reader=228 pdf=252 -->
+<!-- Converter note: running header dropped: '228 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=228 pdf=252 -->
 Dry insight workers get through this stage all the time just fine with good practice. Further, if you are reading this book, you probably already crossed the A&P as mentioned already, and so you have probably already handled it at least once and may not have even known it, and even if you haven't yet, you still may do just fine. We've all been through hard times, and this is just one more phase that might be potentially challenging.
 
 You see, Re-observation is all fluff and no substance but, if you confuse fluff for substance, the effect will be the same as if it actually had substance. Bodily sensations of creepy revulsion, disgust, or profound existential angst may arise, and yet, those with wisdom will notice they are like confetti, like sparkles of light, like raindrops, albeit seemingly acid raindrops. Still, they are not harmful. In fact, they apparently do something great to the mind, since Re-observation leads to the next stage, Equanimity. This normalizing knowledge is power.
@@ -3360,6 +3580,7 @@ Strict vipassana and ultra-rapid noting work well for those with a high toleranc
 
 Some teachers highly recommend physical practices, such as yoga with a high degree of bodily awareness, as that can ground people in something other than their psychological stuff. Others might highly recommend plunging hard into their psychological issues and healing, with a high degree of sensate mindfulness of that process to ensure it keeps producing insights. Others with mighty concentration skills might go for more abstract objects, such as sacred geometry, as mentioned above.
 <!-- page reader=229 pdf=253 -->
+<!-- Converter note: running header dropped: 'THE PROGRESS OF INSIGHT 229', page reader=229 pdf=253 -->
 The "concentrate your ass off" strategy in the Dark Night has much to recommend it. Loving-kindness practices and other brahma viharas (covered in Part Six) are commonly reported to be helpful. Yet others might recommend more shamanic and psychonautic techniques to cause the sort of radical unsticking that can happen with those methods, and reality testing shows that those do sometimes work for some people but cause problems for others, and predicting which will result is not easy. Each of these strategies has risks and benefits to be considered.
 
 In contrast to what most people might expect me to advocate here, it is true that much more gentle approaches can also work in Re-observation and the Dark Night in general. Some find that softening, opening, and accepting generate much better results than more aggressive approaches such as rapid noting or surfing fine vibrations. Sometimes just carefully investigating and gently relaxing what is often called "body armor", those physical tensions that correspond to psychological blocks and tensions, can be quite effective in this territory.
@@ -3374,6 +3595,7 @@ I remember one cycle through this territory where what cracked it was just danci
 This is a small subset of the various strategies that might work and that teachers advocate. You will have to assess your own capabilities, inclinations, intuition, resources, and what you have available to find what works best for you. Experimentation and a willingness to regroup and retry if you fail with one approach are key, as failure and frustration are common experiences the first few times we try to crack the nut of the Dark Night. If you are on retreat, it typically only takes about ten days to two weeks of struggling in the Dark Night to fall back to earlier stages and have another shot at it, so you can try a new strategy on the next pass if the first pass strategy didn't work.
 I still generally feel that very simple practice: six sense doors, three characteristics, is the best practice for all insight stages.
 <!-- page reader=230 pdf=254 -->
+<!-- Converter note: running header dropped: '230 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=230 pdf=254 -->
 One day, I hope that scientific methods and controlled experiments are applied to find how best to navigate this territory. Until then, take your best guess and, if it doesn't work, try again.
 
 Due to the sorts of frustrations and failures that are common in this territory, this stage is sometimes called the "rolling up the mat stage", when many who joined monasteries in the stage of the Arising and Passing Away now give up and disrobe. People on retreats tend to need much reassurance but often leave right then even with good support, guidance, and encouragement. Are you suddenly needing to leave a retreat that you had planned to stay in much longer? You are likely in this stage.
@@ -3389,6 +3611,7 @@ This stage can mimic or perhaps manifest as some degree of clinical depression. 
 I should be careful here in that, while I generally advocate for maintaining jobs, relationships, studies and the like, if possible, in the face of Dark Night stuff, there is obviously no way for me to know for certain that this is the right course of action for you or anyone else, as the future is unknown and unpredictable. This is obviously not helpful, as we might wish for concrete, reliable guidelines as to how to proceed, and yet, unfortunately, there are none. Maybe shaving your head and joining a monastery really is the best thing you could possibly do. On the other hand, maybe preserving your marriage and job is.
 
 <!-- page reader=231 pdf=255 -->
+<!-- Converter note: running header dropped: 'THE PROGRESS OF INSIGHT 231', page reader=231 pdf=255 -->
 
 There are obviously many other options that might suddenly seem like good ideas in this stage, and whether, in retrospect, they will have been as good an idea as they seemed at the time is anyone's guess. I wish I could definitively tell you what to do, but I can't. Still, there is something to be said for optionality, even if, in the Dark Night, all options can seem like bad options. Not trashing possibly valuable relationships helps preserve optionality and generally lessens later regrets. There are ways to gain some space in which to let this disorienting and often disruptive process mature that are more skillful and less damaging than others, and I wish you well finding those.
 
@@ -3404,6 +3627,7 @@ The classic arc of the hero's journey, where at some point they must enter the u
 Those who do not know what to do with this stage or who are overwhelmed by the mind states can get so swept away in the content that they begin to lose it. This is the far extreme of what can happen in this stage. Fear is frightening, Misery is miserable, and seemingly psychotic episodes are confusing and destabilizing. In the face of such miserable experiences, we may swing to the opposite extreme, clinging desperately to grandiose or narcissistic images of ourselves. These reactions can easily perpetuate themselves, and this can become a blatantly destructive mental habit if people persist in wallowing in these dark emotions and their deep and unresolved issues for too long. It can be like cognitive restructuring from hell. Do not do this to yourself.
 
 <!-- page reader=232 pdf=256 -->
+<!-- Converter note: running header dropped: '232 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=232 pdf=256 -->
 
 I should mention the problem with developing concentration, which you must have succeeded at to at least some degree at some point to get into this territory. Strong concentration is a generic force that may be used for good or ill. If you use strong concentration to write positive qualities on the mind, they will be written more strongly than if you didn't have strong concentration. Likewise, if you have strong concentration and end up writing negative qualities on the mind, those will also be written more strongly than if you lacked strong concentration. That is the danger in this stage. Thus, the essential point is, if you ever develop strong concentration, you must be extremely careful with what you do with it.
 Part Six, specifically chapters fifty-eight to sixty-one, will go into more about this, but the basic lesson is straightforward.
@@ -3421,6 +3645,7 @@ When people mention "touching their own madness" on the spiritual path, they are
 The advice here: stick with the process but don't force it. Pay attention to balancing effort and gentle acceptance. Remember that discretion is the better part of valor. Practicing in moderation as well as maintaining a long-term view can be helpful. Think of practice as a lifelong endeavor, but do just what you can each day. Stay present-oriented. Walks in nature or places with open, expansive views can help, as can exercise. Re-observation has the power to profoundly purify us, given sufficient commitment to just being willing to sit with it. Be clear, precise and accept all this despite the pain and anguish, both physical and mental, that it can bring.
 
 <!-- page reader=233 pdf=257 -->
+<!-- Converter note: running header dropped: 'THE PROGRESS OF INSIGHT 233', page reader=233 pdf=257 -->
 
 If you are on retreat, let the teachers know what is going on immediately. Sit and walk according to the schedule. Apply the technique as prescribed every second, if humanly possible, and do not leave the retreat early! Remember: applying the technique means seeing everything arise naturally, without anything having to happen at all. This can really take the pressure off, a pressure that really doesn't help in this stage. There is a way to keep practicing well that nevertheless drops the unskillful aspects of striving which are pulling you away from each moment. Other than just sticking to the schedule, not a lot needs to happen beyond what is already happening.
 Thus, and very critically, you can't power this stage, but you can try to accept and synchronize with what is going on at a direct experiential level.
@@ -3436,6 +3661,7 @@ To get through the Dark Night on your own power and to get to Equanimity is true
 This pattern of bailing on practice in the tough stages can create "chronic Dark Nighters", meditators who just don't figure out how to move through this stage for a long time.
 
 <!-- page reader=234 pdf=258 -->
+<!-- Converter note: running header dropped: '234 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=234 pdf=258 -->
 
 You would be surprised how many of these people are out there. Their failure to unstick themselves may be due to their own psychological makeup, poor instruction, belief that the spiritual life is all about bliss and wonderful emotions, belief in unrealistic and absurd models of spirituality that do not allow for the full range of the emotional and mental life, or chancing upon this stage outside the context of a well-developed insight tradition.
 
@@ -3451,6 +3677,7 @@ That said, I suspect that both the mushroom factor and the dharma culture of jet
 On the other hand, genuine mental illness or unrelated emotional or psychological difficulties can show up in people's lives. Blaming it all on the Dark Night may not always be accurate or helpful, though if you have recently crossed the A&P but have not completed an insight cycle or gotten into the next stage (Equanimity), there is going to be some Dark Night component mixed in with whatever else is going on.
 
 <!-- page reader=235 pdf=259 -->
+<!-- Converter note: running header dropped: 'THE PROGRESS OF INSIGHT 235', page reader=235 pdf=259 -->
 
 Meditation traditions tend to attract what can seem like more than their fair share of the spiritual, emotional, and psychological equivalents of the walking wounded. Sorting out what's what can sometimes get murky and may require the help of both those who know this insight territory and those who deal with ordinary mental illness and the emotional and psychological difficulties unique to the culture in which practitioners were raised. The best guide would be familiar with both realms. I have an awakened friend who has found it very useful to take medication to treat his very real bipolar disorder. There is something very down-to-earth and realistic about that. These practices won't save us from our biology. They merely reveal something in the relationship to it.
 
@@ -3464,6 +3691,7 @@ My advice: if careful analysis of your insight practice leads you to the conclus
 I have seen what happens when people do otherwise, and have concluded that, in general, things go badly when people do not follow this advice, though some unexpected good, in the form of learning the hard way, can and does come from such situations.
 
 <!-- page reader=236 pdf=260 -->
+<!-- Converter note: running header dropped: '236 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=236 pdf=260 -->
 
 The framework of the three trainings and the three types of suffering that are found within each of their scopes can be helpful here as well. Since most of us are generally not used to facing fundamental identity crises, which is the basic issue in Re-observation, we are not familiar with the misery of fundamental suffering. Being unfamiliar with that misery, we are likely to conclude that it is produced by the specifics of our ordinary world and personal circumstances. However, if we have gotten to Re-observation, that is, if we have found these techniques to be effective, we need to have faith that the remaining advice may be of value to fulfill this part of the experiment.
 If we are in Re-observation, the task that confronts us is to tease out the fundamental suffering we now know all too well from the specific problems of our lives in an ordinary sense. Remember the five spiritual faculties ? Remember balancing faith and wisdom? This is one phase of practice when you get to see what that truly means, as it will test both.
@@ -3478,6 +3706,7 @@ While in the Dark Night, not restraining negativity and reactivity that issue fr
 There are also those who try to investigate the true nature of their psychological demons and life issues but get so fixated on using insight to make them go away that they fail to hold these things in perspective. This subtle but common corruption of insight practices turns practice into another form of aversion, escape, or denial rather than a path to awakening. Drawing from the agendas of mostly psychology and confused morality, in which there is concern for the specific thoughts and feelings that make up our experience, we fail to make progress in insight, whose agenda is simply to see the true nature of all sensations as they are. Both are important, but it is a question of timing.
 
 <!-- page reader=237 pdf=261 -->
+<!-- Converter note: running header dropped: 'THE PROGRESS OF INSIGHT 237', page reader=237 pdf=261 -->
 
 I have concluded that, with very rare and fleeting exceptions, ninety-five percent of the sensations that make up our experience are really no problem at all, even in the difficult stages, but seeing this clearly is not always easy. When we fixate on very painful or very pleasant sensations, we can easily miss the fact that most of our reality is likely made up of sensations that are no big deal, and thus we miss many great opportunities for easy insights. Further, the Dark Night can bring up all sorts of unfamiliar feelings that we have experienced rarely if ever with such clarity or intensity. This has the effect of busting attempts at spiritual bypassing, as the Dark Night is basically the exact opposite of spiritual bypassing.
 We are in it, deep into it, facing our darkest and most challenging stuff. However, until we get used to these feelings, they can frighten us and make us reactive because of our lack of familiarity with them, even if they are not actually that strongly unpleasant at a sensate level.
@@ -3491,6 +3720,7 @@ Pay attention to what is right in front of you, but keep your attention open.
 Using physical object allows you to investigate how much physical pain you are actually in. Does reality seem totally horrible? Notice how much of it is actually excruciatingly painful. If it is not that painful, why do you think it's horrible? Investigate that carefully in your body, so as to notice exactly where the pain is and also exactly where it is not. Open your eyes and notice the space you are sitting in. Are you in a safe place? No gunfire nearby? Have enough to eat? Decent water? Immediate threat to life or limb? If not, is that much fussiness, reactivity, and drama really necessary? Probably not. Sink into that down-to-earth, common-sense understanding, and basic, practical wisdom. Do some solid reality testing.
 Notice exactly what volume of space is really a problem and exactly how much of it is not. You will very likely find that the majority is not, and somehow your mind had forgotten that much if not most of it is okay and perhaps even pretty good or interesting.
 <!-- page reader=238 pdf=262 -->
+<!-- Converter note: running header dropped: '238 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=238 pdf=262 -->
 Then get back to a detailed but open, wide, all-embracing, moment-to-moment sensate investigation.
 
 Scary stuff said, there are people who breeze straight from the Arising and Passing Away through the whole of the Dark Night in as little as a few easy minutes or hours and hardly notice it at all, so don't let my descriptions of what can happen script you into imagining that the Dark Night has to be a major suffering event. It absolutely does not. These descriptions of what can occur are merely there to help those who do encounter these sorts of problems to realize that these things do occur, and can be skillfully addressed. There is no medal awarded for having a tough time in the Dark Night or for staying in it for longer than necessary, much to my dismay.
@@ -3505,6 +3735,7 @@ Try to navigate the Dark Night with panache, dignity, self-respect, decency, gen
 Additionally, the practice of remembering the good, true, and beautiful aspects of the world, and the myriad kindnesses shown you and others by you and others--to literally stop and smell the roses--can help a lot to regain perspective. My roses are actually blooming nicely as I write this, with their beautiful fragrance wafting through the open window. This advice is likely to ring cheesy to one in the Dark Night, but remember this and you will do better.
 
 <!-- page reader=239 pdf=263 -->
+<!-- Converter note: running header dropped: 'THE PROGRESS OF INSIGHT 239', page reader=239 pdf=263 -->
 
 Speaking of doing better, and getting away from the crazy and back to the vipassana, I should mention something about the micro-phenomenology that I really care about, that makes insight practice more than just psychology. The patterns happening from a sensate point of view in Re-observation are the pinnacle of the third vipassana jhana and, because of this, have the following qualities: first, they are very broad--very around the "back", very on the periphery of attention. That is where attention is naturally very strong in this phase, so go with that first, as it is easier.
 Allowing attention to be its natural fluxing shape will make this work a lot better than trying to go narrow and forcing things--that would be using a first vipassana jhana coping strategy at a stage in which it isn't likely to work well.
@@ -3519,6 +3750,7 @@ The fourth jhana will put it all together later, so here, you just need to learn
 This is vipassana. Notice that every little background sensation already is its own comprehension, where it is, as it arose and vanished, and that trying to pretend to be a little point in space observing and controlling all that sensate complexity is absurd and just causes suffering: that is the lesson here. That is the three characteristics, and the three characteristics are the key in this stage, as with all the others. Do not get all caught up in my psychological descriptions, they are there to help only if you get thrown totally off your vipassana game. As soon as you get back on your game even a little bit, get back to noticing all this come and go on its own, naturally, effortlessly, at a basic, fast, sensate level. This is the most important paragraph of this whole section.
 
 <!-- page reader=240 pdf=264 -->
+<!-- Converter note: running header dropped: '240 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=240 pdf=264 -->
 
 One way or another, when we finally give up and rest in what is happening without trying to alter it or stabilize it, when we can accept our actual humanity as well as be clear about the three characteristics of naturally flowing mental and physical phenomena, there arises ...
 
@@ -3537,6 +3769,7 @@ In fact, falling back to Re-observation is quite common, since important learnin
 
 Strangely, some may find the openness, ease, and spaciousness of Equanimity disconcerting, disorienting, or ungrounding, particularly if they have spent a lot of time being in significantly more contracted modes of being. This may cause some to then retreat into those more contracted modes, such as the Dark Night, as that sort of familiar discomfort may actually be more comfortable to them in some strange way than the ease and openness of Equanimity until they get used to it.
 <!-- page reader=241 pdf=265 -->
+<!-- Converter note: running header dropped: 'THE PROGRESS OF INSIGHT 241', page reader=241 pdf=265 -->
 Milan Kundera's book title The Unbearable Lightness of Being sums up well this surprising but understandable phenomenon.
 
 What I call "the standard pattern" involves people crossing the A&P, learning (if reluctantly) many deep and essential lessons in Re-observation, getting to Equanimity, but then falling back to Re-observation, learning more lessons of a similar nature, getting back up to Equanimity, and so on until the lessons hit deeply and finally Equanimity really predominates in its unobtrusive way. So, if this happens to you, be as grateful as you can be to go back and learn something that you clearly needed to learn more fully or deeply, such that when you get back to Equanimity, that lesson will endure and be better rounded.
@@ -3550,6 +3783,7 @@ The early parts of Equanimity (n11.j1) can feel very familiar and "normal", like
 
 At this stage, there can arise a tendency to see the world and those in it in very strange and unusual ways. Tremendous variation is possible here. One example from my experience, intended to convey a general concept: I remember looking around me at all the people on retreat and even at all the chickens, birds, and puppies in the monastery, and seeing them all simultaneously as little mush demons (little squat greenish creatures with big, sad mouths and eyes) <!-- Converter note: footnote 5 dropped --> but also as fully awakened Buddhas.
 <!-- page reader=242 pdf=266 -->
+<!-- Converter note: running header dropped: '242 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=242 pdf=266 -->
 They were both. In fact, we were both. We were deluded and small, yet interconnected and luminous.
 
 I could see in some very strange way exactly how each of them, including me, was caught in the world of form and confusion, trying to find happiness and doing so from such a small and frightened place, and yet all of this was vast Buddha nature, all of this was the natural, luminous, and compassionate divine dance. Such strange perspectives that try to resolve paradoxical insights do not always occur, but this is included here in case they occur for you and perhaps to prompt knowing laughter from those with their own unique stories from this part of the path. More sexual and stylized versions of these experiences can also explain where some of the more exotic tantric teachings come from, though a sexual component is generally more characteristic of the A&P.
@@ -3563,6 +3797,7 @@ Unfortunately, just to make things confusing, there is often a single double-dip
 
 I should also note that occasionally at the stage of Equanimity I am prone to having an unusually strong memory of something that seems unrelated to what I am doing, such as a strong vision of some part of my past.
 <!-- page reader=243 pdf=267 -->
+<!-- Converter note: running header dropped: 'THE PROGRESS OF INSIGHT 243', page reader=243 pdf=267 -->
 It tends to last just a few seconds for me. I began noticing the recurrence of this during this phase of cycles much later in my practice, but I suspect it was happening all along, and you might watch for it to see if something similar happens to you. I notice this most in daily life when cycling through these stages, as the intensity of the memories is so striking, as though I am momentarily transported to that place and time for just a moment for no apparent reason. This may just be idiosyncratic, and if you don't notice this, don't worry about it. That same advice is true of much of this map stuff, as I describe a wide range of variants, only a few of which might apply to any one person in each cycle.
 If you are paying attention, after things repeat often enough, you will likely notice all the little quirky phenomena that manifest for you in each stage, like familiar little markers along a forest trail, a mossy stump here, a funny-looking stone there, etc.
 
@@ -3575,6 +3810,7 @@ For others, this mini Dark Night of Equanimity can make things complicated, and 
 We may get a sense that something strange and perhaps scary (namely, "reality" vanishing) is about to happen. A related and common feeling in the early part of this stage is the general sense that something big and exciting is about to happen, like kids on Christmas morning before they've opened their presents, like young couples on their first date, though this feeling is also common before an A&P Event. These feelings are worthy of sensate investigation in a broad and inclusive way, just as with other sensations.
 It is common at these times to apply familiar practice tactics that worked in previous stages, such as going for very fine details about small phenomena as we did building up to the A&P, powering investigation, or noting fast as we may have tried to do in Re-observation, or some other gamey strategy that we borrowed from an earlier part of the path.
 <!-- page reader=244 pdf=268 -->
+<!-- Converter note: running header dropped: '244 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=244 pdf=268 -->
 Few of these are likely to help and most will hinder, but many people will try them again and again until they learn this, and there is something to be said for learning for ourselves by trial and error. As Mahasi Sayadaw says in Practical Insight Meditation, we may feel that the noticing and the objects are not close enough. We are not yet recognizing that the "objects" know themselves where they are and on their own naturally.
 
 Allow me at this point to introduce "The Analogy of the Kazoo Player". Hopefully it will be as big a hit as "The Analogy of Shootin' Aliens". In "The Analogy of the Kazoo Player", imagine there is a great symphony orchestra in a great concert hall and in front of it, like an absurd comedy act, sits a clearly nervous kazoo player with no music score in front of him. The orchestral introduction begins, and the poor kazoo player, who has no idea what piece will be played, tries to give his best rendition of the orchestra's chosen symphony. He is about a half a second behind them, playing the notes just after he hears them.
@@ -3588,6 +3824,7 @@ One danger of this analogy is that it might cause beginning practitioners to try
 
 You will notice that I don't mention anything about the frequency of vibrations in this section, as it is not about that, but much more about flow, fluxing, synchronization, and inclusion. There might be pulses, shifts, arisings, and vanishings, but this is not about the specific frequency or counting beats or anything of the sort.
 <!-- page reader=245 pdf=269 -->
+<!-- Converter note: running header dropped: 'THE PROGRESS OF INSIGHT 245', page reader=245 pdf=269 -->
 That is all kindergarten stuff compared to what this stage is about, so don't be tempted to apply that first vipassana jhana mentality and technique of linearly noticing individual pieces; doing this would be backpedaling, as this stage is far beyond that, even though it may seem so ordinary that it hardly seems as advanced as it is. It would be like trying to count the number of notes coming from the violins instead of getting fully into the beauty of the symphony in all its rich, full, textured, effortless, grandeur as it reverberates within the concert hall.
 
 Speaking of pedaling, an analogy from the world of cycling comes to mind. In the early stages we exert effort, like pedaling up a hill. The A&P is what it is like to be flying along at top speed, totally rocking it, feeling the power of your legs effortlessly cruising along as you are now on a high plateau. The Dark Night is what it is like to suddenly have come to a steep, down-sloping, treacherous, and dangerous part of the road that is poorly maintained, with lots of crazy traffic, potholes, and other obstacles. We try to brake but we can only slow down so much before our brakes heat up too much and we must somehow hang on and navigate the craziness.
@@ -3602,6 +3839,7 @@ In Equanimity, our practice may feel that it lacks the speed and precision of th
 High Equanimity can happen in many unexpected situations, such as walking to the bathroom after a sit, or just doing ordinary things like watching TV, as you lie down for a nap, daydreaming, brushing teeth, or during formal practice, though at that point practice is unlikely to feel much like practice or anything special or unusual. It can feel pretty boring, like we no longer care at all if we awaken, practice, or anything like that. Attempts to fake it are common if people know the map theory, but the real deal just shows up and pervades quietly on its own.
 
 <!-- page reader=246 pdf=270 -->
+<!-- Converter note: running header dropped: '246 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=246 pdf=270 -->
 
 It is quite common to experience High Equanimity during walking practice, as most people mistakenly believe that walking practice is not as important as sitting, so they let the pressure off, which in this case is good. This phase may be very quick, just a few minutes or even a few seconds, but if we have set up our practice well, that is all it may need. If we have conditioned our minds to perceive the broad, interconnected, integrated world of phenomena however it manifests in the light of the three characteristics, then in this final natural letting go of everything, the mind does what we have trained it to do. By taking our whole world in, it takes our whole world out.
 
@@ -3616,6 +3854,7 @@ After doing this for a while, the imagined swords may start to swing around on t
 
 I also add an analogy by Achaan Chah, perhaps one of his most famous, found in a compilation of his teachings by Jack Kornfield and Paul Breiter called A Still Forest Pool. While that book might seem to contradict much of what you find in this one, I like it a lot and highly recommend that you check it out as a valuable counterbalance to my style, which is not necessarily a sufficiently balanced style for everyone, including myself, that being one reason I found that book (and many others) helpful to my practice.
 <!-- page reader=247 pdf=271 -->
+<!-- Converter note: running header dropped: 'THE PROGRESS OF INSIGHT 247', page reader=247 pdf=271 -->
 In Achaan Chah's analogy, practice is like sitting by a still forest pool in a jungle at twilight. If you sit quietly, all sorts of animals show up and drink from the pool and vanish back into the shadows on their own without you having to do anything. Equanimity is like that for the whole field of experience all the way through, including the pond, the forest, and yourself. Experience phenomena arise and vanish on their own, where they are, as they are, with no effort at all required to perceive them, as they contain the perception as a part of their being sensations: that is good practice advice in Equanimity.
 
 The world in Equanimity is a very flexible place, and all sorts of odd things can happen, particularly for those with strong concentration abilities, though some will suddenly jump up to a whole other stratum of concentration in this stage, attaining to levels of concentration and their commensurate weird effects they had no idea they could ever do or see: 3D visions of fully-formed, intelligent beings, 3D shapes or other odd things, such as sacred geometry or vast landscapes and basically anything else you can imagine. It is also a time when some people will have other spontaneous powers and experiences. I detail those and my advice for relating to them later in Part Six, but they are truly not important, just more stuff that can happen.
@@ -3628,6 +3867,7 @@ As Equanimity progresses, it may feel like reality is trying to synchronize with
 For those with more refined concentration, phenomena may even begin to lose the sense that they are of a specific sense door, and mental and physical phenomena may appear nearly indistinguishably as just vibrations of barely differentiated suchness. Vibrating formless realms may even arise, with no discernible image of the body being present at all. <!-- Converter note: footnote 9 dropped --> Again, these are not necessary, just very interesting consequences of having strong concentration skills. Most gain stream entry or the next path without ever having experienced these more refined Equanimity variants, but if you do, they are pretty darn cool and the lessons they teach may be useful later on.
 
 <!-- page reader=248 pdf=272 -->
+<!-- Converter note: running header dropped: '248 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=248 pdf=272 -->
 
 One of the other hallmarks of Equanimity is that the way reality presents is not made up of lots of little sensations occurring in some stable space, not broken up into lots of little, individual sense doors, but instead complete phenomena begin to be perceived as consolidated in a more integrated way, meaning that they are formed together, with space, awareness, and all the different types of sense qualities happening all together to make up the objects in the sensate world, and even all of those objects in the world arise in these integrated wholes, consolidated swaths of moving space that contain all those things within them.
 It is as though flowing space has textures, colors, sounds, tastes, smells all integrated into it, as part of it, and gradually attention and anything that really seems to be "us" finally gets integrated in the same way also, though we might not notice this at all. The thing about this integrated way of perceiving reality is that, at this stage, it just seems so normal that most people won't have any idea that this is what is happening unless they are curious about the basics of the way attention and sensate information present themselves, or have been given a heads-up that this is what occurs at this stage. It sounds dramatic, but it is very undramatic. Many will get through this stage and have no idea that something was different, and that's okay.
@@ -3640,6 +3880,7 @@ This distinction between ordinary perception of formation and perceiving formati
 
 When the fourth vipassana jhana is first attained, subtle mental sensations might again "split off" from "this side", in much the same way as in Knowledge of Mind and Body, but with the three characteristics of phenomena and the space they are a part of being breathtakingly clear.
 <!-- page reader=249 pdf=273 -->
+<!-- Converter note: running header dropped: 'THE PROGRESS OF INSIGHT 249', page reader=249 pdf=273 -->
 Until mental and physical sensations fully synchronize on "that side", there can be a bit of a "tri-ality", in which there are three things going on:
 
 1) the sense of the observer on "this" side;
@@ -3657,6 +3898,7 @@ It is the highly inclusive quality of formations that is the most interesting, a
 One of the primary ways that the illusion of duality is maintained is that the mind partially "blinks out" perception of a part of each formation that it wants to section off to appear separate, in control, or observing everything else. In this way, there is not enough clarity to see the interconnectedness and true nature of that part partially blinked out of reality, and a sense of a separate or autonomous self is maintained. The problem is not the arising of those sensations and patterns that the mind is partially blinking out to, it is that these sensations are not clearly perceived.
 It is almost as if the mind is placing some sensations in its map of space and what is in it, and then only partially doing that for other sensations that it wishes to turn into a sense of something stable and continuous. When the experience of formations occurs, it comes out of a level of clarity that is so complete that "blinking out" can no longer easily happen, as everything is mapped equally and completely to the same volume of our perceived sensate space and so, finally, the clear perception we have developed threatens the core illusion of a stable, perceiving, separate self.
 <!-- page reader=250 pdf=274 -->
+<!-- Converter note: running header dropped: '250 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=250 pdf=274 -->
 Yay!
 
 Thus, when the clear, integrated perception of formations becomes the dominant experience, even for short periods of time, and even if we don't notice that this is what is going on at the level of metacognitive conceptual analysis, very profound and liberating insight is close at hand. That is why there are systematic practices that train us to be very skilled in being aware of our whole mental and physical existence. The more we practice being aware of what happens, the fewer opportunities there are for blinking out.
@@ -3672,6 +3914,7 @@ Inhabit them honestly, realistically, gently, feeling into them, accepting them,
 Accept that they occur and notice gently where they occur and how they fit into the larger, flowing space. You could gently note these qualities that seem to be yourself, if that helps, and it just might, particularly if we spatially include the notes in our practice.
 
 <!-- page reader=251 pdf=275 -->
+<!-- Converter note: running header dropped: 'THE PROGRESS OF INSIGHT 251', page reader=251 pdf=275 -->
 
 Remember, it is not that we are trying to get rid of these subtle patterns that seemed to be the most "us"--they are just fine and they never were a self, never are, and never will be. The point is to just perceive those sensations clearly, and the thing will flip over to another way of perceiving them in which they are just a part of all of this natural transience. Like so many categories of experience we gradually got used to in order to get to this point, these core processes learn to be seen automatically as they are by the simple repetition of gently bringing attention to the sensations that make them up, and finally nothing is left that doesn't automatically know the truth of itself, including all the parts that were masquerading as a practitioner and a practice.
 These can be subtle, but in Equanimity we have the chops to do this, and they need not be blazingly strong or ultra-clear. No need to dissect them ruthlessly or catch every tiny detail of them: that sort of stuff worked well in the early stages, but Equanimity sacrifices a bit of that for the bigger prize: wide-open, total, all-the-way-through understanding. Just an ordinary, simple clarity, with the natural curiosity of a fascinated child, will do just fine at this phase of practice-- a child who is willing to become wakefully absorbed in the daydream that is whatever the mind does and wherever it goes.
@@ -3683,6 +3926,7 @@ Formations also explain some of the odd teachings that you might hear about "sto
 Formations point to yet another possible interpretation of the common wish to "stop thought", as do very high levels of realization. The seeming duality of mental and physical sensations is gone by the time we are perceiving formations. Thoughts appear as a luminous aspect of the phenomenal world. I should mention that the word "luminosity" can cause lots of problems and angst if you erroneously believe that somehow the word means that sensations will be glowing more than their typical and ordinary sensate presentation entails.
 However sensations present is the luminosity, that is to say, for practical purposes (and ignoring questions of ontology), that "luminosity" refers to the fact that the knowledge of sensations is in the sensations of the things themselves and is the sensations themselves: there will be much more on this later. In fact, I challenge anyone to describe the bare experience of thinking or mental sensations in terms beyond those of the five "physical" sense doors.
 <!-- page reader=252 pdf=276 -->
+<!-- Converter note: running header dropped: '252 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=252 pdf=276 -->
 Thus, in the face of experiencing formations, it seems cruse to consider thoughts as separate from visual, tactile, auditory, gustatory, and olfactory qualities, or even to speak in terms of these being discrete entities. Many will not notice that this is how they are experiencing reality, and that is just fine.
 
 When perceived clearly, what we usually call "thoughts" are seen to be just aspects of the manifesting sensate world that we artificially select out and label as "thought". Just as it would be odd to imagine that an ocean with many shades of blue is really many little bits of ocean, in times of high clarity it is obvious that there is manifesting reality, and it is absolutely inclusive. Look at the space between you and these words. We don't go around selecting out little bits of space and labeling them as separate. In the face of formations, the same applies to experience, and experience includes the sensations we call "thought".
@@ -3698,6 +3942,7 @@ Conformity means that we suddenly flash onto a way of perceiving the whole of ou
 We will return to this in the more extensive treatment of these three stages in the chapter "The Three Doors".
 
 <!-- page reader=253 pdf=277 -->
+<!-- Converter note: running header dropped: 'THE PROGRESS OF INSIGHT 253', page reader=253 pdf=277 -->
 
 In the first edition of MCTB, this section on Conformity was very short. However, I realized that this would be a great place to add something I call "The Hierarchy of Vipassana Practice", as this culminates in Conformity Knowledge. Here is a practical guide on how to adjust our practice depending on what is going on and what we are capable of, as well as urging us to keep working to reach the next rung of the ladder of practice, skill, and understanding.
 
@@ -3708,6 +3953,7 @@ I'll go non-technique-specific here, as this is a guide to the essence of the th
 In short, if you can do this, for that time, however long that lasts, whether you use a more formal technique is irrelevant. 7) Able to perceive directly and continuously the sensations that make up the coarse background components also in that same light of strong, direct vipassana awareness, meaning direct comprehension of the three characteristics of not only the foreground objects, but also those in the background or periphery, such as rapture, equanimity, fear, doubt, frustration, analysis, expectation, and other sensations, as well as other objects as they arise, such as thoughts and the component sensations of feelings, as well as the primary object or objects (assuming we at this point are still using primary objects, which is not necessary).
 8) Able to do #7 very well and then add core processes, such as the sensations that seem to make up attention itself, intention itself, memory itself, questioning, effort, surrender, subtle fear, space, consciousness, and everything that seems to be subject or observer or self all the way through the skull, neck, chest, abdomen, and all of space such that nothing is excluded from this comprehensive, cutting, piercing, instantly comprehending clarity that is synchronized with all phenomena (or is just about to be).
 <!-- page reader=254 pdf=278 -->
+<!-- Converter note: running header dropped: '254 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=254 pdf=278 -->
 9) Able to do #8 naturally, effortlessly, and clearly due to diligent efforts to write that wiring on the mind as our new baseline default mode of perception. 10) We are back to where we started with Conformity Knowledge: we comprehend simultaneously two of the three characteristics of our entire sense field, including space, consciousness, and everything else in that volume as an integrated whole, and so attain Conformity, and then Change of Lineage, Path, and Fruition (to be detailed shortly). That's what we are shooting for if we are at least going for stream entry, and it even works well for the sort of complete mindfulness that effects higher paths.
 
 Keeping this hierarchy in mind, many questions are answered either directly or with small amounts of additional information:
@@ -3726,6 +3972,7 @@ Q: Does it matter what technique I use?
 A: I would give different advice to beginning, intermediate, and advanced meditators. Beginners can benefit from more structure and technique. Once you have some solid skills, I would say scramble up the hierarchy however you can, using any object you can, and whatever dose it takes to get there, changing objects, focuses, techniques, postures, or whatever other factors need to be changed if those help you move higher and stay there.
 
 <!-- page reader=255 pdf=279 -->
+<!-- Converter note: running header dropped: 'THE PROGRESS OF INSIGHT 255', page reader=255 pdf=279 -->
 
 This is the pragmatist's approach rather than the dogmatic traditionalist's approach to vipassana. If a dogmatic and traditional approach moves you up the hierarchy, there is no conflict at all. If your dogmatic and traditional approach is not working at that moment, meditation period, hour, month, or year, try switching things around, preferably with the help of good guidance if available, to see what does move you up a rung.
 
@@ -3746,6 +3993,7 @@ Or, we might have been rockin' it in the A&P by rapidly and directly perceiving 
 Or, we might be high up in Equanimity and yet not be able to land a Fruition. We might ask ourselves, "What core process, subtle background or foreground sensations, or other patterns of core experience that really seem to be 'me' have not yet been brought into the clear light of direct comprehension in the way I have done for so many objects?" In this way, we see what we are missing and, having learned to see those objects naturally and without any effort at all, we land it.
 
 <!-- page reader=256 pdf=280 -->
+<!-- Converter note: running header dropped: '256 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=256 pdf=280 -->
 
 Working thus, we get a sense of how we can adjust our practice to accommodate what is happening and keep us riding the waves of change that vipassana in all its forms can throw at us.
 
@@ -3766,6 +4014,7 @@ Thus, this is impossible to comprehend, as it goes completely and utterly beyond
 
 The initial aftershocks following the first time this happens at stream entry (or the first time it happens at the beginning of a higher level of awakening), however, can go on for days, and may be mild or spectacular, fun or unsettling, or some mixture of these.
 <!-- page reader=257 pdf=281 -->
+<!-- Converter note: running header dropped: 'THE PROGRESS OF INSIGHT 257', page reader=257 pdf=281 -->
 There are times when it is fun to show off, and this is one of those times. (Particularly mature? No. Honest? Yes.) Aftershocks I have noticed after paths include but are not limited to:
 
 - the brief visceral feeling that sensory reality is so intense that the nerves in the forehead and upper neck may not be able to handle the strain;
@@ -3785,6 +4034,7 @@ On subsequent passes through Fruition of that path, the mind tends to be refresh
 The total synchrony of the sense sphere that leads to a Fruition shows a fun physiological fact: Fruitions always occur at the end of the out-breath, and reality always reappears at the beginning of the in-breath, which is one of the cool reasons that finding the end of the out-breath can be powerful practice.
 
 <!-- page reader=258 pdf=282 -->
+<!-- Converter note: running header dropped: '258 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=258 pdf=282 -->
 
 For those who really want to get to know something interesting, notice exactly how reality reappears or re-manifests, and how the mental processes resume at an extremely fine level. This is best done by intending to notice it some time before the Fruition happens. Most people who have a Fruition are so relieved by it that the relief is most of what they notice, but those who can pay attention to more detail than that and do this well are afforded a rare treat--getting to see the processes that make up the functioning of our brains as they come online and orient to the surroundings, as well as to see the restarting of the sense of the illusion of duality, and exactly what makes that up in that powerfully clear attentional mode.
 It is fascinating stuff, and can lead to some serious clues about essential parts of the puzzle that help later. I recommend doing this again and again, as it generally takes going through it a good number of times to see what is really happening clearly and notice the assumptions we make about those processes and how they relate to things like "me", "time", "space", and the like.
@@ -3809,6 +4059,7 @@ One way to distinguish a door to Fruition from an A&P Event is that the three do
 As stated earlier, the A&P Event occurs very much as the three doors, is then followed by an unknowing event, but then there are a few moments (usually about three or four) as the breath drops all the way to the bottom, followed by another unknowing event and a state shift.
 
 <!-- page reader=260 pdf=284 -->
+<!-- Converter note: running header dropped: '260 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=260 pdf=284 -->
 
 Without a doubt, the clearest and most illuminating experiences of the three doors come from attaining Fruition in the formless realms or in the realms of the "psychic powers", though the latter are not necessary, just interesting, memorable, and educational. Another perspective would say that the three doors always happen at the level of the psychic powers, as seeing with wisdom is listed as a power, in fact the highest of the powers. The strength of our concentration practice and the recent continuity of practice will also help determine how clear these experiences are. I had to go through them hundreds of times with an eye to exactly how they presented before I could write a chapter such as this one.
 
@@ -3822,6 +4073,7 @@ Each of the doors turns on its head something about attraction, aversion, and ig
 
 More specifically, the impermanence door aspect has to do with mind-moments (the particle model), arising and passing, vibrations, understanding that from which all arises and that to which all returns, understanding the "source" of all reality, the universe strobing in and out of existence, and so on. When the Tibetans talk of the lack of a substantial way of existing or lack of an unchanging mode of being, they refer to the fact that all experience is utterly transient (the wave model) and thus abides or exists not at all but is constantly in absolute flux and ephemeral. The impermanence door aspect relates to realizing what is "between the frames" of the sensate universe (formations), and it tends to have a dat.dat.dat-gone!
 <!-- page reader=261 pdf=285 -->
+<!-- Converter note: running header dropped: 'THE THREE DOORS 261', page reader=261 pdf=285 -->
 quality to it, as if all of space has stuttered three or four times in very rapid succession (about a quarter of a second or less for the whole thing) and disappeared. It is the fastest of the three and tends to be the most surprising.
 
 The suffering door aspect has to do with fundamental attachment, dropping attachment like a hot coal that we finally realized we were holding, really letting go, compassion, ultimate bodhicitta, the true love of God, being purged in the flames, renunciation, relinquishment, and feeling the fundamental queasy tension in the illusion of duality for just a bit longer than we ever would normally. The suffering door relates directly to "the mind" releasing its fixation on the whole of relative reality and allowing the whole of it to fall away completely, meaning away from where we thought we were. It can also feel like all existence is suddenly ripped away from us.
@@ -3836,6 +4088,7 @@ The no-self door is the opposite of the suffering door, in that everything comes
 
 Each of these doors has to do with complete understanding of the ultimate aspect of relative reality, and thus with realizing the ultimate nature of ultimate reality. <!-- Converter note: footnote 15 dropped --> Each door also relates to completely counteracting one of the three fundamental defilements. The impermanence door relates to counteracting fundamental ignorance.
 <!-- page reader=262 pdf=286 -->
+<!-- Converter note: running header dropped: '262 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=262 pdf=286 -->
 The suffering door relates to counteracting fundamental attachment. The no-self door relates to counteracting fundamental aversion.
 
 When I use the word "fundamental", I always mean the Three Illusions of duality and their gradual or sudden elimination. Thus, I use the word "fundamental" when what I am talking about has nothing to do with specific content in the form of conceptual thoughts, emotions, physical sensations, mind states, psychological manifestations, or understandings, or any other specific and limited categories of sensations, since the three doors work with whatever is going on as their content.
@@ -3852,6 +4105,7 @@ The rarest no-self/suffering variant is hard to describe, and involves reality b
 For all the no-self door variants, there is not always an image of something staring back, as that typically involves stronger concentration. Some no-self variants can have sort of a swinging or rocking sensation that can occur for a few seconds before they occur, like space and attention were starting to swing together around us.
 
 <!-- page reader=263 pdf=287 -->
+<!-- Converter note: running header dropped: 'THE THREE DOORS 263', page reader=263 pdf=287 -->
 
 While from a certain point of view, we could say that concentration can't get any stronger than it is in Conformity Knowledge or the entrances to the three doors, it is also true that those with stronger concentration in general will have clearer and more dramatic experiences of these doors. Some people also just seem to be more wired to appreciate the fine points of what is happening with the doors in general. Repetition and resolutions to perceive the doors clearly also may help practitioners appreciate these fine points.
 
@@ -3869,6 +4123,7 @@ It is also crucial to notice what happens as experience and the illusory sense o
 clearly have some built-in sense of vantage point, that thoughts related to the mental impressions of phenomena generally occur in the region of the center of our heads, that the sensations that make up intentions generally seem to occur "here" and the actions they result in often occur "there", and buy into our mental models of ourselves without recognizing those as the simple sensate phenomena that they are.
 
 <!-- page reader=264 pdf=288 -->
+<!-- Converter note: running header dropped: '264 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=264 pdf=288 -->
 
 However, it is critical that we notice that these functions that create the sense of perspective imposed by our biology are not the same as fundamental dualistic perception. They are simply the way the system works, the mechanics of this mammal, and need not imply that there truly or actually is some center-point, some doer, subject, or agent. People can easily fall into the notion that perspective itself is the problem, when actually misperceiving the sensations that make up the ordinary sense of perspective is the problem. Contemplating these points deeply in practice can be quite helpful.
 
@@ -3885,6 +4140,7 @@ I changed this chapter's name from "Was that Emptiness?" since I have realized t
 
 There are all sorts of pitfalls that can occur, but perhaps the most significant is calling experiences "Fruition", "stream entry", "nibbana" or "nirvana", or the next stage of awakening that simply were not those. It is a mistake that we are all likely to make more than once if we practice well, know these models, and care about them in the least, and even awakened beings with years of practice will sometimes wonder, "Was that Fruition?"
 <!-- page reader=266 pdf=290 -->
+<!-- Converter note: running header dropped: '266 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=266 pdf=290 -->
 or "Was that the next stage of awakening?" Some of us, such as myself, will be particularly prone to blowing this on a regular basis even if we are well along the path to awakening. Take heart, failure can be a great teacher.
 
 The first and perhaps most important point is that from a certain perspective it is not an important question if you are practicing well and will continue to practice well, as good practice moves things along. Also, if you have awakened to some degree or attained a Fruition, the enduring benefits of that have occurred regardless of whether you are certain about it. On the other hand, if you haven't awakened but believe that you have, it is worth being able to come back to reality. Continued social interaction with strong practitioners often helps with reality testing, and again, online communities are a great option for those who are isolated in the dharma diaspora that most of us inhabit.
@@ -3900,6 +4156,7 @@ Many may mistake this for more formal awakening, but it should neither be undere
 
 Formless experiences arising from pure concentration practices have for millennia fooled people into thinking they were Fruitions. Formless experiences can arise at many stages and during many states, as earlier stated (pun intended).
 <!-- page reader=267 pdf=291 -->
+<!-- Converter note: running header dropped: '"WHAT WAS THAT?" 267', page reader=267 pdf=291 -->
 Some experiences of the formless realms may be extremely brief, seconds or fractions of seconds, and these typically occur at the end of the out-breath, just to make things confusing. When in Equanimity, the near-miss that I call n11.j8 that then causes the P8JP (again, post-eighth jhana junction point) magick to occur which makes so many attainments, such as Fruition, much easier in its afterglow, can easily fool people into thinking it was Fruition itself. That activating dip into n11.j8 can be and often is extremely brief, as we dip into it as the breath goes down and come out as the next breath comes up. Regardless of how long n11.j8 lasts, the P8JP effect is the same, oddly.
 Misinterpreting n11.j8 as Fruition can be good, as it will cause some who are over-powering their practice based on maps and models to chill out, which itself often makes the occurrence of an actual Fruition easier.
 
@@ -3912,7 +4169,9 @@ Often it is not possible to make a clear call about what was what, even if it wa
 - If there was any sense of an experience, even of nothingness or something that seemed incomprehensible, particularly anything involving the vaguest hint of the passage of time, it is not Fruition. This is an absolute rule. Repeating the film analogy, in Fruition it is as if a few frames of your life were simply edited out and not that they were replaced with something, even if that something seems profound, formless, cosmic, timeless, or whatever.
 - If there was any sense whatsoever of a "this" observing a "that", or a self of any sort that seemed present for whatever happened, it is not Fruition. If "you" were there, that wasn't it.
 - If there was not a complete sense of discontinuity and if it makes any sense to think of time, space, perspective, or memory continuing across the gap in relation to it, it is not Fruition. On the other hand, if the only way to remember what happened involves remembering just forward to the end of the door that presented and then remembering back to when reality reappeared, keep reading.
-  <!-- page reader=268 pdf=292 -->
+
+<!-- page reader=268 pdf=292 -->
+  <!-- Converter note: running header dropped: '268 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=268 pdf=292 -->
 - If on continued repetition of the unknowing event over days or weeks it fails the above tests, write it off as something other than Fruition. Unfortunately, not everyone will be able to repeat the experience easily, as explained in a bit.
 - If continued repetition of that kind of unknowing event over days or weeks fails to give any clear experiences of the three doors and to reveal something very paradoxical and profound about the nature of subject and object, be skeptical.
 - If there was a double-dip into unknowing events with a few profound moments of clarity and altered experience between them, as is characteristic of the A&P Event, with one shift happening halfway down the out-breath and a second shift at the end of that out-breath, write it off immediately as more likely having been an A&P-related event or possibly the early stages of Equanimity (n11.n4).
@@ -3929,6 +4188,7 @@ If you don't have the necessary level of clarity and mastery to repeat the exper
 
 A related question is, "Am I awake?" I have met many people recently who have exhibited a common but unhealthy fascination with this question, toying with the possibility that they were enlightened in "past lives" (whatever), were enlightened earlier in their lives and "repressed it" (not), were enlightened by interesting experiences that were bound up in time and space (oopsie daisy), such as A&P Events, formless realm experiences, visions of beings, unusual raptures, etc.
 <!-- page reader=269 pdf=293 -->
+<!-- Converter note: running header dropped: '"WHAT WAS THAT?" 269', page reader=269 pdf=293 -->
 For these sorts of people, as well as those working on higher paths who are stuck in the in-between stages, I offer the following.
 
 Those familiar with the first edition of MCTB will notice some substantial revisions here. These are based on having access to hundreds of additional reports from people at various stages, which will hopefully provide a more accurate picture of the range of what is available and possible. When I first wrote this, the number of stream enterers I knew well was small. That has changed, and so, drawing on that significantly wider base of experience has helped me to add descriptive details regarding the range of what can occur in the wild, which you will now find included here.
@@ -3943,6 +4203,7 @@ I can generally get multiple Fruitions back-to-back, as well as get them many ti
 
 The point is that, regarding Fruition, there seems to be something about people's wiring that will give them specific talents and limitations regarding it, and so it is not that helpful (and can be problematic) to compare your Fruition skills (or any other skills for that matter) with others, as some of that may just be how you are built.
 <!-- page reader=270 pdf=294 -->
+<!-- Converter note: running header dropped: '270 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=270 pdf=294 -->
 Clearly, some balance of nature and nurture is at work here, and exactly how modifiable our nature is with practice is not entirely worked out.
 
 There are those who can easily recognize the fine points of the micro-phenomenology of the moments that make up entrances to Fruitions through the three doors, and those who get Fruitions but can rarely or perhaps never really get a sense of how the entrance occurred with the analytical clarity of those more adept in this. That also should not be some source of unskillful comparison, as it just causes trouble most of the time.
@@ -3958,6 +4219,7 @@ It is possible to ignore them to a large degree for a while when in deep shamath
 
 I remember lying down for a nap after lunch when on retreat in India a few days after my first Fruition. Before I knew it, meditation was occurring. The nanas were showing themselves in succession without any effort or even invitation, as I was trying to sleep. They had their individual qualities much as I have explained above, though they moved quickly from one to the other, and about forty-five minutes later Fruition occurred.
 <!-- page reader=271 pdf=295 -->
+<!-- Converter note: running header dropped: '"WHAT WAS THAT?" 271', page reader=271 pdf=295 -->
 Soon thereafter, it was obvious that the cycle had started again.
 
 A friend who erroneously thinks he is awakened once declared, "Oh, yes, I went through those stages once many years ago, but now I am beyond them." Busted! Toast! Those who are awakened go through these stages hundreds if not thousands of times each year. There is absolutely no getting around them barring deep sleep, severe brain damage, strong sedation, anesthesia, or death.
@@ -3974,6 +4236,7 @@ I trained in meditation with some of these people--who were quite wise and awake
 Here's a radical statement for all fellow map-freaks: realization is not about insight stages. The fundamental insights apply to all things, and are more essential than the stuff I am talking about here. While I consider this section to be important, I acknowledge that it is merely a support for the main point, which is seeing the true nature of experience, one small aspect of which are the stages of insight and the cycles. It is not that cycling doesn't have something to do with learning about the true nature of phenomena, as it clearly does. However, what counts far more in the end is seeing the true nature of sensations regardless of anything to do with cycles, as we will come to shortly.
 
 <!-- page reader=272 pdf=296 -->
+<!-- Converter note: running header dropped: '272 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=272 pdf=296 -->
 
 Thus, if someone is awakened, I brazenly assert they cycle like this, but that doesn't mean they are aware that they do, and if their practice unfolded gently or slowly or without very intense concentration and a map-oriented focus, they may have no idea about most of the things I am discussing here, and yet these things still apply to them. Just because a pattern is occurring doesn't mean everyone will notice it. I poured massive amounts of energy into practice, developed very strong concentration, and care incredibly much about the maps, but that doesn't mean that others who are awakened did or do. Anyway, back to describing the stages ...
 
@@ -3989,6 +4252,7 @@ The first few times through the cycle after the path has been realized can be qu
 We are well-advised to be careful, low-key, and mindfully restrained in what we say and do during the few days and perhaps weeks after attaining a path or something that we think may be a path. However, it also sometimes happens that realizations are hardly noticed at all, or if they are noticed, there is simply the sense, "Well, I guess that's done." Powerful cycles and the sense that things have been completed are not sure signs that a progress of insight has been completed, as similar feelings can arise in the A&P and Equanimity before stream entry (or the next stage of awakening).
 I have a few friends who reached stream entry and kept practicing for a month or more waiting for stream entry to happen, as they had no idea that they had landed it, as they were expecting something much more "profound". I also know plenty of people who thought they had stream entry but were totally wrong, having just crossed the A&P or not even that.
 <!-- page reader=274 pdf=298 -->
+<!-- Converter note: running header dropped: '274 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=274 pdf=298 -->
 Anyway, assuming you are in Review, the following advice applies.
 
 First, there are various schools of thought on what to do after your first Fruition. Simplifying greatly, and ascribing names to these schools that they wouldn't recognize except in generalities, there are at one extreme the "let it settle schools", and at the other extreme the "master Review through strong technique and strong resolutions schools" (which I will abbreviate and call the "strong technique schools"), and plenty of schools in between.
@@ -4005,6 +4269,7 @@ From one perspective, awakened beings can learn to master and manipulate the sta
 From a more wisdom-oriented angle, even that notion that we have any control is erroneous. Stages, cycles, and the empty intentions to manipulate them occur in a causal fashion, and if there is a sense that there is an independent self that is controlling them, then there is clearly more work to do. Now, there's a high and worthy standard indeed! These cycles, as with everything else, simply belong to the nature of things. Investigating the urges and intentions to manipulate the process and to call up specific insight stages for specific durations is profound practice if done well and honestly.
 
 <!-- page reader=275 pdf=299 -->
+<!-- Converter note: running header dropped: 'REVIEW 275', page reader=275 pdf=299 -->
 
 When a progress of insight is completed, we may notice the mind simply not doing lots of the useless things it used to do, and it may seem impossible that it was even able to do them. However, it may take some time to figure out what the lasting implications of a path are and what are just products of that path's lingering and transient afterglow. It is likely to take quite awhile to really integrate the realizations that come from a path into our way of being in the world.
 
@@ -4018,6 +4283,7 @@ Also, go out and have some fun! Enjoy the richness of friendship, exercise, play
 In fact, buying into a dogmatic renunciation trip is well-known for making people quite bitter, difficult, and neurotic, and at that point the challenge is to see the true nature of the sensations that make up renunciation-induced neuroses. I'm not convinced that neurotic renunciation is an easier way to go. Interestingly, the Pali word nissarana that is typically translated as "renunciation" actually means something like "definite emergence", "departure", and "escape", like you can and will get out there and do this and yet, when filtered through a puritanical Western filter, the word renunciation connotes something quite different, painfully restrictive and/or aversive.
 
 <!-- page reader=276 pdf=300 -->
+<!-- Converter note: running header dropped: '276 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=276 pdf=300 -->
 
 After attaining a path, particularly one of the early ones, the feeling that we are particularly special is common, and from one angle this is true and understandable. However, what is truer is that something in the understanding of the relationship to ordinary phenomena is now "special", or at least somewhat unusual. Some attention to the "special models" will be given later in this book. The attainment of stream entry or a new stage of awakening should be a cause for joy and celebration. Unfortunately, people who have never attained deep insight tend to react oddly, poorly, or even aggressively to such disclosures and sentiments.
 Strangely, many people are very excited about the idea of awakening or the wondrous effectiveness of the Buddhist path, but not the idea of you awakening or those techniques working for someone who isn't them.
@@ -4032,6 +4298,7 @@ It is also common to feel that what we have experienced is just so staggeringly 
 
 As I have had to learn the hard way, those who are particularly prone to extroversion and immoderate speech in the face of recent insights can easily get themselves into embarrassing and humbling situations.
 <!-- page reader=277 pdf=301 -->
+<!-- Converter note: running header dropped: 'REVIEW 277', page reader=277 pdf=301 -->
 Put another way, after stream entry I was a totally arrogant and possibly insufferable brat for a few months. To be honest, my first wife might say that it was longer than a few months, and I admit she would probably be right.
 
 A take-home lesson from this period of my life: don't assume that anyone you are in a relationship with cares about how much insight you have, and instead assume that they care how you treat them, how well you listen to them, how well you take their point of view into account, and whether you are a decent friend. While I am on the subject, if you have built an internal paradigm that judges your own practice based on high standards of practice, realize that it is tricky not to apply that same set of judgments to those around you even when you are trying not to. Watch out for this sort of judgment like a hawk in your own relationships, as it is poison.
@@ -4056,6 +4323,7 @@ Further, we can rapidly oscillate between the seventh and eighth jhanas in a way
 Remember how I mentioned earlier that the original Pali texts used the same four or eight jhanas to delineate the concentration states and the insight stages? Remember how I said that the delineation of the stages of insight didn't occur historically until a bit later, starting with the Abhidhamma, which was probably compiled about one to two centuries after the Buddha's death, and then expanded in the commentaries? In the second half of the twentieth century, considerable deep, practical, experiential work was done to try to resolve these maps. As with most terminological issues in the spiritual life, there is significant disagreement about just how the jhanas and the stages of insight line up, and I will touch on these in this chapter.
 
 <!-- page reader=279 pdf=303 -->
+<!-- Converter note: running header dropped: 'THE VIPASSANA JHANAS 279', page reader=279 pdf=303 -->
 
 The practical application of delineating the vipassana jhanas is that the traps that awaited us in the shamatha jhanas can arise during the progress of insight, so being able to apply the body of advice that addresses these occurrences can be very helpful. For instance, we may be going along in the progress of insight but get stuck when we stop investigating rapture, which is a part of the early jhanas and of some of the early insight stages. Thus, realizing that there are some relationships between the shamatha and vipassana jhanas can keep us on the lookout for aspects of our experience that we may be missing or artificially solidifying, this latter being so tempting to do, particularly with pleasurable meditative states.
 If we have some mastery of a set of insight stages, we can use these stages to learn to get into shamatha jhanas by concentrating on solidifying their predominant positive qualities, what I call "horizontal work", since you can learn to stay at the same basic general jhanic level and shift from a more vibratory take on it to a smoother take.
@@ -4070,6 +4338,7 @@ To digress for just a moment, the guy the Buddha is talking about here is none o
 When even one in a thousand of the meditators I meet who make these absurd and insulting statements about Sariputta can do what he could do or understand what he understood, I'll eat this book.
 
 <!-- page reader=280 pdf=304 -->
+<!-- Converter note: running header dropped: '280 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=280 pdf=304 -->
 
 Back to business. All of this map stuff is only helpful if it keeps you practicing clearly and in a way that brings results. I will discuss more of the pros and cons of maps soon enough.
 
@@ -4086,6 +4355,7 @@ Bill seemed to live for the sole purpose of sharing his experience of dharma rat
 Bill also taught in an unusual way. His style was basically to seem extremely skeptical that any of your descriptions of any experiences could really have anything to do with the attainment of anything. I personally found this quite irritating, but it had the positive effect of making his students question deeply whether they were really experiencing what they thought or claimed they were and to look more deeply at the truth of each moment. It also served as a helpful counterbalance to his interest in models and specifically named levels of attainment.
 Part of my fantasy is that a bit of his edge, uncompromising attitude, and deep understanding may have come through in this work, though let me be clear that Bill never let on that he was particularly impressed with anything I ever described in my own practice.
 <!-- page reader=281 pdf=305 -->
+<!-- Converter note: running header dropped: 'THE VIPASSANA JHANAS 281', page reader=281 pdf=305 -->
 I talk more about my relationship with Bill later.
 
 Bill also provided a solution to the endless problem of those who would war over the term "jhana" and what it means to be in jhana. For Bill, it wasn't that some low-level quiet and blissful state was jhana, or that something lasting twenty-four hours where your body is gone and all that pervades is clear light was jhana, but that all of that was some flavor of jhana, and it needed more qualifiers to really explain and describe it. So, in Bill's very thorough, nuanced, progressive, and intricate way of thinking, lots of things could be jhana, and nearly any meditative state could be explained in terms of something to do with jhanas.
@@ -4099,6 +4369,7 @@ Thus, when in each of those nanas, we can learn something from its jhana aspect,
 Specifically, Mind and Body and the first shamatha jhana are very close to each other. Practice gets less shamatha-feeling and more vipassana-feeling as Cause and Effect and Three Characteristics show up. Practice gets more shamatha-esque for many during parts of the A&P, as the second vipassana jhana shows up. It then gets wide and cool as the third vipassana jhana shows up in Dissolution, then often (but not always) diverges far into insight territory for the later part of that third vipassana jhana in the later part of the Dark Night (Fear through Re-observation). Practice generally gets more balanced between shamatha and vipassana in Equanimity in the fourth vipassana jhana. Finally, a perfect balance of shamatha and vipassana occurs in Conformity.
 
 <!-- page reader=282 pdf=306 -->
+<!-- Converter note: running header dropped: '282 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=282 pdf=306 -->
 
 More generally, as the three characteristics are always presenting themselves in all experiences, even in seemingly stable shamatha-heavy territory, those with strong mindfulness and concentration may have to work to avoid perceiving them. Also, those doing strong insight practice may again and again chance into territory that has a more shamatha feel and, if they are expecting their practice to conform purely to the nana descriptions, they may get lost or confused by this.
 
@@ -4112,6 +4383,7 @@ As our concentration grows, the red dot can acquire all sorts of intricate spinn
 When Dissolution sets in, the red dot can get dark and vanish, and a black disk or void-like space in the center of our attention can start to predominate. However, we begin to notice things that are wider, deeper, more complex and intricate; our visual patterns can become vastly more sophisticated, elaborate, and detailed, leading to a deepening of our practice into the third jhana, as peaceful, stable, concentrated, cool breadth begins to predominate. Yet this territory is also prone to sometimes creating lots of creepy images, frustration, and other factors that are generally associated with stages of the Dark Night. However, we may be in a very concentrated version of that Dark Night, in the realms of light and images rather than our standard body and emotions.
 
 <!-- page reader=283 pdf=307 -->
+<!-- Converter note: running header dropped: 'THE VIPASSANA JHANAS 283', page reader=283 pdf=307 -->
 
 For those few with very strong concentration skills, no difficult sensations might arise at all in the third vipassana jhana, and instead one may navigate straight up through this territory (that many others will find difficult) in very pure, refined third vipassana jhana, keeping attention on the shifting, complex, widening images. Those with somewhat lesser but still strong degrees of concentration may find odd, changing mixtures of Dark Night factors (fear, etc.) with more refined vipassana jhanic experiences, images, cool bliss, and broad equanimity.
 Those who push their minds a bit further towards the harsh end of vipassana and rapid-fire analysis yet with very strong concentration may instead dissolve their body totally into realms of harsh, broad, phase-distorted, vibrating abstraction, riding the far fringe of what happens when we fuse the ultra-fast, cutting power of vipassana with the depths of the third jhana. I often employed this strategy in these stages after I learned how to do this but before I figured out how to navigate through the third vipassana jhana to the fourth in realms of disembodied beautiful images without the harsher elements.
@@ -4126,6 +4398,7 @@ As the shift to the fourth jhana comes, the mantra may become part of a very wid
 
 Using the breath as object, we may enter a peaceful, stable, and pleasant state that requires effort to sustain, namely the first jhana. Still, we may gain insight from this, insight into the breath being one thing and the mechanisms of attention required to stay with the breath another, thus entering Mind and Body while staying in the first jhana. We can notice that there is odd interference between what attention does and what breath does, such that when attention is smooth and matched to the breath, the breath is clear, and if attention is jittery, then the breath is jittery.
 <!-- page reader=284 pdf=308 -->
+<!-- Converter note: running header dropped: '284 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=284 pdf=308 -->
 In this, we may still be in the first jhana but notice Cause and Effect on the breath. The breath may begin to be tight, may seem to start to do its own thing, and may even halt and jerk on its own, as in the insight stage of Three Characteristics.
 
 As our attention deepens, we may notice thrilling little bits of the rapidly presenting sensations that make up the breath. We enter the second jhana using the breath as object, but now the breath seems to have myriad little aspects to it, like we can suddenly perceive with a resolution that we never imagined possible, and this can be rapturous and fascinating, creating natural and nearly effortless attention as well as the profoundly enjoyable aspects that the second jhana is known for. Yet, as we see the arising and passing away of individual sensations making up the breath, this is also the A&P.
@@ -4140,6 +4413,7 @@ Thus, the vipassana jhana model can really help people line up experiences acros
 Another thing that can help is noticing that each jhana has its smaller aspects that can be classified in a manner distinct from the nanas, and here I refer to what Bill Hamilton labeled the subjhanas. As I mentioned in the section on the shamatha jhanas, each jhana, be it vipassana or otherwise, has its sub-phases. Initially, the jhana is new, fresh, clear, but perhaps a bit unsteady as the mind gets used to it (first subjhana, which I typically denote ".j1"), then it really comes into its own (second subjhana, ".j2"), then the flaws and limits of the jhana are perceived (third subjhana, ".j3"), then there is a balanced synthesis of these that at once allows the flaw to be recognized as such and begins to incorporate the pull towards what comes next (fourth subjhana, ".j4").
 
 <!-- page reader=285 pdf=309 -->
+<!-- Converter note: running header dropped: 'THE VIPASSANA JHANAS 285', page reader=285 pdf=309 -->
 
 In this way, it is possible to see models within models within models, and if you practice long and clearly enough with the models in mind you will run into this aspect of what happens as we navigate the wide territory of meditation. The warnings about the problems with the models apply even more to the subjhana models and deeper fractal theories of meditation terrain. These complex models are a largely endless subject whose usefulness is debatable and whose perils are well-known. Consider yourself duly warned! That said, as I describe later, I suspect that learning to shift fluidly across the jhanas and nanas and their various sub-aspects was of real benefit to my practice.
 
@@ -4155,6 +4429,7 @@ This easily correlates with the first four vipassana jhanas, as well as many oth
 The fourth vipassana jhana is coming to rest regardless of where we are and returning to our origin naturally, the cool of the dead of night and early morning, Winter and the promise of Springtime, the coming of a new year at the end of the old, a time of rest, completion, and renewal, North, the new moon, etc. We may also correlate this with some of the models of awakening, particularly the four-path model and the simple model of awakening, both of which will be explained later.
 
 <!-- page reader=286 pdf=310 -->
+<!-- Converter note: running header dropped: '286 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=286 pdf=310 -->
 
 Interestingly, we may begin to see a full cycle of each of these stages in each of the four vipassana jhanas as well, with each peak and valley adding or subtracting from the position of the greater wave it is an aspect of. For all you incurable model geeks, try plotting y=sin(x)+0.25*sin(4x) from x=0 to 2π on a graphing program. Here are the results, with thanks to Wolfram Alpha. 1.0 0.5 1 23456 -0.5 -1.0
 
@@ -4168,6 +4443,8 @@ You don't need this at all to see the true nature of the experience field, as th
 
 All that said, I did strip all the complex theory down to come up with a series of images that highlight some of the simple, practical points that come from deep, fractal-based map theory, and here they are.
 <!-- page reader=287 pdf=311 -->
+<!-- Converter note: running header dropped: 'THE VIPASSANA JHANAS 287', page reader=287 pdf=311 -->
+<!-- Converter note: rotated text dropped: 'Motivation to Practice', page reader=287 pdf=311 -->
 The graphs basically use an arbitrary −4 to +4 scale to give a general sense of how that aspect (such as need for sleep or level of motivation) might be in each stage. Individual variation is normal. You will notice a few oddities that are peculiar to me. For example, that I find Fear somewhat pleasant is likely anomalous and likely an artifact of me being an adrenaline junkie. Many may not experience everything the way these diagrams show it, but still they may have some general applicability. 5 4 Arising and Passing Away 3 Mind and Body Desire for Deliverance 2 Disgust 1 0 0123C&E 4 56789101112 -1 -2 Fear Misery Equanimity -3 Dissolution -4 Three Characteristics Re-Observation -5 Ñana
 
 I begin with an easy one: the relationship between stages and general level of motivation to practice. In Mind and Body the mind is generally bright and we are excited. In Cause and Effect things are just odd in a neutral sort of way. The Three Characteristics stage tends to involve lots of pain, which can be demotivating. The A&P is generally awesome, the peak of inspiration to practice for positive reasons. In Dissolution, we feel like couch potatoes, so our motivation is low. Fear helps our motivation a bit, but by itself can be disconcerting for many. Misery is about the same. However, in Disgust and Desire for Deliverance, we can suddenly be motivated, but this time for more aversive, renunciate reasons, and reasons related to a deep existential angst for awakening or release.
@@ -4178,6 +4455,8 @@ Need for sleep tends to increase in the Three Characteristics, mostly due to how
 The degree to which we feel hot or cold in our bodies also varies by stages. This body temperature variation can also relate to the tendency to perspire. As the early stages build to the A&P, our sense of body heat increases. It drops a lot in Dissolution, and we may suddenly feel colder than we did just one stage before. We may sweat a bit more in Fear. It tends to increase a bit due to the struggle of Re-observation.
 
 <!-- page reader=288 pdf=312 -->
+<!-- Converter note: running header dropped: '288 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=288 pdf=312 -->
+<!-- Converter note: rotated text dropped: 'Sleep Need', 'Body T', 'emperature', 'Clarity of Center of Attention', page reader=288 pdf=312 -->
 
 5 4 Dissolution 3 Re-Observation 2 Three Characteristics Misery Disgust DfD 1 0 0 M&B C&E Fear Equanimity 12345 678910 11 12
 
@@ -4212,6 +4491,8 @@ The degree to which we feel hot or cold in our bodies also varies by stages. Thi
 -5 Ñana
 
 <!-- page reader=289 pdf=313 -->
+<!-- Converter note: running header dropped: 'THE VIPASSANA JHANAS 289', page reader=289 pdf=313 -->
+<!-- Converter note: rotated text dropped: 'Clarity of Periphery', 'Mind Speed', page reader=289 pdf=313 -->
 
 The degree to which we clearly perceive sensations at the center of our attention becomes more developed as we move up the early nanas, peaks at the A&P, drops suddenly as we shift into the third jhana and Dissolution, increases just a bit as the energy comes back in Fear and Disgust, plummets again in Re-observation, and increases in Equanimity, though not to the degree that it was present in the A&P, oddly enough. 5 4 Re-Observation 3 Fear Misery Disgust DfD Equanimity 2 1 C&E 3C A&P 0 Mind and Body 01 2345678910 11 12
 
@@ -4234,6 +4515,8 @@ The intensity of clarity regarding the periphery of attention, on the other hand
 -5 Ñana
 
 <!-- page reader=290 pdf=314 -->
+<!-- Converter note: running header dropped: '290 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=290 pdf=314 -->
+<!-- Converter note: rotated text dropped: 'Energetic Phenomena', '(-)Pain/(+)Pleasure', page reader=290 pdf=314 -->
 
 The speed of our minds increases dramatically in the early stages of insight, peaks in the A&P, drops dramatically in Dissolution, ramps up again in Fear, drops back in Misery, peaks again in Re-observation but mostly around the periphery, and oddly is back to what feels like near-baseline in Equanimity, whose strengths are more integrative, accepting, and flowy than rapid-fire analysis. 5 4 Arising and Passing Away 3 3C 2 Cause and Effect Re-Observation 1 Fear 0 0 123456789DfD 10 11Equanimit12y
 
@@ -4250,6 +4533,8 @@ The speed of our minds increases dramatically in the early stages of insight, pe
 Energetic phenomena, often referred to as kundalini phenomena, begin in Cause and Effect, peak in the A&P, drop off dramatically in Dissolution, may increase a bit in Fear, drop off for most of the Dark Night, may occur a bit in Re-observation, and are generally not happening in Equanimity. 5 4 Arising and Passing Away 3 2 Mind and Body Dissolution 1 Fear Equanimity 0 Cause and Effect 0 1 2 3 4 5 6 7 8 9 10 11 12 -1 -2 Misery -3 Disgust DfD -4 Three Characteristics Re-Observation -5 Ñana
 
 <!-- page reader=291 pdf=315 -->
+<!-- Converter note: running header dropped: 'THE VIPASSANA JHANAS 291', page reader=291 pdf=315 -->
+<!-- Converter note: rotated text dropped: 'Powers', page reader=291 pdf=315 -->
 
 The degree of pain and pleasure (vedana) we generally experience in our bodies also varies by stages. In Mind and Body our body tends to feel good. Shortly thereafter, in Three Characteristics, it often feels tense and painful. The A&P is typically the peak of pleasure, insight stage-wise, being second jhana-based. Dissolution also feels good, but in a much more relaxed way. Fear generally doesn't involve much pain, and the physical feeling of our body in Fear is typically slightly pleasant in the thrills and chills if we can notice this. Pain returns as the Dark Night progresses, and our body and mind may feel progressively worse as the restlessness and irritation at phenomena in general peak in Re-observation.
 The edgy, restless, irritating pain of Re-observation tends to differ in quality from the hard, stiff pain of the state of the Three Characteristics. Equanimity may involve mild pain, but there is also something nice about the neutrality of body feel we can notice in Equanimity, so I give it a slightly positive rating. 5 4 Arising and Passing Away 3 2 Equanimity 1 Mind and Body Fear 0 C&E Dissolution 01 2 345678910 11 12 -1 3C Misery -2 Disgust -3 DfD -4 Re-Observation -5 Ñana
@@ -4260,10 +4545,12 @@ Certain stages are more prone to reducing or exacerbating tendencies to mental i
 Equanimity tends to reduce mental illness tendencies, given its open spaciousness and general sense of well-being.
 
 <!-- page reader=292 pdf=316 -->
+<!-- Converter note: running header dropped: '292 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=292 pdf=316 -->
 
 Attention phase harmony is a hard thing to explain unless you are adept at noticing the degree to which phenomena and attention seem to be in synchrony. This quality peaks in Mind and Body, the A&P, and Equanimity, which are generally also the least unpleasant stages and the closest to their shamatha jhana counterparts. It is at its worst in Re-obsevation, but can also feel moderately off in Three Characteristics. Dissolution is an oddity, in that it has good phase harmony, but I put it as neutral since most people don't notice this at all, given the nature of Dissolution. Attention phase harmony also correlates well with where the shamatha jhanas and stages of insight are the closest, and Dissolution is the closest insight stage to the third shamatha jhana.
 
 <!-- page reader=293 pdf=317 -->
+<!-- Converter note: running header dropped: 'THE VIPASSANA JHANAS 293', page reader=293 pdf=317 -->
 
 #### U PANDITA'S MODEL
 
@@ -4293,6 +4580,7 @@ Remember how I said in that chapter that we should try to experience the intenti
 
 Once we have directly experienced these two insights, then the three characteristics begin to become obvious in stage three, which is exactly why the next factor of awakening is called investigation of the truth, i.e.
 <!-- page reader=295 pdf=319 -->
+<!-- Converter note: running header dropped: 'HOW THE MAPS HELP 295', page reader=295 pdf=319 -->
 Three Characteristics. The seven factors of awakening and the insight maps tell you exactly what you are trying to understand and why. You will not be able to directly understand the three characteristics without first being able to distinguish what is mind and what is body and the relationships between them. Without understanding the three characteristics, regardless of what you call them, you will not be able to advance. The Buddha laid it all out step by step. While this may seem unromantic, unpoetic, uncreative, and even dry, it is also extremely practical and without a doubt the clearest presentation of exactly how to wake up that I have ever seen presented in any spiritual system, just so my biases are made perfectly clear.
 In short, these maps and techniques can be profoundly empowering.
 
@@ -4310,6 +4598,7 @@ As mentioned before, the maps fill in the seemingly huge, frustrating, and nebul
 
 The maps also tell you exactly what the common traps and temptations of each stage are. They warn people about not getting stuck in Mind and Body by solidifying it into a jhanic state, which it closely resembles. They provide comfort and explanation when things might get jerky, unpleasant, or even downright painful in stage three, Three Characteristics. They admonish people not to get too fascinated with how much of a mighty meditator they might feel like in stage four, Arising and Passing Away, and even to examine the sensations that make up the seemingly wondrous and tantalizing corruptions of insight such as equanimity and rapture.
 <!-- page reader=296 pdf=320 -->
+<!-- Converter note: running header dropped: '296 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=296 pdf=320 -->
 They warn of the possibility of thinking that we are enlightened when going though that stage, as well as saying that it is normal for wild and sometimes explosive experiences to occur.
 
 I spoke with a friend who basically wanted me to help him rationalize that his recent A&P experiences occasionally allowed him to touch High Equanimity. My advice was that a much more helpful form of inquiry would be to notice the sensations of fascination with this issue and notice the sensations of the rest of his sensate universe come and go moment to moment. If he couldn't manage this, he should be putting his time into trying to figure out how to get together enough money and vacation time to do another long retreat and/or how to increase his daily practice time and the thoroughness of his investigation.
@@ -4325,6 +4614,7 @@ Now, imagine that you are living in the dark days of paternalistic medicine duri
 
 Let's say for the sake of argument that I am a fanatic who is blowing this way out of proportion. Let's assume that Damnital only causes these effects in one out of every ten thousand patients.
 <!-- page reader=297 pdf=321 -->
+<!-- Converter note: running header dropped: 'HOW THE MAPS HELP 297', page reader=297 pdf=321 -->
 Would you have these side effects included on the little piece of paper that comes in the bottle? Let's say it's one in a hundred? At what point does it become absurd that those doctors and drug companies are being allowed to get away with this? Unfortunately, I must admit that I do not know the exact odds of these side effects happening to you. I do know firsthand that they happen and that if you cross the A&P you are likely to run into at least some of them.
 
 These side effects are no fantasy. When they show up they are as real and powerful as if some dangerous drug had seriously skewed your neurochemistry, and I often wonder if that might be something like what happens. Thus, it seems only fair to have the same standards that we apply with such pronounced zeal and fervent litigation to drug companies and doctors also apply to meditation teachers and dharma books. For reasons unknown to me, this book is the first one I know of to spell out all of these things explicitly in language that everyone should be able to understand so that you can go into meditation having been fully informed of the risks and benefits and thus make informed decisions about your own practice .
@@ -4339,6 +4629,7 @@ One other very valid criticism of the maps, as I mentioned already, is that peop
 The aspect of the maps that deals with unusual raptures (both physical and mental) is less suggestible and is a more reliable indicator of the stage of practice.
 
 <!-- page reader=298 pdf=322 -->
+<!-- Converter note: running header dropped: '298 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=298 pdf=322 -->
 
 However, the fundamental increases and shifts in perceptual thresholds are extremely hard to fake, particularly if you have access to a map that goes into the extensive details presented here. Shifts in perceptual thresholds are the most reliable markers on the path of insight, the Gold Standard by which these stages are defined. For example, if you recently saw very fine vibrations that changed frequency with the breath, then had a big zap-through, spaced out for a while, now feel paranoid, and notice some relatively steady shamanic drum-beat like pulse that quickly leads to chaotic, edgy vibrations with complex harmonics, that's very likely the insight stage of Fear.
 
@@ -4354,6 +4645,7 @@ Once you have crossed the A&P, Dark Night stuff will come bubbling up soon enoug
 In the Mahasi Sayadaw tradition, they typically think that two to three months of diligent noting practice on intensive retreat is enough to get many people to stream entry, but perhaps you do not have the time or dedication to step to that level yet, or perhaps you will beat the odds and just be with what is happening, settle in to your experience, and nail it.
 
 <!-- page reader=299 pdf=323 -->
+<!-- Converter note: running header dropped: 'HOW THE MAPS HELP 299', page reader=299 pdf=323 -->
 
 If you decide to deal with the Dark Night off-retreat, realize that you will likely fall back, but keep practicing an hour or two each day. Do your very best to realize that any of the odd feelings that you may experience are probably just Dark Night side effects. Try to imitate normal life as best you can and avoid rash decisions such as sudden and difficult-to-reverse renunciation of things you will want later. Try to be good to people and do your very best to keep your "stuff" from bleeding onto those around you. Find ways to honor and deal with your stuff that don't involve projecting it out onto other people or making a mess of your life.
 
@@ -4378,6 +4670,7 @@ Strangely, the internal obstacles that can tempt us to screw up become more subt
 
 An extended series of progressions (cycles) of insight tends to proceed as follows. They may be called "paths" in the Theravada and "bhumis" in the Tibetan system, though there are some problems that arise in trying to resolve the inconsistencies in these two models that will be touched on a bit later. Thus, a more general treatment follows, and the descriptions of the stages here are not taken directly from any specific tradition but are influenced by a number of them.
 <!-- page reader=301 pdf=325 -->
+<!-- Converter note: running header dropped: 'BEYOND FIRST PATH ("WHAT NEXT?") 301', page reader=301 pdf=325 -->
 From one angle, none of this is necessary information, as continued practice just as before will move things along quite naturally. From another angle, this information might be useful if we have expectations of what might come next that are not in accord with reality, or that interfere with practice.
 
 Meditators can master this stage of awakening by continued practice as before. Stronger practitioners in Review can quickly learn to move through all the stages, starting from the Arising and Passing Away, through the Dark Night, up to Equanimity and possibly Fruition in a single sitting or even during some of the activities of daily life. Merely sitting down on a cushion, or being awake in the ordinary sense for that matter, will involve naturally moving through these Review cycles. The speed and clarity can vary widely depending on the practitioner, their specific practice, and other circumstances.
@@ -4392,6 +4685,7 @@ Mastery of these stages tends to peak at some point, and the sense can arise tha
 
 The realization grows that there is more suffering still to uproot. We begin to see more layers of reality that are not well-understood or illuminated by our current understanding, hints of which probably revealed themselves very soon after attainment of that path. Subtle thoughts and mental patterns may be noticed at the edge of our perceptual threshold.
 <!-- page reader=302 pdf=326 -->
+<!-- Converter note: running header dropped: '302 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=302 pdf=326 -->
 Attention begins to incline towards the next level of reality that must be understood and away from familiar territory. More fresh insights begin to show up.
 
 We begin to investigate reality with more effort and clarity, as we did before, and so begins a new cycle of insight from the beginning: that is, access concentration, and then Mind and Body and the rest. This might play out as follows: soon after the sense of strong mastery, we will simply be meditating along, perhaps a Fruition will occur, and then suddenly the mind drops into this new state rather than a new review cycle beginning again. It is stable, interesting, and jhana-like. It is sort of like reinhabiting our life or reconnecting with the sense of the observer. It is also likely the next Mind and Body. This could also happen when we are just going about our day. Plenty may not notice it at all, as it can seem so ordinary and may feel very familiar.
@@ -4407,6 +4701,7 @@ We may feel less "awakened", as if our realization was fading. Clear and consist
 After we cross the next A&P, which may happen relatively quickly if we practice well and often, we will tend to have a very hard time re-attaining Fruition for a while, again assuming we were able to before. We may meditate along and then get stuck in a stage that seems to lead nowhere and is sort of like Low Equanimity, in that there are clear vibrations that are not varying with the breath or any other movement, and yet the background is too dense, noisy, and poorly perceived for clear and complete formations to show themselves.
 
 <!-- page reader=303 pdf=327 -->
+<!-- Converter note: running header dropped: 'BEYOND FIRST PATH ("WHAT NEXT?") 303', page reader=303 pdf=327 -->
 
 Finding the fork in the road back to familiar meditation territory can now be quite tricky, and even if we do find the way back, the old territory is unlikely to be particularly appealing. Fruitions may arise, but they may do so in a way that is less reliable or certain. Suddenly, we are "on the ride" again, and will soon have to face the fullness of the next Dark Night with all its implications. It may even be more challenging than before, but could just as easily be less so. One friend of mine sailed through one Dark Night in about six minutes, and the next one took him many years. There is no way to predict durations or degrees of difficulty of the next big cycle of insight.
 
@@ -4423,6 +4718,7 @@ Things might proceed as follows. It seems certain that a cycle has been complete
 Unfortunately, this is a tough question, and one that cannot easily be resolved.
 
 <!-- page reader=304 pdf=328 -->
+<!-- Converter note: running header dropped: '304 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=304 pdf=328 -->
 
 We may think that we are now at a higher stage of realization that is clearly different from before, but the "magic numbers" four, five, ten, or however many stages of awakening you think there are, simply may not seem to apply to our journey. It can also happen that, with increased clarity and progressive deepening of our practice, distinct progress of insight patterns may seem to be repeating within each of the smaller units of the larger pattern of the progress of insight, very much in the way of fractals, as detailed earlier. Beware! Do not get fooled into identifying with these idealized stages as actually being "where you are". Fresh, luminous, transient textures and colors of space occur on their own. That is all.
 Try to perceive that directly rather than imagine that there is some continuous entity with some merit badge.
@@ -4438,6 +4734,7 @@ On the darker side, when we are unable to laugh at our deluded attempts to fix o
 
 A long-term view is very helpful, particularly if it paradoxically takes the pressure off and thus helps us to settle into what is happening right now. It will often not be clear which event was actually the new A&P or which event was really a new path until we have the benefit of a few more months or years of practice.
 <!-- page reader=305 pdf=329 -->
+<!-- Converter note: running header dropped: 'BEYOND FIRST PATH ("WHAT NEXT?") 305', page reader=305 pdf=329 -->
 We may experience many strange events, state shifts, insights, and profound openings, all of which can be very compelling for some period. However, there tend to be just a few of these memories that, on careful reflection, stand out in the mind as being significant and by which we can clearly mark permanent shifts in our fundamental relationship to life and the world.
 
 In the next part of this book, I will lay out some models of awakening that involve various numbers of shifts in understanding. We may be tempted, as I foolishly have been, to count the landmark events in our practice and try to correlate them with these models based purely on how many times they seem to have occurred. This is a set-up for trouble, so please learn from those of us who have done so the hard way, and do not try it, as tempting as counting paths can be. A vastly superior form of inquiry and investigation is to carefully examine anything that seems to involve a sense of a split, of a this and a that, particularly at the rate of one to ten times per second or even faster if you can pull it off. Which sensations seem to be the watcher, and which sensations seem to be watched?
@@ -4451,6 +4748,7 @@ Use the descriptions of the more reproducible of the models of realization that 
 You can beat yourself up if you think that it will help, though it rarely does. You can get bitter, though such responses tend to wear out their welcome. You can pump yourself up, dwelling on "your" imagined or real successes, though this tends to ring hollow soon enough. You can try to pretend you don't care what stage or level you have achieved, though eventually this gives itself away. However, when you feel you are done with these things, accept, learn, lighten up, and laugh! Repeat as necessary and then get back to investigating those sensations.
 
 <!-- page reader=306 pdf=330 -->
+<!-- Converter note: running header dropped: '306 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=306 pdf=330 -->
 
 All that said, for those who have made the mistake of making some claim they later realize is inaccurate, I offer the following from a post on the Dharma Overground, slightly edited:
 
@@ -4524,6 +4822,7 @@ which it will and perhaps often, members of the community who are dealing with a
 
 ties that these strange phases can cause won't have to deal with the additional stigma of feeling like people think we are freaks, losers, or knowing or unknowing charlatans when we face the likely outcome of blowing it and making some grand claim that didn't turn out to hold up over time.
 <!-- page reader=307 pdf=331 -->
+<!-- Converter note: running header dropped: 'BEYOND FIRST PATH ("WHAT NEXT?") 307', page reader=307 pdf=331 -->
 We will also get to benefit from the reality testing and other benefits that good dharma companions provide.
 
 Those wise dharma companions who supported us through admitting to error also get the benefits of living in a culture and community that is realistic and kind, such that, when they make their own mistakes, they can stay connected and be helped also, and you may be surprised at how much people who make mistakes like this can grow to be amazing practitioners and wise beings later. Much can be learned from falling down, and hopefully we will be lucky enough to have good and kind people around to help pick us back up such that we can later do the same for them or others.
@@ -4533,10 +4832,12 @@ This is the mark of a mature community of practitioners and it leads to more hea
 
 Speaking of models, states, and stages, here are some more ...
 
+<!-- Converter note: page dropped, page reader=308 pdf=332 -->
 <!-- page reader=309 pdf=333 -->
 
 ## Part V: Awakening
 
+<!-- Converter note: page dropped, page reader=310 pdf=334 -->
 <!-- page reader=311 pdf=335 -->
 
 ### MODELS OF THE STAGES OF AWAKENING
@@ -4553,6 +4854,7 @@ I will get right to the point and list the major general problems with most of t
 Some models assume predictable linear development, such that if you attain this, next you will attain that, and so on, with this and that being very specifically defined and always following an immutably linear path. I call this "the linear fallacy". It is not that there aren't some truths in these models, but there are generally problems as well, and all of the linear models I know of have possible exceptions that I have known of secondhand from my fellow dharma practitioners and some firsthand in myself.
 
 <!-- page reader=312 pdf=336 -->
+<!-- Converter note: running header dropped: '312 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=312 pdf=336 -->
 
 A related set of models are the models that assume there is only one true track along which people progress, usually defined by some specific dogmatic tradition, and these models generally either completely fail to acknowledge other models or disparage other models to some degree, making them more accurately "the one best and only track" models.
 
@@ -4569,6 +4871,7 @@ Some models assume that there is only one endpoint that is valid, final, or ulti
 If you look at the lives of the most accomplished students of the Buddha during his lifetime, such as Sariputta, Dhammadinna, and Moggallana, you will notice that they were much more specialists than they were clones, each having their own skill sets they were particularly good at, their own personalities, their own styles of presentation and emphases. <!-- Converter note: footnote 1 dropped --> Thus, we shouldn't expect practitioners today, who are often coming from significantly more diverse conditioning than those who studied with the Buddha, to be more homogenous than those early students were.
 
 <!-- page reader=313 pdf=337 -->
+<!-- Converter note: running header dropped: 'MODELS OF THE STAGES OF AWAKENING a 313', page reader=313 pdf=337 -->
 
 It is worth noting that I have fallen victim to believing all these fallacies to some degree at some point, though now don't completely accept any of them. Exactly how these fallacies do and don't apply is complicated. The problem is that many of them do get at something that can and does happen or something that is at least partly true with some qualifiers at points. As I introduce the various models, I will try to point out which of them I feel fall into each of these various traps and to what degrees some of those traps may not actually be traps but contain some valid truths.
 
@@ -4584,6 +4887,7 @@ I have experimented with adopting other views and found that they nearly always 
 
 It is not that I can't appreciate the traditions that realize that, since insight can arise on any object or quality of reality, those qualities of arising reality might as well be skillful, as this is a reasonable perspective. For example, if you are visualizing a field of buddhas and bodhisattvas who project their good qualities into your mindstream while you also try to see the essential nature of this luminous display, that can clearly be skillful practice.
 <!-- page reader=314 pdf=338 -->
+<!-- Converter note: running header dropped: '314 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=314 pdf=338 -->
 It is not that we can't operate on two fronts at once, that of insight and that of skillful content and profound meaning, and most people find themselves doing this in their practice anyway to some degree. However, as content is so tempting, and insight often so counterintuitive, many who try to do insight practices that also equally focus on specific qualities of content will stray far to the side of content and miss the insight aspects. So, I offer my perspective as a counterbalancing measure, not as some absolute injunction.
 
 Further, nearly all meditative practices and traditions are based at least to some degree on idealized views of how the specifics should be. Views so easily become reified, absolutized, and thus the temptation is to not investigate the sensations that make up thoughts about that view, but rather to imitate the ideal expressed in the content of that view. These traps are very easy for people to fall into. This attempt at imitative versus applied practice can seem so much like actual insight practice, but it is not.
@@ -4597,6 +4901,7 @@ Bill Hamilton had a lot of great one-liners, but my favorite concerned insight p
 Having said all that, the fact is that the models of the stages of awakening are out there and available. Even when they are not explicitly mentioned, they influence how people describe realization. Stronger practitioners routinely use various conceptual frameworks when engaged in the "shop talk" of meditation. Scientists are starting to try to figure out how to use various models to put people into categories that make for meaningful contrasting studies by various measures--from behavioral studies to studies using data collected with instruments such as fMRIs and EEGs--but unfortunately much of what they have to work with is far less than optimal.
 Thus, I have decided to try to work with some of the traditional problematic models so that they might be used in ways that help rather than harm.
 <!-- page reader=315 pdf=339 -->
+<!-- Converter note: running header dropped: 'MODELS OF THE STAGES OF AWAKENING a 315', page reader=315 pdf=339 -->
 This is more difficult than you might think and, as reality testing with MCTB1 has shown, routinely backfires.
 
 There are days I wish the terminology for awakening didn't exist, the models didn't exist, and the whole process was largely unknown to the ordinary person so that it would be less mythologized and aggrandized, thereby making conversations about it more down-to-earth and less triggering. I wish we could start over, strip away all the mythical trappings and alienating cultural elements, create simple, clear terms, and move on. The longer I do this, the more I appreciate why some of my teachers wouldn't talk about or use models at all in any explicit or defined way that I could tell, but I will bet, being humans with brains that can't help but think in patterns and reductive terms, that they had models they used to evaluate students' practices even if they didn't credit those models.
@@ -4609,6 +4914,7 @@ Before I get too far into the details, I should explain that the most essential 
 The mental models we use when on the spiritual path can have a profound effect on our journey and its outcome. Most spiritual practitioners have never really done a hard-hitting look at their deepest beliefs and assumptions about what "awakening" or "enlightenment" means or what they imagine will be different when they "get enlightened". Many probably have subconscious or largely unconscious psychodynamics and ideals that have come from sources as diverse as family dynamics, religious or non-religious upbringing, education or lack of it, cartoons, TV shows (Kung Fu comes to mind), movies, legends, 1960s gurus, music, magazines, media of all sorts, and countless other aspects of pop culture and the cultural and temporal milieu of which we are the inevitable conditioned products.
 More formal and traditional sources include the ancient texts and traditions of Buddhism, Hinduism, Taoism, Sufism, Kabbalah, Christianity, Western mystical traditions (Alchemy, Theosophy, A∴A∴ and other Golden Dawn-related traditions, such as the various strains of Wicca, etc.
 <!-- page reader=316 pdf=340 -->
+<!-- Converter note: running header dropped: '316 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=316 pdf=340 -->
 ), the ancient Greek mystery schools (including the fragmentary writings of those such as Heraclitus), and the non-affiliated or ambiguously affiliated teachers such as Kabir, Khalil Gibran, the Krishnamurtis (J. and U. G.), and many others.
 
 Modern fusion traditions, such as the various new versions of Buddhism and other traditions available in the West, also have a wide range of explicit and implicit ideals about awakening. Plenty of people also seem to take their personal higher ideals for themselves or for others that have arisen from hard-to-track sources and made these a part of their working, if usually poorly-defined or unidentified, models of enlightenment. There is also a strong tradition in the West of believing that awakening involves perfecting ourselves in some psychological sense, though this is also prominent in certain Eastern and traditional models as well in slightly different forms.
@@ -4623,6 +4929,7 @@ Attempting to do this across the various Buddhist traditions leads to endless ch
 I consider this attempt to make sense of the models to be just one addition to an old and ongoing tradition of attempting to reform the dogma and bring it back in line with verifiable truths, albeit one that is more specific and comprehensive than any that I have found. Each new culture, place, time, and situation seems to need to do this again and again, as the forces within us and society that work to promote models that are out of touch with the truth of things are powerful and perennial, with money, power, fame, ideals of endless bliss and pleasure, the enticing draw of the ideals of self-perfection, and the pernicious inertia of calcified or unquestioned tradition being chief among them.
 
 <!-- page reader=317 pdf=341 -->
+<!-- Converter note: running header dropped: 'MODELS OF THE STAGES OF AWAKENING a 317', page reader=317 pdf=341 -->
 
 In that same vein, this chapter is very much a situation in which I explicitly claim a very high level of realization, write as if what I have achieved is sufficient authority to write a chapter such as this one, and then present it as if this is a definitive text on the subject, enough to contradict significant portions of 2,500 years of tradition and the teachings and writings of countless previous and current commentators. The previous versions of this book contained the line, "While it is hard from my current vantage point to not believe this to be true, anyone with sense will read this chapter with appropriate skepticism, and this, as I see it, is one of the strengths of properly applied Buddhism and rational thought in general."
 That line needs revision, and explicit revision that compares it to the previous version. Here is something that I think is better than what I wrote before, and one day perhaps I will think this is wrong and write something else.
@@ -4635,6 +4942,7 @@ The Buddha asked people not to take his word at face value, but instead to do th
 Finally, to the models ... Here is a list of the basic categories of models that I use, though most traditions contain a mix of most or all of these. There are probably other aspects of the dreams of enlightenment that I have failed to address, but this list should cover most of the basic ones. I look at each of these as representing some axis of development, and basically all of them are good axes to work on regardless of what they have to do with enlightenment. That said, from what I have already written, it will not be hard to pick out my favorites. These are components that are typically put together to form more complex, traditional models, but looking at these specific parts of these compound models allows us to really get to the nitty-gritty of each of the more complex models.
 
 <!-- page reader=318 pdf=342 -->
+<!-- Converter note: running header dropped: '318 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=318 pdf=342 -->
 
 Non-Duality models: involve eliminating or seeing through the sense that there is a fundamentally separate and continuous centerpoint, agent, controller, watcher, doer, perceiver, subject, self, observer, or similar entity.
 
@@ -4673,6 +4981,7 @@ Biological models: those that relate to the degree to which realization transfor
 Radiance models: involve having a presence that is remarkable in some way, such as being unusually charismatic or radiating love, wisdom, or light.
 
 <!-- page reader=319 pdf=343 -->
+<!-- Converter note: running header dropped: 'MODELS OF THE STAGES OF AWAKENING a 319', page reader=319 pdf=343 -->
 
 Karma models: involve becoming free of the laws of reality or the causes that make bad things happen to people, and thus living a blessed, protected, lucky, or disaster- and illness-free life, or perhaps creating no new conditions that could lead to any possible suffering for anyone.
 
@@ -4706,6 +5015,7 @@ Like me, you have probably run into most or all of these ideals of awakening in 
 
 I will take on each model, relate each to a few of the traditions I'm familiar with, and try to make sense of where these ideals came from. I will also address which ones are realistic and helpful in our context and which are beautiful dreams that can either help you identify areas to work on or really screw up your spiritual quest if you are not careful.
 <!-- page reader=320 pdf=344 -->
+<!-- Converter note: running header dropped: '320 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=320 pdf=344 -->
 You will note that none of these model names so far come from any formal tradition. To relate them to the traditions, here is a list of some models from Buddhism:
 
 1. The four-path model from the Theravada, which involves becoming a "stream-enterer", second path ("once-returner"), third path ("non-returner") and then "arahant".
@@ -4730,6 +5040,7 @@ I may repeat this quote about the sense doors just being exactly themselves with
 So immediate! So practical! I just love it.
 
 <!-- page reader=321 pdf=345 -->
+<!-- Converter note: running header dropped: 'MODELS OF THE STAGES OF AWAKENING a 321', page reader=321 pdf=345 -->
 
 This non-duality model does not imply anything else. It promises nothing related to any other models, except in some loose way the fundamental perception models and the direct perception models that I will address shortly. The non-duality model is one of the most practical models for practice, in that it focuses on simply perceiving sensations as they are right now. For this reason, it is my favorite model.
 
@@ -4746,6 +5057,7 @@ There are those who think, "Now wait a second, there is non-duality, and then th
 
 I will talk more about the non-duality model as we go, and have already talked about it often in a less direct way. I present it first to serve as a foil or counterpoint to all the other models, and it is one of the only models that can withstand rigorous sensate reality testing without qualification or difficulty. Most of the other models contain some degree of truth in them, either literally or metaphorically, but this one you can hang your hat on all the way through your practice.
 <!-- page reader=322 pdf=346 -->
+<!-- Converter note: running header dropped: '322 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=322 pdf=346 -->
 This awareness develops gradually with some sharp jumps along the way, leading to the endless debates about the sudden versus gradual schools of awakening, a subject that will hopefully become clearer as we go, but probably deserves some mention here.
 
 #### THE SUDDEN SCHOOLS OF AWAKENING
@@ -4765,6 +5077,7 @@ Being that every single accomplished practitioner I have ever known has followed
 Most of the people I know who are deeply into this stuff have reported many shifts and experiences that were quite impressive for some period, but later revealed aspects that could still use some maturation or improvement.
 
 <!-- page reader=323 pdf=347 -->
+<!-- Converter note: running header dropped: 'MODELS OF THE STAGES OF AWAKENING a 323', page reader=323 pdf=347 -->
 
 #### THE DIRECT PERCEPTION MODELS
 
@@ -4779,6 +5092,7 @@ In that same vein, the mechanisms of attention, effort, mindfulness, investigati
 In fact, everything that seemed to be a distortion is itself more clearly perceived, but this lack of distortion is more than that, it is a relying on the bare sensations as being sufficiently representative of themselves such that substantially less "processing" of them is necessary. In this way, those processing elements that remain are now just part of the shimmering field of experience, and many of those processing elements don't occur anymore at all, as they don't need to, since the original things naturally represent themselves.
 
 <!-- page reader=324 pdf=348 -->
+<!-- Converter note: running header dropped: '324 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=324 pdf=348 -->
 
 The best result of this increased clarity is that when it is well-developed and locked in as the default mode of perception, reality naturally shows its true nature without any effort required to perceive it, what the Tibetans refer to as phenomena "self-liberating". There are many names for this way of perceiving things found in other traditions, but regardless of what you call it, I would highly advocate for trying to establish this way of perceiving sensations as the default, as the vivid freshness that results from this is remarkable and vastly better than other modes of reality perception.
 It is common for people to have glimpses of it along the way, and the memory of these experiences can help keep us not only motivated to practice, but also to point the way, and that way involves being meticulously attentive to whatever is going on and trying to perceive the bare sensations just as they are.
@@ -4798,6 +5112,7 @@ This way of perceiving cuts away a lot of boundaries and, when fully integrated 
 Related to the non-duality models (and basically an extension of some aspects of the direct perception models) are the fundamental perception models, which are also useful for practice.
 
 <!-- page reader=325 pdf=349 -->
+<!-- Converter note: running header dropped: 'MODELS OF THE STAGES OF AWAKENING a 325', page reader=325 pdf=349 -->
 
 I say "models" here because various traditions emphasize different qualities of phenomenal occurrence as being ultimate from a practice-oriented point of view. For instance, the Theravada uses the three characteristics of impermanence, suffering, and no-self, as you know well by this point. The Mahayana traditions (Tibetans specifically), may emphasize shunyata (emptiness of intrinsic existence), and the Vajrayana traditions may emphasize the union of bliss and voidness or space-like meditative equipoise. They may also talk about maha ati, mahamudra, rigpa, or express fundamental truths in some other way. I recognize these are complex terms that occur in specific practice contexts, and my treatment of these is superficial.
 My apologies to those well-schooled in these traditions who would have preferred more specifics here.
@@ -4814,6 +5129,7 @@ Specific perception models essentially state or imply that an awakened being wil
 It implies that rather than stopping a process, enlightenment is about becoming so fantastically alert that you see not only the true nature but also the specifics of every sensation that arises at all times, like some sort of perfect version of Sherlock Holmes. This is not even close to what happens in experience. While awakened beings will cycle through those stages, when mindfulness is low then each of those stages will present in a low-key way, and only for moments here and there will there be anything like that kind of hyper-intense awareness, though when enlightened beings are on retreat and/or powering the mindfulness and concentration, they can temporarily achieve something that resembles these high ideals.
 
 <!-- page reader=326 pdf=350 -->
+<!-- Converter note: running header dropped: '326 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=326 pdf=350 -->
 
 The specific perception models are another instance where practice instructions get turned into an ideal of what is supposed to happen in the same way as happens with the fundamental perception models. They become one more example of carrying the raft after we have crossed the river. Again, mindfulness comes and goes, sleep comes and goes (though the Tibetan teachings on dream yoga are very intriguing, more on that later), concentration comes and goes, various perspectives and perceptual thresholds parade through, and the cycles of the nanas continue on and on, with a few possible exceptions noted later.
 
@@ -4827,6 +5143,7 @@ However, if the specific perception models are a problem in this way, you haven'
 
 The first edition of this work is known for various things, including and perhaps particularly this section. Its revision will probably cause some consternation among some readers, perhaps praise from others, and very likely other reactions I haven't anticipated. My apologies if anything here seems contradictory to what came before, but this is my best attempt based on my current available data to make sense of what has been a hotly debated topic in my circles. It probably will produce more questions than answers, and those looking for something more definitive will have to look elsewhere.
 <!-- page reader=327 pdf=351 -->
+<!-- Converter note: running header dropped: 'MODELS OF THE STAGES OF AWAKENING a 327', page reader=327 pdf=351 -->
 It will hopefully frame the complexities and controversies in some way that will at least allow you to understand some of the basics of the discussion.
 
 Since I wrote the first edition of MCTB, I have had the privilege of meeting and conversing with many other dedicated explorers with much talent, long practice histories using a wide range of techniques, high standards, as well as high ideals about what practice might lead to. I got to be part of their adventures in some ways, sharing techniques and tricks with them as well as learning from them, and thus they became part of my adventures and explorations. Central to all of this is what to do with the emotional models, which promise some sort of emotional transformation, some elimination of certain emotions, or the elimination of all emotions entirely. Thus, before the main party begins, I add the following practical points:
@@ -4840,6 +5157,7 @@ At least they tried, whereas the Theravadins have barely tried in 2,500 years, a
 
 These emotional models basically claim that awakening involves some sort of emotional perfection, either gradually or suddenly, and usually make these ideals the primary criteria for their models of awakening, while often ignoring or sidelining issues related to clear perception of the true nature of phenomena. Usually these fantasies involve elimination of the "negative" emotions, particularly fear, greed, hatred, anger, frustration, lust, jealousy, restlessness, and sadness, but some claim to eliminate all emotions, period.
 <!-- page reader=328 pdf=352 -->
+<!-- Converter note: running header dropped: '328 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=328 pdf=352 -->
 At a more fundamental level, they promise the elimination of all emotional forms of attraction and aversion.
 
 As I am sure you can already tell, I am no fan of most of these models of awakening. In fact, I consider their creation and perpetuation to be basically evil in the good old "you should burn in hell for perpetuating them" kind of way. (Did I mention I was raised in the South, y'all?) However, as guidelines for trying to be kind and behave well (training in morality), I find them of real, but limited, inspirational value. I acknowledge the hints of truth they contain and also what a marketing ploy they are, and will attempt to make both aspects clear. This is not easy to do, and the dogma of the emotional models is so deeply ingrained in us all that shaking it can be the work of a lifetime even in awakened beings.
@@ -4854,6 +5172,7 @@ Doing this consciously, intentionally, as a systematic practice often provides s
 
 By this point, we are likely to be very, very familiar with our issues list. We might even write them down, sit down after deep insights, and bring them to mind in this new space one by one to see how they feel, how they perform, what is still sticky, what is less so, and so performance-test whatever it is we have learned on the cushion.
 <!-- page reader=329 pdf=353 -->
+<!-- Converter note: running header dropped: 'MODELS OF THE STAGES OF AWAKENING a 329', page reader=329 pdf=353 -->
 I realize that, by writing a paragraph like this one, I risk undoing the necessary counterbalancing of the emotional models. However, if our fundamental insights don't change something essential about the way we perceive and relate to what dwells in our human hearts, particularly the tricky bits, then more insights are called for and likely available with good insight practice. As one of my favorite meditation teachers, Sharda Rogell, once said, "Meditation is not about turning a human being into a stone. It is about turning a stone into a human being." (Is this an original saying of hers? I don't know, but she is the one who shared it with me.)
 
 There are some benefits to identifying and then skillfully moderating the inner processes and external manifestations of negative emotions while simultaneously being conscious and accepting of the fact that difficult emotions occur. Morality training is vast and contains many foundational practices, forming a skillful, albeit incomplete, solution to how to deal optimally with our unskillful emotional aspects. For example, in my work as a physician, I do my best to maintain professionalism and kindness in the face of various suffering patients and their myriad reactions (such as kicking, hitting, screaming at, and spitting on their care providers) to help defuse situations and maintain an atmosphere that is more conducive to good patient care and healing for all involved.
@@ -4866,6 +5185,7 @@ That said, all living examples whom I have encountered fail to live up to the hi
 Is it possible, as is sometimes argued, that people will for all the world appear to have emotions externally and yet not have any internally? While there is an outside chance that this may have occurred in someone, I truly believe it is just another form of hyper-sophisticated spiritually-induced blindness and rationalization, common things being common as they are, and there is no reason this couldn't be blended with genuine insights, as most of the people I know who claim this sort of thing have spent a lot of time practicing.
 
 <!-- page reader=330 pdf=354 -->
+<!-- Converter note: running header dropped: '330 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=330 pdf=354 -->
 
 #### THE THERAVADA FOUR-PATH MODEL
 
@@ -4883,6 +5203,7 @@ Does that make their actions ethical? Often not, obviously, though ethics is som
 The Theravada four-path model has four stages of awakening, namely first path : "stream enterer" or in Pali, sotapanna; second path: "once-returner" or sakadagami; third path: "non-returner" or anagami; and, finally, fourth path , which gets translated in various ways in various sources, with some including "perfected person", "holy one", "saint", or "conqueror" (one who has conquered the defilements that prevented the realization of nibbana), or arhat, arahant, or arhant, pick your favorite spelling, but I will use arahant, realizing that I used arahat in the previous version.
 The terms once-returner and non-returner have to do with issues relating to the dogma that those who have attained to second path cannot be reborn more than once before attaining arahantship, and certainly not in the lower realms (i.e.
 <!-- page reader=331 pdf=355 -->
+<!-- Converter note: running header dropped: 'MODELS OF THE STAGES OF AWAKENING a 331', page reader=331 pdf=355 -->
 hell realms, hungry ghost realms, or animal realms, see the "Samsara" Wikipedia article section on realms of rebirth, and/or Chögyam Trungpa's Transcending Madness for a discussion of the six realms), and that those who have attained to third path, if they do not attain to arahantship in this lifetime, will at worst be reborn in a heavenly realm where the conditions are optimal for achieving awakening.
 
 However, the core of the Theravada four-path model is the dogma that enlightenment involves progressively eliminating the ten defilements (also often called the ten fetters, and so this is sometimes called the "Ten Fetter Model"). In this model, stream entry eliminates the first three defilements: 1) skeptical doubt ; 2) attachment to rites and rituals; and 3) "personality belief", meaning belief in a separate, independently existing self. Second path attenuates the fourth and fifth defilements, usually translated as: 4) greed; and 5) hatred (or, more technically, attraction and aversion to everything that is not a jhanic state). Third path is said to eliminate those same fourth and fifth defilements, however translated.
@@ -4897,6 +5218,7 @@ Worse, people often take this definition, mix it in with their own insecurities 
 Another definition of ego is the formal psychological one put forward by Freud . In this definition, ego is the moderator between the internalized parents or police of the super-ego and the id's primal drives, those largely involving survival and reproduction. In this sense, ego is extremely important and should be cultivated consciously. This definition has to do with the more formal psychological concept of "ego strength", a strength that is very positive and necessary for the deep and often difficult personal growth that we all want for ourselves.
 
 <!-- page reader=332 pdf=356 -->
+<!-- Converter note: running header dropped: '332 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=332 pdf=356 -->
 
 One of the explicit requirements for entering intensive psychoanalysis (and intensive meditation for that matter) is highly developed ego strength, the ability to face our reality and dark stuff without completely freaking out. Thus, eliminating this form of "ego" would be a disaster.
 
@@ -4912,6 +5234,7 @@ The huge question is, how many of the monastics are really practicing deeply, re
 
 Due to this lack of realization found in so many monastics, they are chained to the texts, myths, and the ancient exaggerations, as well as the culture, seemingly doomed to indoctrinate and brainwash generation after generation of monks and nuns, practitioners, and devoted followers with their delicious poison, however benevolently intended.
 <!-- page reader=333 pdf=357 -->
+<!-- Converter note: running header dropped: 'MODELS OF THE STAGES OF AWAKENING a 333', page reader=333 pdf=357 -->
 What a freakish paradox that the meditative techniques and technologies that I consider among the most powerful and direct ever developed should come from a tradition whose models of awakening contain some of the worst myths of them all. I have sat with numerous arahants who were monks or former monks who just couldn't seem to overcome their indoctrination and so when giving dharma talks would occasionally mix in the junk with the gold when it was obvious they knew better from their own direct experience.
 
 Here's an example from one of my favorite, realized, arahant teachers who taught me a ton and to whom I am extremely grateful. Someone asked him, "Are you suffering?"
@@ -4929,6 +5252,7 @@ Stream entry does counter in some semi-intellectual way the sense that there is 
 
 Further, they know that awakening is possible and can be done in this lifetime, assuming they know they are awakened in the first place, which strangely not all awakened beings do. Those persons that encounter this understanding outside of established traditions may fail to recognize that what they have understood is called awakening, among other names. Regardless, stream entry is metaphorically understood as "the opening of the dharma eye", as contrasted with the "wisdom eye" of arahantship.
 <!-- page reader=334 pdf=358 -->
+<!-- Converter note: running header dropped: '334 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=334 pdf=358 -->
 These are simply poetic metaphors for some aspects of clearly perceiving things and don't refer to anything beyond those attainments themselves. I hesitate even to mention those terms, as I get all sorts of totally strange questions about them, as if they are some bizarre psychic or anatomic phenomena. They are poetic metaphors, not some extra eye on your forehead à la Lobsang Rampa. <!-- Converter note: footnote 6 dropped -->
 
 My real problem with the Theravada four-path model comes as soon as it starts talking about second path, that is, the attenuation of greed and hatred or attraction and aversion, and by the time it promises eliminating these in their ordinary forms, as they say occurs in third path, I think that a serious critique of their language and dogma is called for.
@@ -4942,6 +5266,7 @@ Accomplishing this is fundamentally a matter of direct sensate clarity about tho
 As these perceptual insights encounter old, outdated emotional patterns based on the previously poor way of perceiving reality, there can be transformation of those patterns.
 
 <!-- page reader=335 pdf=359 -->
+<!-- Converter note: running header dropped: 'MODELS OF THE STAGES OF AWAKENING a 335', page reader=335 pdf=359 -->
 
 This is a very tough topic to talk about and even harder to map. It certainly doesn't sell as well as saying, "Do these things, and you will be free from all negative emotions," or, worse, "We did these things and so are free from all negative emotions, and so you should worship us, give us donations, support our center, buy our books, give over power to us, think of us as very special, divine, or extraordinary, stand in awe of us, sleep with us, allow us to act like raving lunatics, etc." I think you get the picture. Thus, what really happens is that aspects of the misperception that seems to make specific categories and patterns of the causal, sensate field into a separate "self" are reduced and then stop.
 However, many of the traditions advertise eliminating negative emotions and the sensations of all forms of craving or aversion, even things like hunger and thirst. The two couldn't be more different, and yet they are described as the same.
@@ -4958,6 +5283,7 @@ Those of second path have now completed a new insight cycle. If they attained th
 By this point, many people--though certainly not all--have at least some understanding of the basics of the shamatha jhanas (assuming they are training in a tradition that can point those out), and these can be very fascinating. What they may be most bothered by is that, despite cycle after cycle of practice, duality remains the predominant experience most of the time.
 
 <!-- page reader=336 pdf=360 -->
+<!-- Converter note: running header dropped: '336 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=336 pdf=360 -->
 
 Their capacity to appreciate finer points of dharma phenomenology, such as sub-cycles, subjhanas, sub-nanas, and the like, will be generally superior to stream enterers, but there is a range and wide individual variation in phenomenological and analytical ability, both of which can be significantly improved by training.
 
@@ -4971,6 +5297,7 @@ Fascination with the concept of "rigpa" as well as related concepts such as "lum
 I get a moderate number of questions from people in the general territory of the first two paths about how to attain the next two paths, as they can begin to recognize rightly that they are missing something more fundamental that must apply to everything. Thus, I include here some advice that people have said was helpful to them for attaining third path. 1) Continue to practice directly perceiving sensations arise and vanish on their own everywhere in experience, however you can do that. Direct observation of all the complexity is better, though using noting to ease into unpleasant or disconcerting patterns of sensations can sometimes still be useful. Try to notice that all experiences occur in this moving space of experience.
 This may sound so simple that its profundity may be missed, but it is a key to awakening. 2) Going broad and through: what you are looking for is more spaciousness, more about dissolving a significant chunk of what seems to be observing, doing, controlling, analyzing, and the like. Take on more of the sensations that seem to make up "you" and those core processes. "Who am I?" practices may be of value here: pay attention to both who is asking the question, the answers that result, and where in space they occur.
 <!-- page reader=337 pdf=361 -->
+<!-- Converter note: running header dropped: 'MODELS OF THE STAGES OF AWAKENING a 337', page reader=337 pdf=361 -->
 Mindfully explore with natural curiosity how to dissolve the artificial boundaries that seem to delineate whatever seems to be "you" from everything else, meaning the rest of what happens in what seems to be space. Play around with investigating that moving line: how do you know what the edge is between what seems to be you and not you, viscerally, perceptually, vibrationally, texturally, geographically, volumetrically? Identify and become familiar with any qualities of experience or pattern of sensations that seem to really feel like "you", then notice the three characteristics of those patterns again and again, more times than you think you should have to.
 3) Regard your cherished ideals and the patterns of sensations that make up those ideals about what you think meditation practice will get you as more sensations to observe. If you can do this at the level of fluxing, shifting patterns of suchness, it is easier. Whatever level you find yourself at is the level that you can work with, as it is all the same from that point of view that includes whatever is going on as both practice and the foundation of realization, and knowing that simple fact can help a lot. This is a good time to check out Dōgen and his practice-enlightenment emphasis.
 Traditions that emphasize dangerous concepts such as "ground of being" might be more helpful now than they might have been earlier, if you can take them with an appropriately huge grain of salt and eventually see beyond them. <!-- Converter note: footnote 7 dropped --> 4) Really allow experience to show itself. Really allow luminosity to show itself. Really allow things just to happen as they do. Less control, more direct understanding of that natural unfolding, more noticing of how the sense of control occurs at all, what it feels like, how that set of textures and intentions sets up a sense that there is a "you" that is doing anything and how obviously wrong that is. Feel into what seems to be looking, asking, wanting, and expecting, and investigate all of that.
@@ -4978,6 +5305,7 @@ Do not do this forcefully. Instead, skillfully and subtly coax those patterns in
 Remember "The Exercise of the Spinning Swords". 5) Notice that you can't do anything other than what happens. Try. See how those patterns occur. Try to do something other than what happens. It is preposterous, but when you try it, there are patterns that arise, patterns of illusion, patterns of pretending, patterns that if you start to look at them you will see are ludicrous, laughable, like a kid's fantasies. Yet, that is how you believe you are controlling things, so try again and again to do something other than what occurs and watch those patterns of confusion and of pretending to be in control which arise, and you will learn something. This is an unusually profound point.
 
 <!-- page reader=338 pdf=362 -->
+<!-- Converter note: running header dropped: '338 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=338 pdf=362 -->
 
 I spent many hours exploring exactly what happens during attempts to do something other than what happens and found it high-yield. 6) Keep the six sense doors and the three characteristics in all their profundity as the gold standards for whether you are perceiving things clearly. In each moment that you aren't clear about these, notice why and debunk it right there, and then do it again and again and again. It always takes more repetitions of this process than people think it should, and so many get psyched out, when it might have been but a few more iterations of the process to have succeeded in locking in that way of perceiving things. 7) Feel the going out into new territory with its confusion, tedium, frustration, and creepiness as the prize itself.
 That which wants it to be known, mapped, predictable, certain, safe, and familiar, is part of what you need to see as it is. Perceive those patterns in the head, chest, stomach, throat, etc., as more shifting, fresh patterns. That freshness keeps you honest, keeps you really paying attention in that slightly violating, slightly personally taboo way that really helps in the end. 8) If you are familiar with the vipassana jhanas as living, familiar, felt perceptual modes, then realize that third path, due to the fractal strangeness of the mind, has elements of the third vipassana jhana to it. Third path is broad but there is something creepy about it, as it violates the center in a more intimate way than do the earlier paths.
@@ -4986,6 +5314,7 @@ The more you have a tolerance for something in that letting go through-to-the-bo
 There is also some element of this that is useful to realizing what third path is all about. It is not that the jhana is third path, or that third path is perfectly like these jhanas. It is that these jhanas do fill in some piece of the puzzle, which, when combined with insight, helps third path arise. 11) If you have the last two formless realms, Nothingness and Neither Perception Nor Non-Perception, enter them and leave them again and again and again. What remains of you when you are in these rarified states? What falls away when you enter them? What seems the same? What perceives them? You can't answer these questions for the eighth jhana, but it is very instructive to try.
 Further, that glorious post-eighth jhana junction point (P8JP) has some interesting power to it, and, after leaving the eighth jhana, asking deep, direct, perceptual questions about perception itself can be quite powerful.
 <!-- page reader=339 pdf=363 -->
+<!-- Converter note: running header dropped: 'MODELS OF THE STAGES OF AWAKENING a 339', page reader=339 pdf=363 -->
 What rearises when you leave them? What do they tell you about your typical impression that you must be a body, a mind, or even something perceived? Set intentions to answer these questions before you get into that territory and watch what happens! 12) There is something very immediate about third path. Thus, look for how a sense of time is formed in your experience. What does your mind do when you think a thought of past or future? How do those feel different? What is the difference in the qualities of sensations, in the way the head and eyes hold themselves, in where thoughts occur, in how they feel? Formally experiment with how a sense of time is created here and now, consciously, clearly, in this space, in this immediacy.
 This begins to create some of the frameworks of insight that will be very useful later. Read that sentence again and see how you immediately perceive the concept of "later"!
 
@@ -4999,6 +5328,7 @@ I completed around twenty-seven full, complete insight cycles with powerful A&P 
 
 It was only when I had gotten so sick of the cycles and realized that they were leading nowhere that I was able to see what has nothing to do with the cycles, which also wasn't anything except a strange untangling of the knot of perceiving them.
 <!-- page reader=340 pdf=364 -->
+<!-- Converter note: running header dropped: '340 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=340 pdf=364 -->
 The cycles, for better or worse, have continued just the same. Thus, there is not much point in counting cycles or paths, as they don't necessarily correlate well with anything beyond the first two or three, and issues of backsliding can really make things complex, as I explained earlier.
 
 Finishing up my revised four-path model, arahants have finally untangled the knot of perception, dissolved the sense of the centerpoint as being "The Center Point", and no longer experientially make a separate self out of the patterns of sensations that used to produce that sense, even though those same patterns of sensations continue. This is a different understanding from those of third path, and makes this path about something that is beyond the paths. This is also poetically called "the opening of the wisdom eye" (which, as mentioned, is not talking about any sort of additional eye or psychic eye or whatever, as some people seemed to extrapolate from my mentioning it without this qualifier in MCTB1).
@@ -5012,6 +5342,7 @@ Review cycles may recur many times during each period when perception is untangl
 Finally, the various cycles all converge, and the wisdom eye stays open from then on, the knot remains untied. Said another way, we cease to be able to perceive reality in a tangled state, and even everything that seemed tangled is now clearly perceived as intrinsically untangled without any other perceptual option. That being seen, nothing can erode or disturb the centerlessness of perspective. Done is what had to be done, and life goes on. That there are arahants who have flipped reality around to the centerless mode of perception but had it re-tangle, and that there are those who have opened it and had it stay open is rarely mentioned but worth knowing.
 
 <!-- page reader=341 pdf=365 -->
+<!-- Converter note: running header dropped: 'MODELS OF THE STAGES OF AWAKENING a 341', page reader=341 pdf=365 -->
 
 For the arahant who has kept the knot untangled, there is nothing more to be gained on the ultimate front from insight practices, as that axis of development has been taken as far as it goes. That said, insight practices can continue to be of great benefit to them for a whole host of reasons. There is much they can learn just like everyone else about everything there is to learn. They can grow, develop, change, evolve, mature, and participate in this strange, beautiful, comic, tragic human drama just like everyone else. They can integrate these understandings and their unfolding implications into their general way of being. Practicing being mindful and the rest still helps, since the mind is an organic thing like a muscle, and how we condition it affects it profoundly.
 These practitioners also cycle through the stages of insight, as with everyone beyond stream entry, so doing insight practices can move those cycles along.
@@ -5027,6 +5358,7 @@ One criterion that gets thrown around as primary for this "technical fourth path
 Thus, should you find yourself feeling "done", just watch how that unfolds over time and varies by the moment, as well as how that feeling responds to the challenges that life can bring. Keep an open mind, as I think that this attitude will likely help you more than being certain that the feeling of doneness will last forever or be something you can ride on. I also advocate that whenever that feeling of being "done" arises, you recognize it and make a conscious resolution to open to anything beyond it, just in case, as such resolutions have real power in this territory.
 
 <!-- page reader=342 pdf=366 -->
+<!-- Converter note: running header dropped: '342 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=342 pdf=366 -->
 
 I was blessed enough to be sitting at a lunch table with some of the grandmothers and grandfathers of the modern Western meditation teacher world one day, a truly accomplished and seasoned group of wisdom beings, and they all agreed that, whatever you think you have achieved, you should always keep practicing. There are so many axes of development that further practice can benefit. Further, if you are really "done" in the insight sense, no amount of inquiry can violate that, so inquire your ass off, just to be on the safe side, as it can do no harm and can do much good.
 
@@ -5043,6 +5375,7 @@ Since the term "technical fourth path" is out there, were I to define "technical
 By having this sort of take on what awakening is about (which I think is a pretty high standard), I have been accused of having very low standards. I think this standard is a very reasonable one, and if you think it is a low bar, then I would recommend attaining it and seeing how you find it, and wish you well on your journey beyond it to whatever else calls to you at that point. If you have already attained it, and it has held up for a while, drop me a line if you feel inclined, as it would be fun to talk about it.
 
 <!-- page reader=343 pdf=367 -->
+<!-- Converter note: running header dropped: 'MODELS OF THE STAGES OF AWAKENING a 343', page reader=343 pdf=367 -->
 
 So, now that we have talked about the Theravada path models, we should give some time to the related Indian Mahayana models.
 
@@ -5060,6 +5393,7 @@ Seriously, I have heard serious conversations between Buddhist practitioners wit
 
 Not only are the metaphors of the abilities of practitioners at each bhumi of the grandest variety, the bhumi models are fraught with other problems, as they assume simultaneous, synchronized development on numerous, largely unrelated developmental axes. I consider such notions a bit naive, and the bhumi models are among the most complex and intricate of the package models.
 <!-- page reader=344 pdf=368 -->
+<!-- Converter note: running header dropped: '344 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=344 pdf=368 -->
 However, like most of the teachings, they contain some very interesting points made in what I consider language that can be alienating and confusing to an untrained reader of this material. Thus, I recommend you check out the bhumi models cum grano salis, particularly if you want to understand Tibetan texts or do practices in that tradition and, unlike me, you should probably study it with an expert, rather than assume that your practices in one tradition qualify you to do a critique of someone else's tradition, a lesson I clearly have failed to learn even through long years of repeated error.
 
 One of the more common pastimes of us mappers is to try to correlate attainments across traditions and maps. This is seriously problematic, if often fascinating. It is not that useful insights, conversations, and thoughts can't arise from this sort of work, as they can. However, resolving the tensions between models and across Buddhist vehicles that rely on such totally different underlying paradigms and practices can lead to lots of bizarre and sometimes unhelpful conclusions.
@@ -5074,6 +5408,7 @@ The biggest problem with this model is that it delineates the exact number of em
 Somehow, no Tibetan teacher that I am aware of has since called into question the practical applicability of literal interpretations of that presentation. Perhaps this model works well in Tibetan culture to inspire unique levels of effort, but I am not convinced, and I do know that it doesn't always translate well to the West, which can be a bit concrete and literal-minded. Because of it you will hear Tibetan teachers occasionally say things like, "I don't know any living person who has reached beyond the first bhumi as traditionally described," which is acknowledging this odd problem of manifold manifestation, as well as the other truly fantastic criteria.
 
 <!-- page reader=345 pdf=369 -->
+<!-- Converter note: running header dropped: 'MODELS OF THE STAGES OF AWAKENING a 345', page reader=345 pdf=369 -->
 
 Aside from these problems, the texts that describe the bhumis make for very interesting reading if you can ignore the strangeness and appreciate the poetry, particularly in the middle stages of enlightenment. Our postmodern assumptions and paradigms, as well as some discomfort with myth, magick, metaphor, and how these might overlap with reality, likely impairs our ability to obtain nourishment from the nectar-filled petals of the bhumi models. That said, is the Tibetan tradition so weak and fragile that it can't go back and explain how its ancient, myth-heavy, poetic models have relevance to modern practitioners in straightforward terms? I truly look forward to that work being done, and I hope, as you likely do, that I am not the person to do it. In other words, game on!
 
@@ -5090,6 +5425,7 @@ Third path is "the path of seeing", and encompasses stream entry and/or the firs
 
 Some of the Indo-Tibetan Vajrayana models add a lot of nuance to discussions of the emotional models and to working with the emotional aspects of our lives and of our practice in general. These are models that say there are lots of emotional energies that occur and that they can be perceived and manifest in either the light of wisdom (perceiving their empty and compassionate aspects) or the confusion of dualistic ignorance.
 <!-- page reader=346 pdf=370 -->
+<!-- Converter note: running header dropped: '346 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=346 pdf=370 -->
 This paradigm is a very dangerous one to work with, as its glaring and oft-demonstrated shadow side is a lack of skillful restraint in the face of these emotions. But, if the model is used properly, it can really help cultivate a healthier, broader, and more accepting understanding of the world of feelings in general. Remember training in morality? I hope so, since if you are going to use this model, which I do advocate using in the right place and at the right time, you really need to keep up that side of formal practice or you are asking for serious trouble. The bodhisattva and Vajrayana ethics are beyond the scope of this book, but the point remains that strong ethics are critical if you are going to follow this sort of path.
 As with the five-path model, I recommend Alexander Berzin's outstanding multilingual website www.studybuddhism.com for reliable information on this conceptual material.
 
@@ -5103,6 +5439,7 @@ Suddenly everything was different, very different. The shift in my walking-aroun
 Let me pause here; before I finish my story, I need to set up some more terms, concepts, and models I haven't really talked about yet.
 
 <!-- page reader=347 pdf=371 -->
+<!-- Converter note: running header dropped: 'MODELS OF THE STAGES OF AWAKENING a 347', page reader=347 pdf=371 -->
 
 #### THE CONCENTRATION MODELS
 
@@ -5119,6 +5456,7 @@ These are traditional, canonical models and hold up moderately well to reality t
 I have had fun tinkering with the jhanas that I think correspond to these realms. Descriptions of these vary by practitioner, but here are my descriptions of two of them that I spontaneously ended up in past the eighth jhana, being another interesting option beyond that post-eighth junction point (P8JP) already mentioned. For the first one, take the bliss of the second jhana, the breadth of the fourth jhana, the sense of pervading presence of the sixth jhana, and then add a massive dose of gratitude, as if this is the gratitude jhana, as though something has gone so perfectly right and you can deeply and fearlessly feel appreciative of it.
 
 <!-- page reader=348 pdf=372 -->
+<!-- Converter note: running header dropped: '348 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=348 pdf=372 -->
 
 For the second one, extend the state out in a much more diffuse way, such that there is the more diffuse, cool bliss of the third jhana, add in something of the fourth jhana in terms of the evenness and breadth, and then add a massive dose of contentment and relaxation, like the most relaxed you would be during the best massage in the most perfect spa after the most satisfying day of your life. My experiments past those first two yielded contradictory results, but those first two should give you a sense of what this general territory can be like. These are remarkably healing, complete, pervasive, satisfying, and heartfelt states, and the descriptive "pure" applies quite nicely.
 Early on I barely noticed them and would jump as fast as I could from the eighth jhana to Fruition and the cessation of perception and feeling (described in just a bit). Now I know better and sometimes take the time to enjoy them. They write ease, beauty, clarity, well-being, and contentment onto the mind.
@@ -5132,6 +5470,7 @@ For the first one, I woke up from a nap before work and was lying on my arm. It 
 
 In the second, this feeling of the best, most intoxicating part of crushy love, like you might feel in junior high school, just showed up for no obvious reason without any specific person that it was taking as the object of this feeling. I took it and expanded it out to fill my whole body. It clearly had some second jhana elements to it, but it also had its own distinct qualities in terms of emotional feel. It is so helpful to notice that feelings we usually associate with specific people can be just states that we simply create out of nothing but the states themselves. Similarly, a vast range of states can be achieved by just inclining to any feeling we have ever felt and, if we practice well, we can learn to combine them in unusual and amazing ways to suit our various tastes.
 <!-- page reader=349 pdf=373 -->
+<!-- Converter note: running header dropped: 'MODELS OF THE STAGES OF AWAKENING a 349', page reader=349 pdf=373 -->
 This is obviously both a possible skillful exploration of the power of intention and attention, as well as possibly a trap for those who are more on the jhana-junkie end of the spectrum of personality types.
 
 The territory out there/in here seems to be limited only by our imagination and concentration ability. I have imagined staging a friendly contest among high-level practitioners to dream up states that are even better than the ones I know, so that we can play with attaining them and seeing if there are any limits to the thing. The list of all the exotic celestial or deva realms found in the old texts lends credence to the view that there might not be. I realize this may seem like a contradiction to earlier statements I have made about being able to master concentration practices absolutely. It is. Actually, the only axis you can master absolutely is the one people think is the least attainable, that of naturally perceiving all phenomena as they are.
@@ -5148,6 +5487,7 @@ This attainment cannot be said to be either a state or not a state, nor can it b
 
 We attain NS by fusing insight and concentration practices in a gentle way that is much less precise than if we wanted to attain Fruition, as well as much less concentration-heavy than we would use if we were doing pure jhana practice. I find it slightly easier to attain NS when reclining, but the first time I attained it I was sitting. We rise through the shamatha jhanas in a low-key way with some light awareness of their true nature (the three characteristics), and then enter the eighth jhana (Neither Perception Nor Non-Perception), and then emerge from that state to that magical post-eighth junction point from which we might also attain the pure abodes.
 <!-- page reader=350 pdf=374 -->
+<!-- Converter note: running header dropped: '350 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=350 pdf=374 -->
 Technically, in the old texts we find that there are a few other points of set-up that we might do before this, including to make sure that we are not going to die before the state ends, resolving to wake up if summoned by the sangha, and some other minor details, but I have not found them necessary.
 
 Sometime shortly thereafter, and without warning or a very recent premeditation, we may suddenly enter the cessation of perception and feeling, or we might not, depending on whether we have met the entrance criteria and are not inclining to anything else. Please note that previous interest in attaining this during the preceding days or weeks tends to increase the chances of this attainment occurring, as do resolutions just before starting the ascent from the first through the eighth jhanas. As we get better at attaining this, we can slip in the inclination (resolution, intention) to attain it after emerging from the eighth jhana and then forget about it before dropping in.
@@ -5162,6 +5502,7 @@ Please also note that, like Fruition, there is no experience at all during NS. T
 
 Unlike Fruition, we exit this attainment in the reverse way we came in, with mental formations arising first, quickly followed by physical and then verbal formations in the characteristic analogue way of the entrance and with the same timing, like throwing on a big dimmer switch in about one-third of a second.
 <!-- page reader=351 pdf=375 -->
+<!-- Converter note: running header dropped: 'MODELS OF THE STAGES OF AWAKENING a 351', page reader=351 pdf=375 -->
 After leaving this attainment, the mind tends to be a remarkable mixture of deeply peaceful while very clear, and our body tends to be very relaxed. The longer the attainment lasted, the stronger and longer-lingering this effect will be.
 
 I have found it to be by far the most impressive, long-lasting, and heavy of the afterglows of the various attainments, and have noted feeling the effects of it for up to about twenty-four hours afterwards. From my point of view, the whole point of attaining to NS (other than learning the level of control needed to attain to it, which has it own rewards for other avenues of spiritual development--and for just showing off and proving you can do it--is the amazing afterglow. Thus, I would not recommend attaining this immediately before entering into situations that require quick decisions or actions, such as driving in complex traffic. The texts say that we incline to solitude or quiet after attaining this state, and in general I agree.
@@ -5175,6 +5516,7 @@ One more little morsel for you brave adventurers ... I have noticed that the eas
 One word of warning: NS's afterglow is so extreme that it is easy to imagine that one has attained some new level of awakening, as the mind feels very, very different after NS has occurred, and residual hindrances and negative mind states may be very far away.
 
 <!-- page reader=352 pdf=376 -->
+<!-- Converter note: running header dropped: '352 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=352 pdf=376 -->
 
 Wait at least a few days after any dive into NS to see how those changes hold up in the face of the world before starting to draw any conclusions.
 
@@ -5192,6 +5534,7 @@ Thus, I branched out and started reading more broadly, poring through texts to t
 
 Those books were a very useful and empowering launching point for a project that would finally be completed some years later. My practice during those years often emphasized taking on just the whole sense field as object however it occurred with basically no agenda except that the field be known as it was, where it was, on its own, including any emotion, any thought, any mind state, anything.
 <!-- page reader=353 pdf=377 -->
+<!-- Converter note: running header dropped: 'MODELS OF THE STAGES OF AWAKENING a 353', page reader=353 pdf=377 -->
 That type of totally nondiscriminating wisdom which embraced the whole vast world of experience turned out to be extremely liberating. I personally think that would have been much harder to accomplish had I not tossed aside models that tempted me to mimic an emotionally repressed or robotic state.
 
 This way of viewing the path, in which all emotions are considered opportunities to bring light and wisdom to the way we perceive patterns of experience, also really helps in the Dark Night stages of any path, both before and after stream entry. Imagine that you are being given a thorough tour of your entire brain, heart, gut, body, the entire range of your life and sensate world, and, during that tour, you have the opportunity to bring awakening to each and every part of your reality, to hard-wire it into yourself, such that no matter what happens, the habit of clear seeing will naturally apply to that aspect of these natural occurrences.
@@ -5209,6 +5552,7 @@ This model basically says that awakening is about direct insight that progressiv
 
 The first understanding is that sensations are sensations, thoughts are thoughts, and this forms the basis of further inquiry. When we begin to see the universal characteristics of these sensations, our understanding grows.
 <!-- page reader=354 pdf=378 -->
+<!-- Converter note: running header dropped: '354 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=354 pdf=378 -->
 Knowing the whole sense field directly and completely can cause an entrance into Fruition through one of the three doors, which represents the first stage of awakening.
 
 When we appreciate the cycles of the process of awakening and have completed at least one more new progress cycle, we are at the next stage. When we begin to appreciate the emptiness, luminosity, centerlessness, agentlessness, etc. of phenomena in real time and this becomes the focus of practice rather than Fruition, this is the next stage. When the sense of the watcher, observer, subject, controller, doer, etc., is seen completely as it is and the knot of perception untangles, that simple, fundamental way of perceiving things is the next stage of awakening. When that untangling stays untangled, that is the next stage. As we integrate that understanding into our lives, we are at the next phase, though it is more an ongoing process than a stage.
@@ -5223,6 +5567,7 @@ Still, the more that emotions arise in an awakened mind, the more something in t
 However, anyone who thinks these highly qualified statements are anything like a vision of emotional perfection or the elimination of all negative emotions is not paying attention! That is the last thing I would want to imply. I merely wish to say that there is some increased clarity about our basic human experience, and this clarity can help, but that is all. That said, you would be amazed how angry, lustful, or ignorant some technically awakened beings can be, and they can still do all sorts of stupid actions based on these emotions, just like anyone else.
 
 <!-- page reader=355 pdf=379 -->
+<!-- Converter note: running header dropped: 'MODELS OF THE STAGES OF AWAKENING a 355', page reader=355 pdf=379 -->
 
 Here I would like to tell a little story, a summary and simplification of a situation that unfolded over a few years. I knew four people, three were friends of mine before all this began, and two were people whose practices I knew quite well. They all began following a teaching in which a person claimed to have eliminated all emotions entirely. These four were good people, strong practitioners, and appeared honestly inspired by a practice that seemed straightforwardly helpful: notice feelings as they arise, see what causes them and how they function, and notice how they seem to relate to a sense of a self, with an emphasis on bodily awareness of those feelings and a commitment to being very present all day long and enjoying being here now.
 
@@ -5239,6 +5584,7 @@ So ended an interesting saga, but the end result, at least from my point of view
 4) Strong, dedicated, intelligent practitioners can be led astray and confused by golden promises of the spiritual marketplace, just like anyone else, so keep reality testing your practices to see how they hold up.
 
 <!-- page reader=356 pdf=380 -->
+<!-- Converter note: running header dropped: '356 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=356 pdf=380 -->
 
 I know of a few other people (some of whom I have met, some by reports of good friends who have met them) who still claim to have eliminated all emotions (as well as nearly all thought), though those who have spent time with them all say that they still appear to have emotions, and can be moody, snippy, arrogant, and the like, just as anyone else can. Can I be certain I know exactly what is going on with them regarding their internal experience? Obviously not. Am I very skeptical? Yes, I am. However, in the interest of fairness, I present these examples just so that you can do your own research and realize that there is still controversy about this. Best of luck sorting it out for yourself.
 Regardless, the ability to modulate responses to emotions skillfully can sometimes give the impression that these emotions have been attenuated or eliminated, but that ability and emotional elimination are not the same thing.
@@ -5255,6 +5601,7 @@ The list is remarkably long of awakened individuals who have bitten the proverbi
 That so many intelligent individuals have such a hard time sorting all this out, instead putting a spin on, rationalizing, enabling, justifying, protecting, and defending the often dangerous behavior of countless teachers and spiritual leaders is truly mind-boggling, until you consider its parallels in the leadership that countries with the capacity to end most life on the planet choose for themselves, and suddenly it is less surprising. There are many schools of thought on this issue, and I will give them formal names here, though in reality, they don't think of themselves this way.
 
 <!-- page reader=357 pdf=381 -->
+<!-- Converter note: running header dropped: 'MODELS OF THE STAGES OF AWAKENING a 357', page reader=357 pdf=381 -->
 
 "The partway up the mountain school" essentially believes, "Those who screwed up and caused a scandal were only halfway up the mountain, only partially awakened, as anyone who is really awakened couldn't possibly have done those terrible things." While clearly some were only partially enlightened, or perhaps not enlightened at all in the technical sense, a number who screwed up clearly knew and know ultimate reality inside and out, and so this model misses many important points.
 
@@ -5275,6 +5622,7 @@ That said, the ability to see things as they are does allow for the possibility 
 - their cultural upbringing and the social conventions and mores created by it.
 
 <!-- page reader=358 pdf=382 -->
+<!-- Converter note: running header dropped: '358 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=358 pdf=382 -->
 
 You will notice that this is quite a realistic list. Thus, the dogmas of the standard action models, while containing a few grains of truth, are simply wildly inaccurate, and generally represent some of the most questionable of the models of enlightenment.
 
@@ -5292,6 +5640,7 @@ Very closely related to the action models are those models that imagine that enl
 
 However, the ideals that people have around right speech almost always conform to their own personal vision of exactly what proper speech and etiquette are and how everything should be said, ideals that are part of their own individual and cultural conditionings, which vary widely.
 <!-- page reader=359 pdf=383 -->
+<!-- Converter note: running header dropped: 'MODELS OF THE STAGES OF AWAKENING a 359', page reader=359 pdf=383 -->
 Chances are slim that any two people, even awakened ones, would agree on exactly what would be the perfect thing to say and the perfect way to say it in any given situation, and that also includes awakened beings. Styles of communication, agendas, and goals for speaking vary widely. There is little chance that you will understand exactly what someone else is trying to accomplish when they say something, and even less of a chance that anyone will always know exactly how someone will interpret what they say.
 
 I am a big fan of the moral training in right speech. Here are some key features of training in right speech: abstaining from lying, divisive speech, abusive speech, idle chatter (SN 45.8), and speaking at the right time, speaking truth, speaking kindly and helpfully with a mind of goodwill (AN 5.198). That said, plenty assume that success in insight training will necessitate success in right speech training, and this is unfortunately not the case.
@@ -5309,6 +5658,7 @@ It is again disappointing, but that is the way of the internet, as well as the r
 
 On a related topic, awakened beings are often believed to have various kinds of magickal powers, typically extraordinary ones, and thus we have the powers models. The converse of this is the belief that people who have extraordinary powers might be, or must be, awakened.
 <!-- page reader=360 pdf=384 -->
+<!-- Converter note: running header dropped: '360 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=360 pdf=384 -->
 However, the relationship between the powers and fundamental insight is tenuous, though not nonexistent. Psychic powers come out of shamatha or concentration practices, particularly the fourth shamatha jhana, though they may arise as well in the stages of the Arising and Passing Away, High Equanimity, and sometimes in other stages and states. Some people just seem to have them regardless of their concentration or insight abilities. I have provided a more detailed discussion of the powers later, but if you are curious you could jump to Part Six now.
 It is strange to talk about the powers models when I haven't even really talked about the powers yet, but this odd order of things is a cunning and calculated move to keep people reading who would long ago have gone into some internal emotional spasm due to the stuff that I cover in Part Six.
 
@@ -5323,6 +5673,7 @@ In nearly the same vein as the powers models are the energetic models. They tend
 The various traditions can't even agree on how many chakras there are (usually there are either five or seven, but other systems exist), much less the rest of the details of what colors mean, what the chakras look like, which channels and centers are related to what, and the like.
 
 <!-- page reader=361 pdf=385 -->
+<!-- Converter note: running header dropped: 'MODELS OF THE STAGES OF AWAKENING a 361', page reader=361 pdf=385 -->
 
 I have noticed that these experiences are very scriptable, meaning that our concepts of what is supposed to be happening can influence what we perceive in these areas. These models also leave much to be desired, and generally, as in the powers models, are referring to experiences that happen in the A&P and the fourth jhana. It is not that I don't think we should practice in a system that uses certain colors or numbers of chakras, as those can be great practices, but I do critique those who are sure that every awakened being will look just like the model they have in mind.
 
@@ -5340,6 +5691,7 @@ The sleep models generally relate to either sleeping less or being awake in some
 
 More interesting than those effects are the possibilities of being awake in various ways during sleep. Lucid dreams and out-of-body travel are two commonly described effects, though many people who aren't technically awakened also have these experiences.
 <!-- page reader=362 pdf=386 -->
+<!-- Converter note: running header dropped: '362 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=362 pdf=386 -->
 However, some dreams can show aspects of how awakening persists in the dream stage. I remember a dream in which I was giving a dharma talk. During the talk, I was putting about half of my attention on noticing the awake, centerless, luminous field of experience, just like what happens when I notice it when awake.
 
 Taking the awake-during-sleep theme further, we have those who have developed the ability to stay conscious in some way throughout the night and not drop into unconsciousness or deep sleep at all. I personally haven't managed this, though I haven't emphasized those practices in my own training so far. Some models of awakening use some of these unusual sleep effects as part of their endpoint criteria.
@@ -5355,6 +5707,7 @@ When you consider these, the concept of specific knowledge gained by merely seei
 
 The only specific thing I did gain a little insight into was the beauty of differential equations that discuss the oscillation from the imaginary quantities (potential) to real quantities (manifestation), but that's about it. Other than a bunch of direct knowledge of how the mind works and a whole lot of knowledge about what a load of crap most religious and mystical dogma is, and that includes much Buddhist dogma, I didn't really get any specific knowledge of anything else.
 <!-- page reader=363 pdf=387 -->
+<!-- Converter note: running header dropped: 'MODELS OF THE STAGES OF AWAKENING a 363', page reader=363 pdf=387 -->
 So much for that idea!
 
 #### THE PSYCHOLOGICAL MODELS
@@ -5371,6 +5724,7 @@ Further, it is oh-so-easy to imagine that the teachers on the front cushions cou
 It is just so easy to project all kinds of wondrous qualities onto them when the dream is so nicely laid out, the opportunities for reality testing so few, and the amount of transference and countertransference out there is simply huge.
 
 <!-- page reader=364 pdf=388 -->
+<!-- Converter note: running header dropped: '364 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=364 pdf=388 -->
 
 As an aside of great importance: anyone working with meditation teachers or teaching meditation should read up on projection, transference, and countertransference, as these fly thick and fast in the world of meditation just as they do in psychology (and basically all other human interactions). Want to perform a not-so-fun experiment that teaches you hard lessons about what ordinary adults can do and say when they get caught up in projection and transference? Write a book called something like Mastering the Core Teachings of the Buddha, call yourself something such as an arahant, and watch the projection and transference fly despite your best attempts to bring things back to earth in that very book. Ah, good times ...
 
@@ -5392,6 +5746,7 @@ Most Buddhist practitioners whom I know have something like one or more of the f
 
 What is so ironic is that awakening is hard but clearly not impossible, and not nearly as impossible as achieving psychological or emotional perfection. In fact, seeing sensations clearly enough to see that they are all just happening--coming and going--is extremely straightforward once you finally realize that this is what you are supposed to be doing.
 <!-- page reader=365 pdf=389 -->
+<!-- Converter note: running header dropped: 'MODELS OF THE STAGES OF AWAKENING a 365', page reader=365 pdf=389 -->
 Further, when I think back on all the things I have done, including going to medical school, working as a volunteer for a year in India, and finishing an emergency medicine residency, I must say that what I went through to get those things was significantly more work than it took to get to stream entry and even arahantship.
 
 It is not that getting stream entry was easy, just not as hard as plenty of other things I have done. I attribute my success to a vast array of factors, but two that are relevant here are a tolerance for pain and having a good working model that I was willing to modify as data from the experiment swamped prior hypotheses. That model was one that was blissfully free of the notion of emotional or psychological perfection. Psychological growth and maturation are reasonable things to aspire to and cultivate, but exaggeratedly high ideals involving notions of perfection are damaging and toxic to most practitioners, as reality testing has shown again and again.
@@ -5404,6 +5759,7 @@ I had all kinds of stuff to deal with and still do. Despite this, through good i
 
 A subset of the psychological models is the specific issues model, which says that we must completely work out each of our issues along the way and that progress is essentially a countdown to having no issues at all, whatever that means. It is true that attaining a sufficiently wise and functional perspective on some issues can facilitate having a better life and also mastering insight practices.
 <!-- page reader=366 pdf=390 -->
+<!-- Converter note: running header dropped: '366 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=366 pdf=390 -->
 It is also true that insight practices can sometimes shed valuable light onto and improve our perspective on specific issues as we go along.
 
 However, I do not accept the notion that we simply eliminate some personal numbered master list of our issues (as understood in the standard pop-psychological sense) one by one and when we are done that is it. That model places the focus so totally in the realm of content that it is hard to imagine anyone really understanding the direct clarity that comes from insight practices if they are working with that sort of a model. I have yet to meet anyone who could possibly be said to be anything resembling "issue-free" no matter how much successful practice they have done.
@@ -5426,6 +5782,7 @@ tion remaining over what that influence might be. We used to discuss this often,
 including: 1) People with different models of awakening might achieve different results. (The more I practice and get to know people's practices well, the more I realize there are some real individual variations on some of the general themes. That said, there are also commonalities to how most human brains function.) 2) People with different models might achieve the same thing but describe it differently. (I like this one more than the first.) 3) Some combination of 1) and 2).
 
 <!-- page reader=367 pdf=391 -->
+<!-- Converter note: running header dropped: 'MODELS OF THE STAGES OF AWAKENING a 367', page reader=367 pdf=391 -->
 
 4) People might fail to achieve results but be scripted to report or believe that they had achieved something in line with their own working model. This is a common occurrence, one that I have observed in myself more times than I can count and also in the practice of many other fellow dharma adventurers. Bill would often mention people's ability to self-hypnotize into semi-fixed states of delusion. He had a long run of hanging out in scary cult-like situations with psychopathic teachers and friends and got to observe this firsthand in himself and others: see his book Saints & Psychopaths for more on this.
 5) People with different models and techniques might have very different experiences of the path along its way: this is clearly true in some aspects, and yet the universal aspects of the path continue to impress me with their consistency and reproducibility regardless of tradition.
@@ -5442,6 +5799,7 @@ Given those assumptions, the question I ask is: have you simply stopped calling 
 The terminology that I am familiar with involves seeing thoughts as they are, thus having them be just a very small and transient part of the natural, causal field of experience. However, please realize that, since thoughts can only be experienced as aspects of the other five sense doors, then labeling thought as thought is also just an abstraction and just as arbitrary as is labeling the other five sense
 
 <!-- page reader=368 pdf=392 -->
+<!-- Converter note: running header dropped: '368 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=368 pdf=392 -->
 
 doors as such. These are simply convenient designations (thoughts) for the sake of discussion. When one notices that all things that simply arise causally, including those sensations that may
 
@@ -5487,6 +5845,7 @@ I have met a few people since then who also claim to have a marked reduction in 
 
 The important counterpoint to my points about thoughts is that most people start out filtering way too much of reality through the narrow channel of linear thought, not at all realizing that the full richness of reality is already happening and being perceived. For instance, when basically everyone starts meditating, they only count as clearly perceived those things which they made a conscious and deliberate mental intention to perceive clearly, as they associate perception with the after-image, the mental impression, and memories.
 <!-- page reader=369 pdf=393 -->
+<!-- Converter note: running header dropped: 'MODELS OF THE STAGES OF AWAKENING a 369', page reader=369 pdf=393 -->
 Basically, they are mistaking the mental impression that follows the perception of the raw data (sight, sound, smell, taste, touch) of each phenomenon to be the recognition of that phenomenon, not realizing that the phenomenon that the mental impression was made from already illuminated itself just fine where and as it occurred. Further, the mental impressions themselves are just part of this same direct richness. When the full, rich, direct field of sensate reality begins to stand on its own without this strange need to create some after-image before we are satisfied that we perceived something, this is the development of profound awakened wisdom, and is part of the hints of truth found in the thought models.
 
 #### THE GOD MODELS
@@ -5500,6 +5859,7 @@ The problem comes for those who believe in "God-free zones", that is, those plac
 This is too bad, because if they did, they would have a good working model for realizing that this is it, and so we are back to my original, simple, excellent premise and test for good models of awakening.
 
 <!-- page reader=370 pdf=394 -->
+<!-- Converter note: running header dropped: '370 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=370 pdf=394 -->
 
 Here's how this works: if you believe that you are trying to see God, and you believe that all creation is a manifestation not just created by God, but in fact is God, then you are back to basic insight practices: seeing the sensate world exactly as it is, because there you will find ultimate reality, or "God", if you want to call it that. When the centerpoint is seen through by your careful investigation of all these sensations, or all the aspects of God, then all that is left is just these sensations as before, that is, all this God.
 Thus, if we are willing to believe in an omnipresent God, then by truly, deeply, directly perceiving all sensations to be just part of the causal, natural unfolding of what they label God, all the boundaries between self and other can be seen through, and the phenomenal world is left doing its divine thing, thus the practitioner realizes they always were part of God, in a sense, and there is no will but God's, and all knowledge is God, though these designations are merely terminological one way or the other.
@@ -5515,6 +5875,7 @@ Directly related to the God models are the unity models, those that promise a pa
 The general problem is that we half-imagine the model and don't take it to full, actual, direct, experiential unity of the field, a field that is transient, just happening on its own, and not artificially divided into self and other, but just fluxing textures, qualities, and aspects, all the way through. Unity tends to imply numerous problematic ideals, such as stability, as in some stable, solid connection between a stable "I" and a stable everything else. It also tends to imply a duality, paradoxically, in that we imagine that we will be here as this defined and fixed entity that is experiencing unity.
 
 <!-- page reader=371 pdf=395 -->
+<!-- Converter note: running header dropped: 'MODELS OF THE STAGES OF AWAKENING a 371', page reader=371 pdf=395 -->
 
 Experiences that people describe as "unitive" are relatively common in certain stages, most commonly the A&P and Equanimity, as well as in the fourth, fifth, and sixth jhanas, though they can occur at other stages also, so if you have some transient experience of those, consider the context and its other aspects and see if it fits with one of those. Even Mind and Body , when it hits hard enough, can feel extremely unitive in some wondrous way, though this is not nearly as common as when in the A&P and Equanimity. Each of these is a partial unity, a taste of something unitive, and it can be profound and point out hints of something more that is possible.
 
@@ -5531,6 +5892,7 @@ Many of the juvenile and tedious disputes between the various insight traditions
 When experience is simply the experience, that is profoundly straightforward, and much less odd than the various confused and confusing interpretations of no-self and true self would seem to indicate.
 
 <!-- page reader=372 pdf=396 -->
+<!-- Converter note: running header dropped: '372 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=372 pdf=396 -->
 
 At their very skillful best, true self and no-self teachings are talking about the same thing, just from different perspectives. In short, when the artificial boundaries and misperceptions fall away, there is just what is happening. You could say in some strange way that all this was "you", or you could equally state that the whole field was "not you".
 
@@ -5545,6 +5907,7 @@ The huge yet subtle difference is that this will be known directly, clearly, pal
 
 As stated before, there are physical phenomena and mental phenomena, as well as the "consciousness" or mental echo of these, which is also in the category of mental phenomena. These are just phenomena, and no phenomenon is a permanent, separate self, as all phenomena change and are interdependent; they manifest where they are without any observer of them at all. The boundaries that seem to differentiate self from not-self are arbitrary, conceptual, and not the true nature of things.
 <!-- page reader=373 pdf=397 -->
+<!-- Converter note: running header dropped: 'MODELS OF THE STAGES OF AWAKENING a 373', page reader=373 pdf=397 -->
 Put another way, this utterly transient sensate reality is intimately interdependent and non-dual.
 
 Related directly to the problems with true self teachings, there also seems to be something people call various things such as "awareness", but awareness is not a material phenomenon, and therefore not localized, so even to say "there is also awareness" is already a tremendous problem, as it implies separateness and a permanent existence where none can be found. Terms and concepts like "I" and "awareness" are conventional, expedient, and helpful for relative, ordinary work.
@@ -5559,6 +5922,7 @@ We might be tempted to call what we wish to be there, either as some perpetual a
 Neither is quite true, though both perspectives can be temporarily useful in very specific contexts and dangerous in others, and finally we have to come to something that is actually much simpler than the term "awareness" generally implies, nothing more than just the sensations themselves, much more fundamental and yet more ordinary than anything grand that those terms would suggest, "Bubba" obviously excepted.
 
 <!-- page reader=374 pdf=398 -->
+<!-- Converter note: running header dropped: '374 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=374 pdf=398 -->
 
 If you find yourself adopting any fixed idea about what we are calling "awareness" here, try also adopting its logical opposite to achieve some sense of direct inquisitive paradoxical imbalance that shakes fixed views and points to something beyond these limited concepts. This is incredibly useful advice for dealing with any teachings about "ultimate reality". I would also recommend looking into the true nature of the sensations that make up philosophical speculation and all sensations of questioning, as that more direct inquiry gets much more quickly to the answer.
 
@@ -5572,6 +5936,7 @@ As the illusion of duality is just an illusion, when perception is well-develope
 Until we have a lot of fundamental insight, the sense that duality is true can be very compelling and can cause all sorts of trouble. We extrapolate false dualities from sensations until we are very highly awakened. Similarly, the more unitive experiences we may have can be so compelling that we yearn for an idealized (solidified, real, abiding, permanent) version of them to be "The Answer". However, now we have a very practical gold standard: if it still seems that any patterns of sensations habitually fail to reveal their true nature automatically, and thus falsely imply a duality or a unity, then those sensations are what must be investigated carefully to understand all this for yourself directly.
 
 <!-- page reader=375 pdf=399 -->
+<!-- Converter note: running header dropped: 'MODELS OF THE STAGES OF AWAKENING a 375', page reader=375 pdf=399 -->
 
 As both unity and duality clearly fail in the face of such lenses as logic, physics, and deep investigation, the term non-duality has value, and yet obviously it is an inherently paradoxical term, one that confounds reason and our current experience of reality until we are truly accomplished insight practitioners. If we accept the working hypothesis that non-duality is true, then we will be able to continue to reject both unitive and dualistic experiences as being some final answer and continue to work towards awakening, which sees through both of these as limited and missing something critical about the sensations that make them up. This is probably the most practical application of discussions of no-self and true self.
 
@@ -5604,6 +5969,7 @@ On a completely different track we have the physical models, which tend to invol
 
 Numerous pop culture sources make us associate interesting physical qualities or ideals with spirituality, particularly yoga magazines and martial arts movies. There is not much more to say about these models other than that they are amusing and completely inaccurate.
 <!-- page reader=376 pdf=400 -->
+<!-- Converter note: running header dropped: '376 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=376 pdf=400 -->
 We may imagine that awakening somehow involves impeccable physical health, or that awakening or insight practice may cure some illness or other adverse condition, but I wouldn't bank on anything like this at all.
 
 That said, my friends who regularly do practices like yoga and tai chi do tend to look good, and this only makes sense. However, this is not related to ultimate realizations except peripherally in that those practices involve mindfulness and if done well can lead to real insights. Does the reduction in cortisol levels that can happen through mature practice reduce some of our needless stress reactions to situations and improve our health in some way? Probably, though more data is needed. Is awakening on its own likely to give you forty teeth and freakishly long arms, or a yoga-butt for that matter? Obviously not.
@@ -5624,6 +5990,7 @@ Then there are the models that fall somewhere in-between science and fiction, an
 
 If awakened beings experience the physical sensations of hunger, is that desire? If awakened humans exhibit physical sexual arousal in response to various stimuli, is that lust? If awakened humans experience bursts of adrenaline in response to sudden danger that transforms muscular, cardiovascular, and brain function in the standard, predictable, mammalian ways, is that anger or hostility?
 <!-- page reader=377 pdf=401 -->
+<!-- Converter note: running header dropped: 'MODELS OF THE STAGES OF AWAKENING a 377', page reader=377 pdf=401 -->
 If awakened humans are startled in response to a sudden jarring stimulus, is that fear? If an awakened human is sleep-deprived, circadian-rhythm-disrupted, sick, or poisoned, can they get grumpy, and is this irritation? If an awakened human is subjected to strong mind-altering substances and they exhibit what we might think of as suboptimal behavior, what does that say about their awakening? When some old monk with pudendal nerve damage (from extensive sitting), low testosterone, neuropathy from diabetes due to a rice-heavy diet with little exercise, and pudendal vascular disease finally can't get an erection anymore, does that mean that all awakened men can't get erections? <!-- Converter note: footnote 9 dropped -->
 
 These are the sorts of fascinating questions where the interface between ancient ideals and modern conceptions gets interesting and often where reality testing of some of the less realistic ideals from ancient times breaks down. Said in more traditional terms, what is the difference between a kilesa or defilement and what is just the natural, unavoidable consequence of having been born human? To what degree can you transform human biology and to what degree is realization about transforming the perception of and relationship to human biology?
@@ -5639,6 +6006,7 @@ When the experiments are finally done, which I assume they will be if we don't b
 
 I am going to wax a bit personal in the biographical section that comes later and give you my summary of what awakening has and hasn't done regarding my experience of the physiological transformation of this particular mammal, as this is what I can speak of the best.
 <!-- page reader=378 pdf=402 -->
+<!-- Converter note: running header dropped: '378 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=378 pdf=402 -->
 Obviously, we are now at the level of individual case study data rather than broad prospective population-based data, but it will have to do for our purposes here until we have something better. I will draw on the datapoints of some of my advanced meditator friends who have corroborated some of my observations, so we are at least to the level of an informal case series. As a scientist with an MD and an MSPH in Epidemiology, I am disappointed that this is the quality of data I have access to. Still, it is better than much of what has come before.
 
 #### THE RADIANCE MODELS
@@ -5665,6 +6033,7 @@ By craving's ceasing freed. Having known this all
 For myself, to whom should I point as teacher?
 
 <!-- page reader=379 pdf=403 -->
+<!-- Converter note: running header dropped: 'MODELS OF THE STAGES OF AWAKENING a 379', page reader=379 pdf=403 -->
 
 I have no teacher, and one like me
 
@@ -5707,6 +6076,7 @@ In short, he says he has accomplished something remarkable, and asserts that he 
 
 In case anyone is wondering, I am a huge fan of the Buddha. I apologize if my parsing his purported and translated words through a hyper-analytic and reductionist postmodern filter comes across as disrespectful or in some other negative way. Might the Buddha's choice of words, metaphors, and similes have worked perfectly in that context, inspiring practitioners to excellent practice without undue confusion?
 <!-- page reader=380 pdf=404 -->
+<!-- Converter note: running header dropped: '380 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=380 pdf=404 -->
 This is entirely possible. However, today, as his words have come down to us translated into this cultural context over 2,500 years later, the results are often delusional chaos.
 
 I put textual selection and commentary here merely to demonstrate that we have lots of places in the Buddhist texts from which we can draw various conscious or subconscious models of awakening, not all of which are helpful. Still, the Buddha inspires the heck out of me, and you gotta appreciate his purported moxie! I recognize that systems of thought and practice that may not be helpful in our current cultural context might have been very skillful and appropriate in another cultural or temporal context, and bringing the East to the West has shown this in abundance.
@@ -5724,6 +6094,7 @@ Karma models involve the promise that somehow realization eliminates, exhausts, 
 However, if we look at the life of the Buddha who, by definition, is as awakened as you can get in Buddhism, lots of unpleasant events happened to him, at least according to the texts.
 
 <!-- page reader=381 pdf=405 -->
+<!-- Converter note: running header dropped: 'MODELS OF THE STAGES OF AWAKENING a 381', page reader=381 pdf=405 -->
 
 He had chronic headaches and back pain, got illnesses, was attacked by bandits, and was the target of others' assassination attempts. <!-- Converter note: footnote 10 dropped --> His own order broke into warring factions, people harassed him, and on and on. Thus, even the Buddha, after his awakening, was not free from adverse experiences, and so it would seem naive to assume that we would be. <!-- Converter note: footnote 11 dropped -->
 
@@ -5740,6 +6111,7 @@ Perpetual bliss models focus on enlightenment bringing about a state of continuo
 I am sorry to say, they need serious revision.
 
 <!-- page reader=382 pdf=406 -->
+<!-- Converter note: running header dropped: '382 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=382 pdf=406 -->
 
 The first point relates to impermanence . Bliss, peace, happiness, as well as their counterparts of pain, chaos, and misery, are all transient phenomena, subject to conditions, arising and passing like the weather. As the Taoist saying generally attributed to Chuang Tzu declares, the ten thousand joys and the ten thousand sorrows march through our lives according to the laws of reality that have always been in place. This brings us to the great question of realization: does realization change things or does realization reveal how things always were? I advocate a modified version of the latter view, both for practice and for having sane models, but the dogma and those selling something often stray into the promises of a radically different and better existence.
 It is not that realization doesn't produce beneficial changes, as it clearly does, but I care about practice, and those who do insight practices while dogmatically averse to suffering do more poorly than those whose models allow embracing what is going on now.
@@ -5759,6 +6131,7 @@ Contrary to what some Tibetan Buddhists would tell you, arahants have a deep und
 
 Arahants understand the fullness of the implications of having been born and of there still being a body and mind (called the nirmanakaya or "manifestation body"), relating to training in morality.
 <!-- page reader=383 pdf=407 -->
+<!-- Converter note: running header dropped: 'MODELS OF THE STAGES OF AWAKENING a 383', page reader=383 pdf=407 -->
 All teachings of dependent arising, interconnection, and interdependence fall into the realm of the nirmanakaya.
 
 I realize that this presentation is likely to seem forced and unsatisfying to those with deep, formal Vajrayana training, given its fusion of concepts and terms across traditions that are a bit of a rough philosophical fit. However, I put it here to try to counter the tendency towards gross or subtle aversion in those practitioners--from whatever tradition--who wish to reject their ordinary body and life if they are in favor of the dream of being able to escape into more rarified realms. A good tantric practitioner can work with whatever ordinary sensations arise, whereas a deluded, aversive practitioner may seek to find ways out of this ordinary world without embracing it properly or at all.
@@ -5774,6 +6147,7 @@ The nirmanakaya teachings point to the aspect of integrated manifestation to do 
 
 On a related theme, the nirmanakaya also relates to the facts of the physiological inertia and biological conditioning of the bodily aspects of emotional life. The mind of an arahant is extremely resilient, but the flesh of mammals such as humans works according to the same laws that were in place before.
 <!-- page reader=384 pdf=408 -->
+<!-- Converter note: running header dropped: '384 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=384 pdf=408 -->
 The spacious mental resilience of an arahant has some positive consequences for physical life, but this reliance does not completely transform it. Thus, physical sensations associated with hunger, pain, tiredness, sexual arousal, nervousness, fear, and all the rest are still intimate realities for the living, mammalian arahant when they arise, and are not inconsequential, though the points made above in the karma model about seeing things arise and vanish still apply. The nirmanakaya includes issues of biochemistry and neurochemistry, and all the issues of mental pathology that may go along with these.
 
 Another aspect of the perpetual bliss models we just mentioned, and directly related to the nirmanakaya, are the "no pain" models, which generally state that fully awakened beings must not feel any pain at all, as how could there be no suffering while there was still pain? Or, they state that fully enlightened beings might feel pain but it would not be pain to them, or that there would be no possible mental or physiological reaction to that pain. I have had plenty of exposure to some very advanced practitioners and do I know any that feel no pain? No. Do I know any who would seem to be able to handle any amount of pain and not have any physiological stress reactions to that? No.
@@ -5788,6 +6162,7 @@ The nirmanakaya bears out the truth so well articulated by Lao Tzu when he talke
 I think that everyone on the spiritual path should occasionally sit down with a piece of paper and list our favorite half of reality that we imagine or wish would be left if we got fully enlightened, and then list all the aspects of reality that we wish or believe would vanish forever. We should then list the things that we imagine would show up due to realization that are not here now. The differences between these lists often point directly to what blocks the development of wisdom from clear acceptance and understanding of reality.
 
 <!-- page reader=385 pdf=409 -->
+<!-- Converter note: running header dropped: 'MODELS OF THE STAGES OF AWAKENING a 385', page reader=385 pdf=409 -->
 
 Even arahants and Buddhas have a favorite half of reality as well as dreams about how things could be, so these dreams are not the problem. The difference is that highly realized beings understand directly that both the "good" and the "bad" aspects are of the nature of ultimate truth, including all thoughts about them, and this makes all the difference. These sensations flicker effortlessly and vanish, getting no more or less consideration than they are due. The point I am trying to make here is to include the sensations that make up your world in your practice, and not to retreat into idealized fantasies of what realization will be like, though notice such sensations when they occur.
 
@@ -5802,6 +6177,7 @@ However, for many practitioners, describing the dharmakaya can lead to attempts 
 
 The dharmakaya is often described using very paradoxical language, though an arahant would know directly what it is pointing to. This is what is sometimes being referred to by extremely confusing phrases such as "going beyond birth and death", "samsara is nirvana", "the arahant is traceless here and now", "true self", and "no-self".
 <!-- page reader=386 pdf=410 -->
+<!-- Converter note: running header dropped: '386 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=386 pdf=410 -->
 Interestingly, the nirmanakaya also relates directly to both what is sometimes meant by "true self" and "no-self". There is something beautiful and yet tragic in this--a "dark comedy" as a friend of mine put it.
 
 To even say that the dharmakaya is a very subtle understanding makes no sense, as the understanding of dharmakaya arises more from what is absent (dualistic fixation and misperception) rather than a sense of the presence of something. On the other hand, the presence of everything bears witness to it, as it is intrinsic to all phenomena and not some separate thing. Should someone (and you know who you are, Tom) read this and think, "Ah, this deluded X-bastard is articulating the vile heresy of Atman Buddhism, implying some absolute true self, some truly permanent something," know truly in the depths of your not-self that I am not, so be at ease.
@@ -5818,6 +6194,7 @@ Transcendence is bought at the price of attaining intimacy with reality. These i
 
 The all too common temptation of those who advertise and sell spirituality is to sing the praises of the sambhogakaya and dharmakaya while trying to gloss over the profound yet down-to-earth implications of the nirmanakaya.
 <!-- page reader=387 pdf=411 -->
+<!-- Converter note: running header dropped: 'MODELS OF THE STAGES OF AWAKENING a 387', page reader=387 pdf=411 -->
 Buyer beware! If awakened beings didn't feel the fullness of their humanity and the ordinary world, compassion for themselves and others would be completely impossible. From a Tibetan point of view, it is because awakened beings progressively lose their artificial defenses against this realm that they have no choice but to become bodhisattvas, bringing awakening to this material realm, which brings us nicely to our next model ...
 
 #### THE IMMORTALITY MODELS
@@ -5833,6 +6210,7 @@ This second option means that it is always true that sensations arise and vanish
 The flip side of this, that of the ordinary, transient world, is that the mechanism of causality rings on indefinitely. This is an interesting and practical, insight-oriented way to look at things.
 
 <!-- page reader=388 pdf=412 -->
+<!-- Converter note: running header dropped: '388 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=388 pdf=412 -->
 
 Further, the past is gone, the future hasn't arisen, and the present is transient, so where can time truly be found in all of that, and where in that utter ephemerality can we find something stable enough to say it has truly died or could be destroyed?
 
@@ -5850,6 +6228,7 @@ While this is a perfectly natural thing to do, it is the exact reverse of insigh
 As stated earlier, the predictable and obvious truth is that transcendence is bought at the price of a very deep, direct intimacy with life, all of life, both "good" and "bad". Similarly, this deep intimacy with life is bought at the price of transcendence, since the notion of a stable reference point that will be there to hold onto things will finally be gone. While everyone nearly automatically looks to the good side of both, few consider that realization brings a deep, direct experience of all that is painful, and the reluctant understanding of how hollow and fleeting pleasure is. We must be careful here, as I don't advocate buying into either extreme. Our ordinary lives have all this already, so don't look for something that is different from what is going on.
 
 <!-- page reader=389 pdf=413 -->
+<!-- Converter note: running header dropped: 'MODELS OF THE STAGES OF AWAKENING a 389', page reader=389 pdf=413 -->
 
 Instead, examine your life as it is and see the three characteristics of it directly, instant by instant: this is the gateway to the resolution of the strange paradox that all this is pointing to.
 
@@ -5868,6 +6247,7 @@ On a completely different note, there are the love models. These are hard to rel
 This is not a bad quotation as quotations go, because it highlights the apparent paradoxes of spiritual understanding. It is basically a restatement of the concepts of balancing the understanding of wisdom and method, emptiness and compassion, and I like it for this reason. However, lots of people think that awakened beings will be radiating love all the time, walking around saying loving things, feeling profound love for all beings at all times, and the like. Unfortunately, things couldn't be further from the truth. While it does get sometimes easier to take the broader world of beings into consideration once the centerpoint is seen through, this is very different from walking around in a state of continuous love.
 
 <!-- page reader=390 pdf=414 -->
+<!-- Converter note: running header dropped: '390 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=390 pdf=414 -->
 
 Plenty of people also imagine that if they get enlightened then all their romantic problems will be solved, that their love life will be perfect, that they will live in some enlightened state of marital or partnership bliss, since they will have it all together and so be able to handle any of the problems that being in a relationship can bring. Ask any honest spouse about their "enlightened" partner and see what they say. As far as I know, none would advocate for the veracity of this model, unfortunately. Can realization that has sunk deep and had time to mature help with some aspects of relationships? Definitely.
 Can plenty of other things also help, like marital therapy, consciously working to acquire mature coping mechanisms, listening well, basic emotional intelligence, cognitive behavioral therapy, and the like? Definitely. Is realization on its own a substitute for all those other things? I don't think so.
@@ -5880,6 +6260,7 @@ As no two awakened beings look the same, believe the same things, have the same 
 
 Now, it is true that you can borrow a lot of pre-programmed respect from some people just by getting ordained, which, viewed another way, means that ordination might get you the respect that your realization should provide, in some idealized universe. However, this will be to a strangely select audience, and the games you must participate in to be a part of that group are significant. <!-- Converter note: footnote 13 dropped --> You can also get a lot of respect by getting on some senior teacher list, but there are subtle forces that then come to bear that may tempt you into denying a lot of your own humanity when in public, thus leading to the shadow sides I mentioned previously.
 <!-- page reader=391 pdf=415 -->
+<!-- Converter note: running header dropped: 'MODELS OF THE STAGES OF AWAKENING a 391', page reader=391 pdf=415 -->
 These points also hint at the social models that will follow in a bit.
 
 #### THE EQUANIMITY MODELS
@@ -5895,6 +6276,7 @@ Related to the equanimity/indifference models are the no-preferences models. The
 These sorts of models have very similar dangers to the equanimity and indifference models, encouraging practitioners to tolerate circumstances that might better have been changed, to remain silent in the face of abuse or injustice, and to try to deny their own actual tastes and preferences, typically producing the sorts of bitter shadow sides and dry, heartless, uptight practitioners that you would expect. These models are the opposite of the love models, since in the love models, there is a great sense of appreciation for beings, whereas in these two models there is very much the opposite sort of reaction.
 
 <!-- page reader=392 pdf=416 -->
+<!-- Converter note: running header dropped: '392 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=392 pdf=416 -->
 
 #### THE SPECIAL MODELS
 
@@ -5912,6 +6294,7 @@ This specialness can lead to both subtle and overt drawing away from the ordinar
 Dazzling is the specialness that the various meditation traditions can construct that undermines a recognition of the extraordinary in the "ordinary". This dazzling aspect can at once draw people into situations where they find real wisdom and draw them into arrogance, fascination, humorlessness, narcissism, spiritual materialism, sectarianism, and bewilderment just as often. Specialness and intoxicating charismatic displays are double-edged swords. In the West, we tend towards high degrees of individualism and narcissism. When we combine these cultural downsides with these dazzling traditions that are relatively prone to glamorous exaggeration in their myths and advertising strategies, we have a recipe for trouble.
 
 <!-- page reader=393 pdf=417 -->
+<!-- Converter note: running header dropped: 'MODELS OF THE STAGES OF AWAKENING a 393', page reader=393 pdf=417 -->
 
 Consider the ethical motivation to save all beings everywhere from suffering: this is at once a beautiful aspiration and intention, a high standard that should reasonably keep us extremely humble, and yet potentially a set-up for staggeringly grandiose notions in those who misunderstand the explanations about such an aspiration and what that aspiration is intended to effect in our minds.
 If we identify with something like the bodhisattva vow despite warnings in the tradition to reduce and eliminate identification through skillful, balanced practice, and by ignorance solidify and reify this otherwise skillful aspiration and think, "My self-existent 'I' will personally save all self-existent beings everywhere," then we are basically asking for trouble resulting from a lack of study of the subtleties of those ideals.
@@ -5926,6 +6309,7 @@ I can easily wax very grateful and pragmatic, thinking that any advertising or c
 There are misunderstandings that are perpetuated within all the schools of Buddhism and all fields of human endeavor based on ignorance, attachment, and aversion. My own take on many of those grandiose notions and advertising strategies, created by beings with mixed noble and ordinary mammalian motivations, is that they often do not work well in our time and place, are often not received or practiced well, and do not often skillfully counterbalance unskillful personal and cultural factors.
 Instead, I believe that many of those advertising strategies, ideals, and myths, all of which emphasize specialness of tradition, teacher, and methods, can cause serious imbalances, sectarian arrogance, and often exacerbate our already pronounced tendency to take ourselves way too seriously and be way too into ourselves, often to the detriment of our own practice and those around us.
 <!-- page reader=394 pdf=418 -->
+<!-- Converter note: running header dropped: '394 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=394 pdf=418 -->
 Obviously, I am not free of this either, and here we have evidence that even one who is trying with everything they have to break free of this conditioning can easily fail.
 
 Luckily, we have some valuable terms and technologies that come out of modern psychology that may shine light and relative wisdom on what may be serious shadow sides of the meditative traditions, the three patterns that most readily come to mind: narcissism, narcissistic supply, and narcissistic rage. Narcissism, simply defined, is being pathologically self-obsessed, sometimes posited to occur because of not having physical and emotional needs adequately met in early childhood. Modern psychology contains a significant body of very useful and applicable theory about narcissism, much of which applies with scary precision to certain institutional aspects of the various meditative traditions.
@@ -5940,6 +6324,7 @@ If you find yourself dealing with unusual amounts of angry reactions that seem i
 Seeing the other side of an issue and taking others' needs into account is not the narcissist's forte, to put it gently, except to the degree that it feeds into their own grandiose sense of themselves.
 
 <!-- page reader=395 pdf=419 -->
+<!-- Converter note: running header dropped: 'MODELS OF THE STAGES OF AWAKENING a 395', page reader=395 pdf=419 -->
 
 Much of the best advice on how to deal with narcissistic individuals and communities boils down to three points: 1) establish and maintain very strong, consistent boundaries; 2) keep to the polite, respectful, and skillful end of the moral high ground; and, 3) do your best to minimize or eliminate dealings with the person or group without pathologizing them to others if you have sincerely owned your own stuff and found no workable or healthy solution. Space and distance help greatly. In short, and said in relatively vernacular and non-professional terms, don't let their crazy become your bad day or bad karma.
 I have read some articles and pieces of advice that involve doing the opposite, such as shouting down a narcissist and mirroring back to them their own toxic behavior when they act out, but I consider this karmically terrible and unacceptable advice, and believe that the other methods are much more ethically sound and skillful spiritually, emotionally, and energetically.
@@ -5953,6 +6338,7 @@ It is a book produced by someone who not only knows narcissism firsthand, but wh
 
 This apparent paradox illustrates an important point: narcissists often have multiple unusually positive traits and well-developed talents despite their pernicious tendency to cause destruction in human relationships. When reading Vaknin's amazing book, even the first few pages will likely remind you of many situations you have found yourself in, particularly if you are a narcissist or have codependent tendencies and tend to get wrapped up with narcissists by being their narcissistic supply.
 <!-- page reader=396 pdf=420 -->
+<!-- Converter note: running header dropped: '396 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=396 pdf=420 -->
 Reading about narcissism in general explains a vast range of human phenomena that otherwise would seem to defy explanation, including much of world history, the people that end up running countries, the news, and much of the trouble found in this world at all levels, including the spiritual scandal sheets that never seem to lack juicy material.
 
 In that vein, it is entirely possible that you, the reader, have significant narcissistic tendencies, or have another significant personality disorder. We all have aspects of one or more of the personality disorders, a touch of narcissism here, a bit of the histrionic there, but for some people these are more than mere tendencies and instead pervade them to the core. <!-- Converter note: footnote 15 dropped --> If this is you, consider that insight into these conditions can improve your life substantially and allow you to get some of your needs met in more skillful ways as well as allow you to seek the help you need to address these challenges.
@@ -5964,6 +6350,7 @@ Also, lofty and idealizing spiritual teachings and practices, being very "specia
 
 Often tending towards perfectionism, some narcissists will do the work it takes to perfect their meditation craft. Just because you are a narcissist doesn't necessarily mean you are lazy. Many high-functioning narcissists are found at the top of their fields. The same is true in the world of meditation. However, evidence shows that awakened narcissists are often still straightforwardly narcissistic, much to many an idealist's chagrin. Numerous contemporary examples evidence this disconcerting fact.
 <!-- page reader=397 pdf=421 -->
+<!-- Converter note: running header dropped: 'MODELS OF THE STAGES OF AWAKENING a 397', page reader=397 pdf=421 -->
 As contemporary psychology points out, the personality disorders tend to be relatively hardwired and, despite Buddhism's frequent claims to free the mind of defilements, the personality disorders are proving to be hard nuts to crack, as it were.
 
 Met some obvious narcissist who claims to have eliminated their narcissism by their amazing practice and in record time? Don't believe the hype. Clearly, more good research is needed on the relationship between the traditions, their adherents, the results of practice, and the personality disorders.
@@ -5981,6 +6368,7 @@ Remember that it is very ordinary mammals that get awakened, and keep that mamma
 In the same vein as the love models and the special models are the social models. These tend to involve all sorts of social implications or issues around awakening. For instance, we may imagine that enlightenment will automatically have certain desirable social implications, such as being accepted in a specific social role, like that of a teacher, guide, mentor, spiritual friend , guru, leader, avatar, etc. This usually involves some poorly defined group of people accepting us.
 
 <!-- page reader=398 pdf=422 -->
+<!-- Converter note: running header dropped: '398 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=398 pdf=422 -->
 
 While spiritual attainments and unrelated qualities can sometimes inspire people to view us in these ways, there are absolutely no guarantees.
 
@@ -5997,6 +6385,7 @@ Again, the further we find our dreams are from our current reality, the more we 
 
 Stated in practical terms and by way of example, you could be a medical graduate who had trained well in some medical school in another country, completed a good residency there, be perfectly qualified to practice from the point of view of knowledge, experience, and talent, and yet not be allowed to practice in the United States until you had jumped through all the administrative and educational hoops.
 <!-- page reader=399 pdf=423 -->
+<!-- Converter note: running header dropped: 'MODELS OF THE STAGES OF AWAKENING a 399', page reader=399 pdf=423 -->
 The same problem can arise when people go outside of a tradition or partially outside it and yet do very good insight work. They have the knowledge but not the social designation. That said, it also gives the freedom to speak out without worrying about those channels liking what you say, and, as you are probably noticing, there is much about the standard channels to speak out about.
 
 I myself exist in a gray area like this, as do many contemporary teachers and practitioners. I have accomplished much using the techniques of the Theravada, a tradition that explicitly says that only monks can know what I know and sometimes only recognizes monks as lineage holders. This is a cultural and social problem, and highlights the truth embodied in the social models. I suspect there will be a lot more of this as the dharma continues to adapt to our times and places and more people are successful. We need to come up with solutions to this problem that neither artificially elevate people nor artificially prevent them from sharing what they do know that is of benefit to others.
@@ -6011,6 +6400,7 @@ There are pros and cons to this sort of presentation. Advocating that people gro
 However, it remains a persistent source of criticism of the Theravada by the other traditions. It is interesting to note that the Buddhist tradition that is most prone to being billed as a renunciate tradition bent on dispassion and escape from the world still manages to balance this with a foundation strongly grounded in this sensate reality.
 
 <!-- page reader=400 pdf=424 -->
+<!-- Converter note: running header dropped: '400 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=400 pdf=424 -->
 
 Some of the traditions will instead advocate for a conceptual framework that views reality as "dreamlike", "unreal", and use similar terms to describe what they are pointing to, concepts that might be skillfully used but are easily misinterpreted or misapplied. Such terms work very well for some practitioners, helping to unstick them from adhering to views about stable realities and to loosen unskillful aspects of attachment. It is a very different meaning system with strong implications for practice that will vary depending on the predilections of the practitioner.
 
@@ -6027,6 +6417,7 @@ Thus, we come to the meaning models.
 
 Spiritual practice is clearly not just about sensate clarity, but also contains explicit implications for what might generally be called "meaning". Meaning is obviously one of the keys to how our lives will go, driving our interpretations and even sensate experiences of essentially everything.
 <!-- page reader=401 pdf=425 -->
+<!-- Converter note: running header dropped: 'MODELS OF THE STAGES OF AWAKENING a 401', page reader=401 pdf=425 -->
 Those interpretations clearly are profoundly causal. Remember how I was railing against exclusive emphasis on "content" earlier in the less mature sections of this book? This is an attempt at a more mature version of that same set of points. Remember how I said that content was only half of the equation and the other half was sensate clarity? That first half, content, is still half of the point, and as such is extremely important. Clearly, the other half, that of basic sensate clarity and the insight that comes from that, is also extremely important.
 
 Putting a section on meaning in the grand sense in a section on awakening is dangerous on the one hand and hopefully creates an appropriate contrast of axes of development on the other. Awakening as having sensate clarity about the three characteristics is one axis of development. Skillful development of a set of meanings that helps us skillfully navigate the fact of having been born into this life is another axis of development. Curiously, the first axis, that of awakening, has a natural endpoint. The second one, that of meaning, is endless.
@@ -6041,6 +6432,7 @@ Still, beyond just the clear perception, there are the relative implications of 
 
 As all the traditions seem to have a monolithic confidence that their meaning structure is the optimal one, conflicts are inevitable, as we see again and again when the various traditions interact. Two traditions that agree almost completely on teachings related to sensate clarity can still be perpetually at each other's throats when it comes to questions of optimal meaning.
 <!-- page reader=402 pdf=426 -->
+<!-- Converter note: running header dropped: '402 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=402 pdf=426 -->
 Most traditions generally don't think along the lines of "optimal" when it relates to their stock recommended meanings. They just have their meanings, forgetting that they have those meanings for some hopefully good reasons. Obviously, this sort of pragmatism as a lens through which to view meaning structures is itself a statement of meaning in some way, but please forgive this point, since if you throw out pragmatism, then, pragmatically, things get dicey in practical terms. Most of the traditions don't seem to have the breadth of perspective to sit back, examine what their meaning structures and stock recommended goals and interpretations of reality were supposed to actually do, or to remember this when interacting with other traditions and specific individuals.
 
 Pragmatism is informed by statements of value. What is worthwhile? What is valuable? What is most important? Clearly, I believe that sensate clarity and using this to awaken to the specific sensate truths that remove that tangled, painful space warp at the center of perception is valuable. In this, I put value on sensate clarity as a high ideal. There are other explicit skills, perspectives, and techniques that I value, as should be obvious by now. You have similar lists of values, and I place value on knowing what those are, since knowing what we value leads to the natural question of what leads to the things we value, and then this can lead naturally to doing these things that lead to the things we value.
@@ -6053,6 +6445,7 @@ Given that personality styles and relationships to these sorts of questions of v
 
 All that set-up accomplished, we now come to the meaning models in a more explicit way. Most of the traditions explicitly state that awakened beings will hold certain specific values as more valuable than others, interpret reality through specific meaning structures and, in general, agree with the positions staked out by that tradition regarding the core perennial questions about the meaning of life.
 <!-- page reader=403 pdf=427 -->
+<!-- Converter note: running header dropped: 'MODELS OF THE STAGES OF AWAKENING a 403', page reader=403 pdf=427 -->
 They will often then use the corollary of this view to confidently state that those who hold contradictory views regarding key spiritual values and meanings are obviously inferior to those who have practiced in their own tradition. We can reasonably presume that most of this is based on the notion that their views are somehow optimal for this life and that the experiment has been done decisively and that their view is the very best.
 
 Here's the thing: I can't for certain tell you that some tradition isn't right when it comes to answering these questions. I personally am quite certain that I don't have enough definitive data to make such a claim about my own tradition or about any other tradition. It is possible that such a data set exists and is incontrovertible, but I haven't seen it yet. If you have seen such a perfect data set that optimally proves the supremely practical complete canon of relative views for all practitioners in all times and places, please let me know.
@@ -6068,6 +6461,7 @@ The Hinayana is a set of techniques and practices that closely resembles many of
 
 Getting to the next stage of the simple model or third path involves a deep appreciation of interconnectedness in real time and a willingness to surrender to it. The Mahayana path provides methods for understanding this with its strong emphasis on benefitting all beings and on the emptiness (shunyata) of phenomena. The bodhisattva vow, a fundamental part of the Mahayana path, not only expresses a deep willingness to surrender to and understand interconnectedness, it also, if well-practiced, encourages practitioners to stay engaged with this world and avoid turning their backs on the suffering of unawakened beings.
 <!-- page reader=404 pdf=428 -->
+<!-- Converter note: running header dropped: '404 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=404 pdf=428 -->
 One of the interesting things about the Mahayana is that you must have a certain foundation of practice and insight to practice at that level.
 
 Unfortunately, just as studies show that most people think they are above average, many people who identify as Mahayana Buddhist don't necessarily have the realizations in common with the fundamental vehicle (Hinayana) paths (realizations of the three characteristics), nor do they necessarily realize that to really practice the Mahayana you have to have some strong understanding of relative and ultimate bodhicitta, the deep aspiration to work for the benefit and full awakening of all beings and a direct experience of what awakening actually involves.
@@ -6082,6 +6476,7 @@ Further, people who appreciate the Ekayana perspective are typically less fundam
 
 Further, what happens in real life is that at times we retreat from the world and develop core meditative and spiritual trainings, at times we feel compelled to go and help the world, and at times we are ill or incapacitated to some degree and we hope the world helps us instead. Thus, those who do actual reality testing will find that anyone who claims to follow a specific yana instead typically oscillates between the stereotypical perspectives of them all at various times, both in terms of attitude and function.
 <!-- page reader=405 pdf=429 -->
+<!-- Converter note: running header dropped: 'MODELS OF THE STAGES OF AWAKENING a 405', page reader=405 pdf=429 -->
 In this way, having a flexible attitude can allow us to assess our actual changing needs, capabilities for helping ourselves and others, and our current circumstances and heart so that we adopt all of these valid perspectives on our relationship to meditative training and on making the world a better place. Speaking of engagement with the world and on making the world a better place, check out the works of Jay Michaelson, particularly his book Evolving Dharma: Meditation, Buddhism, and the Next Generation of Enlightenment.
 
 Perhaps a bit tangentially, a yana I might advise some caution regarding is what I call "the Wikiyana", which involves people's tendency to inform themselves or practice from stuff they find on the internet, devoid of the other conducive structures of community and context that help support those practices. Now, don't misunderstand me: the internet has provided staggering amounts of useful dharma information (as well as useless and inaccurate misinformation) beyond anything previously seen in history, and made it available to people who would otherwise never have been able to access it. When I was coming up in this stuff one literally could have read every dharma book that was easily available and then exhaust the obscure stuff through interlibrary loans.
@@ -6094,7 +6489,9 @@ Remember to focus on your practice and beware of getting entangled in the ever-a
 Finally, back to the maps. The non-duality models are the only models of awakening that hold up without apology, qualification, or exception. The rest of the models have serious problems, though each do contain partial truths, however inadequately conveyed, given our cultural context and the social complexity within which we exist. Given sufficient experience of the real world, those who believe in literal interpretations of such models as the limited emotional range models and limited possible action models will either:
 
 1) be forced to conclude that no living being meets their definitions of enlightenment;
-   <!-- page reader=406 pdf=430 -->
+
+<!-- page reader=406 pdf=430 -->
+   <!-- Converter note: running header dropped: '406 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=406 pdf=430 -->
 2) be forced into a dark corner of borderline-psychotic rationalizations of what actually happens; or:
 3) be forced to have a very rude awakening indeed (pun intended).
 
@@ -6112,6 +6509,7 @@ What is nice about ditching the split, aside from the fact that it can be done, 
 Try these two scenarios on for size and see which seems to fit with your life goals, with your vision of a life well-lived. In the first, imagine working with your stuff as best you can for most of your life, never really knowing what is just needless mind noise and mental duress caused by a lack of basic clarity. In your old age, you do the practices that lead to realization. The benefits of that level of understanding may then be used for yourself and others during the remaining years of your life.
 
 <!-- page reader=407 pdf=431 -->
+<!-- Converter note: running header dropped: 'MODELS OF THE STAGES OF AWAKENING a 407', page reader=407 pdf=431 -->
 
 In the second scenario, you take the time early in your spiritual practice to attain realization, following the precise instructions and recommendations of a well-developed insight tradition. You then use that level of increased clarity, acceptance, intimacy with life, and transcendence to work on your stuff and benefit others for the rest of your life. The second approach seems vastly superior to me, but my biases are a result of my own conditioning. Our conditioning, opportunity or lack thereof, and circumstance will have a strong impact on what happens. Still, from a relative point of view, take responsibility for the choice you make.
 
@@ -6127,6 +6525,7 @@ First, these notions encourage people not to practice anything. The defenders ca
 The idea that people already are something begs the question: what are they? These views tend to imply that they are already something such as perfect, enlightened, realized, awakened, or even worse, that they are awareness itself, cosmic consciousness, the atman, an aspect of the divine, etc., none of which can be found. While the totally misinterpreted end of very confused Buddhism does sometimes go there, such as using terms like dharmakaya and Buddha nature, these are often misappropriated, misconstrued, subtle concepts that were added later and require a ton of explanation and practice experience to keep them from becoming the monsters they nearly always become among spiritual dilettantes.
 
 <!-- page reader=408 pdf=432 -->
+<!-- Converter note: running header dropped: '408 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=408 pdf=432 -->
 
 Awakening involves clearly perceiving universal characteristics of phenomena. While we can attempt to rest comfortably in the intellectual idea that these universal characteristics are there anyway and be comforted by the nothing to attain and already there "teachings", the whole, core, essential, root point of all this is that there is something to be gained by becoming one of the people who can directly perceive the true nature of phenomena clearly enough to fundamentally change the way reality is perceived in real time.
 The straight truth is that most people do not start out being able to do anything even close to this, and most are lucky to be able to stay with two breaths in sequence before wandering off into their neurotic crap, much less understand anything liberating about those breaths. The idea that everyone already is someone who can perceive reality the way the masters do without effort in real time is a pernicious falsehood, lie, untruth, delusion, and in short, one great load of apathy-creating insanity.
@@ -6141,6 +6540,7 @@ It would be like saying, "You are already a concert pianist, you just have to re
 It would be like saying to an illiterate person who keeps having a hard time navigating in daily life and is constantly being ripped off, "You don't need to learn to read, write, and do math, you are dandy just the way you are." It would be like saying to a greedy, corrupt, corporate-raiding white-collar criminal, fascist, alcoholic, wife-beating pedophile, "Hey, Dude, you are, like, a beautiful perfect flower of the now moment, already enlightened [insert toke here], you are doing-and-not-doing just fine, like wow, so keep on, like, just being you, maaaan."
 
 <!-- page reader=409 pdf=433 -->
+<!-- Converter note: running header dropped: 'MODELS OF THE STAGES OF AWAKENING a 409', page reader=409 pdf=433 -->
 
 Would you let a blind and paralyzed untrained stroke victim perform open-heart surgery on your child, based on the hopefully by now obviously flawed notion that they already are an accomplished surgeon but just have to realize it? Would you follow the dharma teachings of people who feed other people this kind of complete madness? Those who imagine that everyone somehow in their development already became as clear and perceptive as they could be just by being alive are missing something very profound. Do they imagine that you can just remind people of these things and suddenly all wisdom and clarity will suddenly appear? This is mind-bogglingly naive and some of the worst form of magical thinking out there.
 
@@ -6155,6 +6555,7 @@ Regardless of any possibly kind intentions, the teachings of these schools take 
 
 Accurately qualifying and quantifying depths of realization is a perpetually difficult business. In my own practice, I have noticed that realizations which occurred many years ago continue to percolate, continue to change how this Daniel operates, continue to benefit from cushion time and attention to dharma teachings and other practices, continue to benefit from interaction with other dharma practitioners and other social interactions, and seem to have no obvious endpoint in terms of how far they can go to gradually transform this organism.
 <!-- page reader=410 pdf=434 -->
+<!-- Converter note: running header dropped: '410 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=410 pdf=434 -->
 I have also mostly lived the life of a householder, being in graduate school and working at a professional job for most of my adult life except when on retreat. While caring for patients clearly has dharmic aspects to it, providing many opportunities to learn about suffering and to try to do something about it, there are those who have chosen lives dedicated to meditation and the reclusive life, and that causality can be significant.
 
 While a reclusive life of meditation doesn't guarantee realization, for those with talent who have trained well in that sort of context and gone deep into the realization of the teachings of the Buddha, you can often feel the depths that sort of life allows when you are with them, talking to them, and also reading their written words and listening to or watching their recorded talks. I personally have tried to study with people with very long retreat histories and long periods of monastic practice for this very reason, and found it quite expedient to do so. I encourage you to do the same.
@@ -6167,6 +6568,7 @@ Yet, some of the skillsets and bodies of knowledge that you find in lay practiti
 
 You will likely also notice these differences in your own practice and those you practice with. As the years pass and the dharma does its work, there is some mellowing, some ripening, and, like a fine wine or a good cheese, your practice will hopefully produce something mature and good. Integration of insights takes time, as will be discussed in a bit. It is an organic process. While some situations seem to be able to expedite integration, it can only go so fast and still go deep.
 <!-- page reader=411 pdf=435 -->
+<!-- Converter note: running header dropped: 'MODELS OF THE STAGES OF AWAKENING a 411', page reader=411 pdf=435 -->
 The key point here is to give your practice time to develop, keep at it, and have respect for your senior dharma teachers. While they may not be as flashy or charismatic as the younger ones, there is likely something sweet and refined to be gained from exposure to their likely well-integrated wisdom.
 
 #### ARCHETYPES, ROLES, INSPIRATION, AND BECOMING
@@ -6183,6 +6585,7 @@ The premise is that if the root cause is removed, then the great chain of causal
 
 Starting at the top, we have the obvious and undeniable fact that sickness, aging, pain, lamentation, grief, despair, and death are dependent on birth. That link in the chain is an important thing to notice and get to know very well, as, curiously enough, studying that link well leads to understanding the whole thing. Beginning the moment you are born (conceived, actually), you will age, have pain, get sick, and die.
 <!-- page reader=412 pdf=436 -->
+<!-- Converter note: running header dropped: '412 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=412 pdf=436 -->
 Makes sense. The number of people who are in denial of this basic and obvious set of facts is mind-boggling. Don't be one of those.
 
 Then this gets stranger: "birth" is based on "becoming" (also translated as "existence"). Here we must suddenly dive into the world of ancient (and often modern) India, with its working paradigm that envisioned beings are reborn into countless lives again and again based on their karma. I am going to skip over the complexities (such as what it is that transmigrates), as it is not terribly important to the main points I wish to make here. The teaching on the twelve links makes great sense once you get sufficiently awakened and doesn't necessarily require belief in the doctrine of rebirth. (All you scientific materialists and nihilists can relax any reflexively constricted orificia. )
@@ -6199,6 +6602,7 @@ This then has profound implications for the experience of the six sense doors, a
 At this point in practice, gone is some sense in that undifferentiated field of a split off "this side" that could try to move closer to pleasant sensations (fundamental attraction), move farther away from unpleasant sensations (fundamental aversion), or tune out boring sensations in a way that creates a sense of perceptual duality (fundamental ignorance), this being the basic implication of craving.
 
 <!-- page reader=413 pdf=437 -->
+<!-- Converter note: running header dropped: 'MODELS OF THE STAGES OF AWAKENING a 413', page reader=413 pdf=437 -->
 
 Thus, there is also no solidification of anything, as the whole transient field directly and immediately knows its own utter transience, and so the sort of clinging to any sense of a permanent, continuous "self" referred to here is rendered perceptually impossible. Without any possibility of habitual solidification, the special type of becoming or existence referred to here can't happen, as it is directly known that no separate thing transmigrates, nothing remains, nothing makes up some stable core of perpetuating consciousness or self. That is all so far so good, as it goes. In fact, if you do insight practices well enough, you too will come to see that all that abstract-sounding theory suddenly describes experience to a tee! How cool is that? In fact, it is very, very cool.
 
@@ -6215,6 +6619,7 @@ I wish them good luck. They'll need it.
 
 Somewhere along the way I got a two-year masters degree in Epidemiology and a medical doctor degree, so that training and spending most of the last decade or so working in hospitals caring for usually acute care patients has given me a lot more perspective on how extremely complicated the human organism is, physiologically and psychologically.
 <!-- page reader=414 pdf=438 -->
+<!-- Converter note: running header dropped: '414 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=414 pdf=438 -->
 The models we use for both disease and health in medicine are vast. In contemporary Western or allopathic medicine, we are currently mostly concerned with pathology: what has gone wrong. The number of things that can go wrong is simply mind-blowing, well beyond the capacity of any one person to know. The known and relatively well-understood disease processes in all their depth and detail, along with their complicated treatments, are too numerous and varied for anyone without a perfectly photographic memory and a ton of time to read.
 
 There is still much we simply don't know about why things go wrong and what to do about them. This is in a field that has been given literally trillions of dollars' worth of attention over the last century by countless researchers and clinical practitioners, not to mention drug companies, device manufacturers, etc. Just mastering the medical terminology takes years and there are always new terms and diseases to look up when you encounter the exotic, such as extremely obscure genetic disorders or typically non-human animal pathogens that decided to feed on humans anyway (with apologies to anyone reading this in the Fear stage).
@@ -6228,6 +6633,7 @@ This is a problem I am going to point out much more than solve, as its solutions
 
 I believe that the place to start is the bare phenomenology, meaning what can be described about our direct raw experiences and shifts of perspective, and then slowly figure out the underlying biochemistry and physiology of what we are actually doing to ourselves, in the way that the work of descriptive naturalists, anatomists, and microbiologists later converged with that of biochemists, neurophysiologists, geneticists, etc., to form the system we currently have for describing and treating disease.
 <!-- page reader=415 pdf=439 -->
+<!-- Converter note: running header dropped: 'MODELS OF THE STAGES OF AWAKENING a 415', page reader=415 pdf=439 -->
 I can only imagine what will have occurred on this front in a hundred years, and just as we now look back at the work of the microbiological giants like Louis Pasteur, Robert Koch, and so on, with some mixture of nostalgia and amazement at how far we have come, just so, I hope that in a century we are looking back on primitive books like this one and marveling that we were ever so naive and simple-minded regarding how we thought about and described meditative and perceptual development.
 
 <!-- page reader=416 pdf=440 -->
@@ -6242,6 +6648,7 @@ It is not that relative life experiences can't be powerfully transformative, spi
 
 When we have those realizations, previous issues and unresolved tensions which recur now do so within that different and better mode of perceiving things. Increased spaciousness, clarity, proportionality, and an appreciation of what is mental and what is physical can transform previously very contracted, difficult issues into experiences which are much less so. It has been fascinating to have old sticking points like childhood fears and resentments arise into a mind that is very different from the mind of that young child and to have this new perspective then transform the perception of the sensations that make up the issues and thus the issues themselves.
 <!-- page reader=417 pdf=441 -->
+<!-- Converter note: running header dropped: 'INTEGRATION 417', page reader=417 pdf=441 -->
 They can be related to in an entirely different and vastly upgraded way. Much of the process of integration involves this rewiring process in the face of fundamental insight. However, the key point is that fundamental insight must be there to work its perceptual magic.
 
 Thus, when on retreat or doing formal practice, think carefully about what you want to achieve. Do you want to work on your stuff or work on fundamental insights? Realize that it might not be easy to do either, and so might be very hard to do both simultaneously. Do you want to gain deep insights and then work on your stuff from that foundation of basic clarity, or do you want to work on your stuff until, until, until--when? Until you don't have any stuff? Good luck with that!
@@ -6256,6 +6663,7 @@ When doing insight practices, it is useful to accept a few things. We should acc
 
 When doing just about everything else, this way of proceeding may cause gigantic problems. For instance, when driving a car, we must assent to the appearance of our car as a discrete, functioning entity, one that should not collide with other cars on the road.
 <!-- page reader=418 pdf=442 -->
+<!-- Converter note: running header dropped: '418 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=418 pdf=442 -->
 We must notice the apparent solidity and functionality and that we are in control of our car, we must pay attention to the interaction and boundaries of specific things, and be attentive to the details of our driving environment, our destination, and the rules of the road.
 
 I do a lot of driving and find meditating when driving useful, but I meditate when driving completely differently than I would when doing insight practices. I pay close attention to the cars around me, the distances between us, the trajectories of all the cars, the signs and markings on the road, the speed of my vehicle, the road conditions, the feel of the car on the road, possible hazards, and the like. When driving, I emphasize mindfulness and momentary concentration, but not factors such as investigation, rapture, or other jhanic factors, as those could be very distracting. For "real world" problems, I have found that "real world" solutions are the way to go. Right plane, right time.
@@ -6270,6 +6678,7 @@ There is something helpful about being able to talk about unusual things in a sa
 It is not uncommon for people who get deeply into practice to encounter two issues: 1) it is difficult to learn to go easily between one way of being to another, from one conceptual framework to another; and 2) that practice and "the world" seem to be in direct conflict. Given our basic dualistic illusion, it often seems that we must let things go in some literal sense, such as quitting a job, to "let it go" in the insight sense, to see the true nature of the sensations that make up the process. This is obviously not true, but it is easy to be tempted into resorting to such erroneous logic.
 
 <!-- page reader=419 pdf=443 -->
+<!-- Converter note: running header dropped: 'INTEGRATION 419', page reader=419 pdf=443 -->
 
 One of the most interesting aspects of practice that arises when we have dissolved the illusion of there being some fixed centerpoint, some stable agent, and some localized perceiver--when we have sustained this realization--is that the entire field of experience is now "it". As the entire field of experience is now "it", our consideration turns entirely to what might reasonably be termed "relative considerations", except that now they are just considerations, as questions of ultimate and relative are resolved when everything just represents itself. Ethics, practicality, and aesthetics become everything. The details become everything. The big picture is not privileged over details, nor the other way around.
 There is no more sense that there is something holding back, that there is some conflict between realization and making this body, heart, mind, and world as good as they can be. Total engagement is now perfectly natural, even vital, as there is no other game in town, imagined or otherwise. In short, integration becomes everything.
@@ -6294,6 +6703,7 @@ First, most Western Buddhists don't really believe that after a few months of go
 
 The stream enterer who drove Kenneth to the airport also showed no jealousy on his part, but instead pure enthusiasm and encouragement for those above him to continue onward on the precious and efficacious dharma path.
 <!-- page reader=421 pdf=445 -->
+<!-- Converter note: running header dropped: 'IT IS POSSIBLE! 421', page reader=421 pdf=445 -->
 This is also radically different from the relationship many westerners have with those who have successfully practiced the teachings of the Buddha. The driver had faith in his tradition borne of his own practice. In short: it has been done, it is being done, it will continue to be done, and there are good, wise people who would love to help you do it!
 
 Later, I am going to go into details about a practice called mudita, or joyful appreciation, and it is the practice of rejoicing in the successes and good fortune of others. It is one of the four brahma viharas, or "divine abidings", and is a fundamental practice taught by the Buddha. The lack of mudita has ruined many spiritual practitioners and communities, since where there is no mudita, there is jealousy, comparison, toxic forms of competition, and disparagement or discrediting of those who attain the expected benefits of practice. Delight in the efficacy of the dharma and in those who master it! Delight that beings awaken! Delight in the opportunity to have wise, accomplished companions on the spiritual path!
@@ -6315,6 +6725,7 @@ The motivation for this was that such individuals were valuable resources for ot
 
 In the West, the situation is often markedly different from this early practice. There seem to be two basic styles of code used when advertising dharma teachers. The first is to simply use a grand title such as, "Wazoo Tulku, Supreme and Luminous Dharma King". The second type of code is in the style of a résumé for a job, "Jane Rainbow is the author of three books. She has been teaching meditation internationally for seventeen years and is a member of the Buddhist Blue Flower Society."
 <!-- page reader=423 pdf=447 -->
+<!-- Converter note: running header dropped: 'MORE ON THE "MUSHROOM FACTOR"a 423', page reader=423 pdf=447 -->
 Notice that neither of these bios tells you anything about:
 
 - what they know
@@ -6339,6 +6750,7 @@ What is shocking is how few students will ever ask their teachers about any of t
 There is something very balanced and reasonable about this. When I would see a presentation at the graduate schools I attended, someone would generally introduce the speaker and tell you exactly who the person was, what they were working on, highlights of what they had published, what positions and degrees they currently held, and why they were qualified to speak on the topic of the day. Perhaps I am particularly naive and idealistic, but I imagine a spiritual world where this likewise would be standard practice. I dream that this would simultaneously cut back on otherworldly spiritual ideals, provide faith that it can be done, demystify the process of awakening, and bring the whole thing back to earth where we rather need it to be.
 There is a long way to go before such a dream is likely to be a reality, but hopefully this little book will be one small step towards that. There are cool things our minds can do and perceive, and there are definable techniques that lead to those cool things.
 <!-- page reader=424 pdf=448 -->
+<!-- Converter note: running header dropped: '424 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=424 pdf=448 -->
 Why does it have to be more convoluted than that?
 
 In my more cynical moments, I have sometimes thought that Western teacher bios could just as easily read, "Jane is an Aquarian from California. Her favorite color is turquoise and she is a mediocre chef," or, "Wazoo Tulku is old and of substantial girth. His favorite movie is Animal House." These would give you about as much practical information as most teacher bios do in the West. <!-- Converter note: footnote 18 dropped -->
@@ -6354,6 +6766,7 @@ This can create situations that foster the abuse of sex, money, drugs, and power
 As regards the bizarre and fantastic projections that are commonly associated with teachers, gurus, and other potentially awakened beings, such projections tend to arise because there is not enough widespread information on how misleading the limited emotional range models are and what preposterous junk the limited possible action models are, not to mention the lack of information on the absurdity of the wide range of other magical attributes that are imagined to arise from simply ceasing to identify with ordinary phenomena. I considered writing a whole chapter called "Adult Children in Fantasyland", but hopefully the preceding sentence will do the trick.
 
 <!-- page reader=425 pdf=449 -->
+<!-- Converter note: running header dropped: 'MORE ON THE "MUSHROOM FACTOR"a 425', page reader=425 pdf=449 -->
 
 This lack of information on the ordinariness of realized individuals creates a vicious cycle in which those who are realized don't say, "I am awakened and ordinary," because if they do then they will be viewed in very strange ways despite what they say; and, because if they don't tell, only they know. Thus, the strong potential for nonsensical projections and reactions remains. While sometimes the masses are fed manure and kept in the dark, if they are fed nothing at all they will often create manure to feed themselves. No one is happy to learn that perfection in some ordinary sense is impossible, and some will continue to seek the perfect guru, community, or even self for years, even though these do not exist.
 
@@ -6368,6 +6781,7 @@ Thus, out of practical self-preservation and a reluctant respect for the fact th
 
 Lastly, there seems to be a somewhat odd lack of support for potentially up-and-coming teachers. One of my friends has commented that it can be much easier to get awakened than to get "lineaged", or officially acknowledged that you are a qualified teacher and a reasonable enough person to be allowed to teach, have students referred to you, be a part of healthy peer-review and monitoring processes that keeps teachers on the up-and-up, etc. Some of my very best, most dedicated and accessible teachers were not officially authorized by their teachers to teach, despite their high attainments, great teaching ability, and extensive knowledge of spiritual practice.
 <!-- page reader=426 pdf=450 -->
+<!-- Converter note: running header dropped: '426 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=426 pdf=450 -->
 Also, there seems to be barely any clear articulation of roles that occupy the middle ground, a poorly developed sense of apprenticeship, little sense of intermediate territory between a student and a fully lineaged or authorized teacher. The extent of these issues varies by tradition.
 
 It is true that there are good reasons that the senior teaching establishments are slow or reluctant to allow new teachers into the carefully guarded inner circles and positions of authority. There are certain individuals who possess the mastery needed to be a teacher but are not good choices for other reasons, with mental pathology, limited social or communications skills, lack of maturity, and off-putting personality traits being chief among them. There are those whose political skills are such that they have managed to get endorsed even though they were not qualified to teach at the level they claimed they could, with the associated problems all the way to serious allegations and devastations predictably following.
@@ -6382,6 +6796,7 @@ Beyond this, there are also good reasons to question the very concepts of "teach
 While the internet is facilitating more of these sorts of useful conversations, it is also creating a quagmire of low-quality, low-level, low-yield, low-accuracy, low-value dharma interactions, as is the internet's nature, and plenty of websites are still basically hostile to what I would consider real, practical, high-end meditation theory and practice. This is slowly changing, and today there are a number of good sites and communities dedicated to open, kind, respectful, encouraging, ethical, and fruitful discussions of strong practice.
 
 <!-- page reader=427 pdf=451 -->
+<!-- Converter note: running header dropped: 'MORE ON THE "MUSHROOM FACTOR"a 427', page reader=427 pdf=451 -->
 
 The climate of secrecy surrounding conversations about dharma mastery, restrictive lineage issues, and the rarity of engaging in comprehensive, deep conversations with harried and overextended jet-set dharma teachers combine to produce a demand for what I term "the dharma underground". This refers to loose associations of those who are "in the know" but not officially endorsed, who cautiously seek one another out, support one another, and exchange ideas about how to go deeper in ways that have everything to do with friendship and empowerment and little to do with formal or unyielding affiliations, lineages, or dogmatic and/or disempowering concepts around "teacher" and "student".
 
@@ -6396,6 +6811,7 @@ These assaults by the armies of Mara in the story are relatively fantastic and, 
 Later, the ten armies of Mara came to be listed as: 1) sensual pleasures; 2) discontent; 3) hunger and thirst; 4) craving; 5) sloth and torpor; 6) fear; 7) doubt; 8) conceit and ingratitude; 9) gain, renown, honor, and undeserved fame; and 10) self-exaltation and disparaging others (SN 3.2).
 
 <!-- page reader=428 pdf=452 -->
+<!-- Converter note: running header dropped: '428 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=428 pdf=452 -->
 
 These are now useful guidelines for difficulties that must be avoided when possible and seen as they are for meditators to progress on the path of wisdom. They tend to occur in roughly that order, cycling as does everything else. No eleventh army is listed.
 
@@ -6412,6 +6828,7 @@ At one point, he got so frustrated with his monks that he left them on their own
 Due to the continued bad and foolish behavior of his monks and nuns in the last twenty-five years of his teaching, he laid down the kind of restrictive rules usually reserved for vile dictatorships run by raving lunatics. Clearly, he did so reluctantly, as there were no such rules for the first twenty years of the order of the sangha. The point here is that even for the Buddha, whose teaching ability was clearly of the rarest variety and who had an unequalled knack for helpful and precise conceptual frameworks, there was nothing easy about spreading the dharma.
 
 <!-- page reader=429 pdf=453 -->
+<!-- Converter note: running header dropped: 'MORE ON THE "MUSHROOM FACTOR"a 429', page reader=429 pdf=453 -->
 
 However mythologized we feel the Buddha was, clearly he was a completely astounding person. He met his struggles with spectacular reserves of intellect, wisdom, stamina, poise, grace, kindness, and determination. Few of us are so blessed, yet the difficulties we face are largely the same as those faced by the Buddha.
 
@@ -6427,6 +6844,7 @@ That brings me to the question of audience. At any given time and place, there a
 
 The best chances of successfully sharing the dharma are generally with those who have already crossed the Arising and Passing Away, though the complexities of the Dark Night can give them such a complex love-hate relationship to practice and dharma that you may not be able to reach them at all, or perhaps not until they have marinated in the Dark Night's juices for some years.
 <!-- page reader=430 pdf=454 -->
+<!-- Converter note: running header dropped: '430 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=430 pdf=454 -->
 You also may never reach them as they may not resonate with your personality, teaching style, or your own conceptual and linguistic baggage. You may not even be able to find them, although if you hang a shingle of some sort, you will likely cross paths with at least a couple.
 
 Meditation groups are flourishing in many parts of the world. Yet, very few of these people will take the time to get serious about meditation. In truth, few are interested in full awakening at all. Most of these groups function essentially as venues for social support with a unifying dogma and nice moral lessons, inspiring readings, sharing time, comfortable and satisfying rituals, a little meditation, and often overt or subtle worship and deification of some popular figurehead purported to have done it.
@@ -6487,6 +6905,7 @@ tious kindness, hard work, and a sense of humor will take you a long way. If you
 a daddy, shrink, therapist, social worker, some narcissistic supply, or someone to otherwise help you cradle your fragile self-esteem, Daniel is unlikely at this stage in his development to be the best
 
 <!-- page reader=432 pdf=456 -->
+<!-- Converter note: running header dropped: '432 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=432 pdf=456 -->
 
 person to help you meet your needs. He considers himself to be one badass dharma cowboy and
 
@@ -6512,6 +6931,7 @@ I feel that the most important positive result that can come from stating, "I kn
 The point that I am trying to make is that these techniques and practices are powerful and effective for those who take the time to do them. If I can convey the sense that this is true by going on and on about what "I" have accomplished, then doing so serves a useful function.
 
 <!-- page reader=433 pdf=457 -->
+<!-- Converter note: running header dropped: 'SO, WHO THE HECK IS DANIEL M. INGRAM? 433', page reader=433 pdf=457 -->
 
 Another possible positive outcome is the sense that might be created in some people that this is not a dead and theory-based tradition that simply rehashes the semi-mythical glory of long-dead gurus and ancient writings, but a living tradition with relevance for our lives now. The last useful point that might come from someone who has quite obviously achieved nothing even close to self-perfection saying, "I have strong mastery of the core teachings of the Buddha," is that it might serve to help bring the whole notion of spirituality back down from the upper atmospheric ethers. I am quite willing to look ridiculous and grandiose if there is some chance of it furthering that process, though I realize that could easily backfire.
 Consider carefully the differences and similarities between confidence, conceit, and empowering others to realize that they too can do it. While false humility is routinely expected in teaching situations, I clearly do not excel at it.
@@ -6527,6 +6947,7 @@ But enough about me, let me tell you about my book! I think that I have made my 
 
 On other days, I have picked it up and thought, "Wow, this really is the book that I wish I had read all those years ago when I decided to really go for it. It would have been so extremely helpful to have had so many details about high-level practice laid out clearly, so many myths dispelled, so much honesty about what the path is and is not.
 <!-- page reader=434 pdf=458 -->
+<!-- Converter note: running header dropped: '434 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=434 pdf=458 -->
 What a joy it is that there are books that convey such an enthusiastic and empowering view on these practices, and that somehow this book flowed forth from these fingers. Maybe there will be a few people out there who just needed a little prodding to realize their full potential as great and powerful meditators. Wouldn't it be great if I could find a way to get this book into their hands?" I hope that you have had something like both reactions, as I think that both points of view are valid.
 
 Two interesting and practical questions for you are, "Who are you in direct experiential terms?" and "What is it that knows?" Answer these, and you will come to know all of this directly for yourself. The first and last job of anyone who teaches meditation should be to make her or himself redundant. This book is the best I have been able come up with to help accomplish this, as I have tried my best to pack it with everything useful that I know.
@@ -6537,6 +6958,7 @@ While the first edition stopped talking about myself there, I finally decided, a
 
 ## Part VI: My Spiritual Quest
 
+<!-- Converter note: page dropped, page reader=436 pdf=460 -->
 <!-- page reader=437 pdf=461 -->
 
 ### BACKSTORY
@@ -6550,6 +6972,7 @@ Projection (what Buddhist practice aims to help us overcome) can devastate our p
 Said another way, hopefully a more down-to-earth view may empower people to accept themselves gently while paradoxically always striving to improve. Your own actual life and experience are the keys to good practice, and if you can understand this essential point, this book and my story will have been useful.
 
 <!-- page reader=438 pdf=462 -->
+<!-- Converter note: running header dropped: '438 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=438 pdf=462 -->
 
 Related to projection are the useful psychological concepts of transference and countertransference. Transference is when we take old patterns of relationships, typically from our early childhood, and bring those feelings forward and repeat the same patterns of feelings and interactions with individuals such as teachers, therapists--anyone in fact--who had nothing to do with those original feelings or patterns of interaction. Usually this involves an idealized projection onto the object of the transference. Given that we are creatures of habit and pattern recognition, we do this all the time, as numerous studies have shown. We see someone who reminds us of someone we knew before and begin interacting with that person as if they were the previous person. Thus, this process is normal.
 However, it can also be maladaptive, in that we may create feelings, relationships, and patterns of interactive behavior that are neither helpful nor skillful, as they do not reflect the actual reality of the other person and may limit the potential benefit from the relationship and cause numerous problems for both parties.
@@ -6564,6 +6987,7 @@ However, it can also be a set-up for trouble, for crossing boundaries that maybe
 
 One of the most insidious problems with positive transference and countertransference is that, while it feels good for both parties, it can screw them both up. It is sort of like a dangerous but euphoric drug, as it is a distortion of reality, one that is addictive while causing nasty withdrawal symptoms and other difficulties.
 <!-- page reader=439 pdf=463 -->
+<!-- Converter note: running header dropped: 'BACKSTORY 439', page reader=439 pdf=463 -->
 We tend to prefer the idealized, fanciful, false relationship, and the feelings we get from that dynamic, even if they are unpleasant, more than we prefer investigating our own reality (through the hard work of meditation) and personal development. Further, if we are the person idealizing the other person, putting them up on some pedestal, then the subtle but very powerful message we get from that dynamic and that we reinforce within ourselves is nearly always that we can't be as good as they are and thus aren't as likely to be as successful in our own practice as they have been in theirs.
 
 This is a true tragedy, as most of the time this is simply not true but, unfortunately, it becomes truer for the time that the positive transference and countertransference are going on. There are people to learn from with real skills, real insights to share, and real concentration abilities. There are real paragons of virtue to try to emulate, but there is a way to relate to them that at once acknowledges this but doesn't turn it into something distorted, discouraging, or disempowering for the student.
@@ -6577,6 +7001,7 @@ Further, the shadow sides created by transference and countertransference and th
 I hope that you will be able to draw on your own power, stand on your own two feet, own your own practice, and have your successes and failures (rather than someone else's) at the forefront of your mind, thus reducing the problems that projection, transference, and countertransference cause. I hope that I will be empowered to keep sharing freely and honestly my dharma practice and life with all its successes and failures among my co-adventurers on the path of the dharma.
 
 <!-- page reader=440 pdf=464 -->
+<!-- Converter note: running header dropped: '440 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=440 pdf=464 -->
 
 So, some will use transference and countertransference unskillfully, giving rise, as mentioned, to abuse and degradation from the individual level all the way to the systemic and entrenched institutional levels. There are those who can, however, navigate transference and countertransference skillfully, using it to push students and clients to disentangle themselves and find their own power, investigate their own experience, and stand on their own two feet without being too wrapped up in the other person. I must admit that my abilities in the skillful use of transference and countertransference basically suck, so I do my best to avoid them as much as possible and instead substitute a coarse and sometimes goofy honesty for what otherwise might be a much better show.
 
@@ -6603,6 +7028,7 @@ Some twenty-two years later, while on retreat in Bodh Gaya with Christopher Titm
 Those who didn't get into jhanas when they were young or at least don't remember this may think it unlikely that I got into those states, but it turns out that in detailed conversations with various seasoned meditators it is not so uncommon for kids to be able to do this, and then lose the ability as they get older, possibly to rediscover it again some time later.
 
 <!-- page reader=442 pdf=466 -->
+<!-- Converter note: running header dropped: '442 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=442 pdf=466 -->
 
 This has made me speculate that it might be easy to teach kids the jhanas, and that, with practice, they might be able to retain these from childhood through periods when they would come in handy, such as adolescence and into adulthood. There are many things that I have some residual resentment about, among the biggest of which is being brought up in a world where meditative technology and theory were not well-established, mainstream, or widely incorporated into standard daily life and especially education.
 
@@ -6617,6 +7043,7 @@ One of the next formative events was my introduction to a book called The Dancin
 
 These discrepancies rankled me profoundly. It seemed extremely hypocritical of me to actively believe that I was some separate, static, in-control person when physics clearly showed that I was a totally fluxing field of naturally resolving probability fields. Obviously, these are strange thoughts for a young teenager.
 <!-- page reader=443 pdf=467 -->
+<!-- Converter note: running header dropped: 'THE EARLY YEARS 443', page reader=443 pdf=467 -->
 Those seeds that were planted would begin to bloom shortly in my home-brewed dream practice, later becoming the foundation of heated debates in college, and would continue to haunt me until 2003, when Buddhist meditation practices gave me a way to finally resolve this paradigm-perception conflict.
 
 #### THE ARISING AND PASSING AWAY
@@ -6632,6 +7059,7 @@ What happened next would totally change my life in profound ways. But given that
 
 Back to my quest, which wasn't a quest yet. I remember this very lucid dream I had a few nights into my flying-dream practice like it was yesterday. In the dream, I was standing on a long, straight, dusty road lined with large, wild rose bushes.
 <!-- page reader=444 pdf=468 -->
+<!-- Converter note: running header dropped: '444 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=444 pdf=468 -->
 The actual street that I was dreaming I was on is called Cobblestone Place, and it is in Cannondale, Connecticut, just behind a house that used to belong to my grandmother, in case you are curious. In real life, those rose bushes were planted by my late uncle Alan, and the road is not that long, but in the dream it was. It is also the road on which I would first learn to drive a car a year or two later.
 
 In the dream, I was about three feet tall, wearing a silver space suit with a glass-globe helmet, and standing next to me were two similarly dressed, similarly short people, all staring into the distance down the road. We were all holding silver ray-guns in our hands. The sun was beating down so brightly that the landscape and colors were washed out in that brightness, with everything hued somewhere between white and yellow with a tinge of light green. Everything was quiet. We were waiting, it seems, for something, but I had no idea what.
@@ -6645,6 +7073,7 @@ I am going to add something else in here whose temporal aspects are harder to pl
 It also gave my mind very little to do except pay close attention, to the work involved in every footstep of those hours upon hours of hiking, to the pain in my feet, hips, and shoulders from my boots and the pack, to how to get through it. I remember noticing a few different shifts into different modes of relating to what was going on, places where my steps got sort of jerky, which I am sure now, upon reflection, were Cause and Effect , places where my shoulders got asymmetrically tense and my posture got strangely skewed to one side, which I am sure now was Three Characteristics, and places where I am certain now that I was in some very altered states that I can't really classify well from this distant vantage point.
 This makes me wonder how many soldiers have crossed into insight territory while on long marches and how much of PTSD-related disability and suicides are in some ways related to Dark Night territory arising along with the horrible circumstances of war.
 <!-- page reader=445 pdf=469 -->
+<!-- Converter note: running header dropped: 'THE EARLY YEARS 445', page reader=445 pdf=469 -->
 Exactly what experiences occurred during those hikes is unclear, as the long trails through the forests of North Carolina don't give me enough reference points to determine that. Still, I think those hikes served as a sort of walking meditation and endurance training that helped with my practice later.
 
 What happened after I crossed the A&P the first time is hard to sort out. I was an adolescent, in junior high, and a total geek. My family had some structural issues and dysfunction that impacted my basic happiness. Those were hard times. I can't from this vantage point sort out exactly what was just hormones and the awkwardness of that phase of life, what were the stressors of that set of transitions from childhood to adulthood, what related to the challenges of junior high school and the fact that kids are cruel at times, what related to what was going on in my family at that time, and what might have been the effects of crossing the A&P. I knew I felt different, but that was not particularly new. I was generally pretty angry, but that wasn't particularly new either.
@@ -6656,6 +7085,7 @@ I wonder if I didn't cross the A&P somewhere earlier in my life but I can't reme
 
 This symbol contains the letters for "NIVAZO" squished together and stylized into a sigil. On the rare occasions when someone asked me what it meant, I would reply, "Buddhist heaven is called nirvana. It is a place of bliss, peace, and connection. Nivazo is my word for Buddhist hell, a place of chaos and total disconnection." I had no idea that the real Buddhist term was samsara. So, not knowing that, I apparently felt I needed to give my experience, which involved an acute sense of chaos and disconnection, a name, and so NIVAZO it was.
 <!-- page reader=446 pdf=470 -->
+<!-- Converter note: running header dropped: '446 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=446 pdf=470 -->
 From my current perspective, I consider that very unusual bit of precocious insight to be suggestive of some sort of Dark Night process. Anyway, it is interesting how, in retrospect, we try to make sense of our early lives, to fit the mysterious actions of a child into the simple boxes that an adult can understand.
 
 <!-- page reader=447 pdf=471 -->
@@ -6670,6 +7100,7 @@ If your timing is not perfect or the wave is not just right, either you won't ge
 To feel all the conditions simultaneously to catch just the perfect wave at just the right time with just the right underlying water requires modifying your brain and attention such that you become a wave-reading creature rather than one concerned with anything else, as you quickly learn the potentially painful consequences of getting it wrong. While some of this eventually becomes intuitive, it requires great immersion in the moment. Your feet and legs feel when the water just above the sand is pulling back towards the sea. Your torso and arms can feel the right moment to jump into the wave on the surface. Your eyes become attuned to the exact curl of the waves coming towards you and the depth of the water you might be hurtling over.
 You can see exactly the angle of the breaking wave and whether there are other waves that might interfere with that wave, either by coming into it sideways or running over it.
 <!-- page reader=448 pdf=472 -->
+<!-- Converter note: running header dropped: '448 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=448 pdf=472 -->
 Your ears hear waves behind you as you finish your run such that you can avoid being slammed down into the sand when you try to stand up. You also must watch for those around you such that you don't crash into them. That is a lot to pay attention to--a rich and engaging world of forces, movements, tensions, fluxing, and flowing to get lost in.
 
 When you get it just right, feeling the perfect convergence of forces and fluxing, you are richly rewarded, as the power of the wave catches you, and you shoot towards the beach. That word "convergence" is important, as this style of bodysurfing requires everything to be just right for it to work properly. When you get it wrong, sometimes you just miss the wave, and sometimes the wave puts you through the spin cycle and possibly drives you to the bottom. The larger the waves, the greater the reward, but also the greater the punishment when you have improperly gauged all the factors, and the potential to get badly hurt or die is very real.
@@ -6689,6 +7120,7 @@ Our hunt was somewhat eclectic, including the poetry of T. S. Eliot, the writing
 
 One day, I was just sitting on the couch when I decided to take on the watcher directly. I am not sure exactly what inspired this practice, as Buddhism in a formal practice sense hadn't shown up in my life yet, but trying to make sense of my experience just seemed to be the right thing to do at the time. I began trying to catch the watcher, second after second, really going after the visceral, perceptual experience of what was observing, and before I knew it, got into this rapid-fire back and forth, super-concentrated state of everything vibrating in my head, and the whole vibration zapped back through my skull at very high speed into a black space, and it was done.
 <!-- page reader=450 pdf=474 -->
+<!-- Converter note: running header dropped: '450 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=450 pdf=474 -->
 The whole process from start of contemplation to finish couldn't have lasted but a minute or two, and the quick zap lasted less than a second. There were no other fireworks, no bright lights, no amazing dreams, no bliss, nothing. Just that, but that was all it took. I broke up with my girlfriend of the time for no particularly good reason, moved into an apartment alone, and was relatively dark for a while.
 
 Interestingly, that particular girlfriend would later become my first wife, and that means that she was already experiencing some of the unfortunate side effects of being in a relationship with a practitioner, except that I wasn't a practitioner that I knew of, except that I unknowingly was. I mention her because she is quite important to the story, except that I am not going to say a lot about her. Despite her very social persona, she was a relatively private person in many ways, and I respect that privacy. Our stories are extremely connected. She was on retreat with me for most of the early retreats, and with me during my travels and travails for the first six years of my dharma practice.
@@ -6712,6 +7144,7 @@ As a hopefully instructive and normalizing aside, when I started my first retrea
 My ability to stabilize attention on my feet was nearly nonexistent, the sensations were vague, fragmented, confusing, and the wash of frustration, wandering thoughts, and other distracting sensations that poured in nearly eclipsed whatever data was coming in from focusing on my chosen meditation object.
 
 <!-- page reader=452 pdf=476 -->
+<!-- Converter note: running header dropped: '452 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=452 pdf=476 -->
 
 Thus it went, walking period after walking period, day after day, and finally after about five days I resorted to drastic measures and started walking barefoot on the tops of the classic New England rough stone wall that lined the road. Now, I should say here that I am not sure this would be a great solution for everyone, or even for most people, or necessarily anyone other than me in that specific place and time. There might have been a better solution that I just didn't think of or know about. I am not advocating inflicting pain on yourself so that you learn to practice well, though in truth I have done this many times; done in the right circumstances after making sure it won't cause permanent damage, it can, at times, produce some benefits.
 
@@ -6725,6 +7158,7 @@ It grated against my dearly held vision of myself: that I should be able to foll
 Many people consider pride and having a vision of ourselves being a specific way as antithetical to spiritual ideals such as humility and dissolving any sense of a self at all. It is not that humility isn't a very good thing. Dissolving any sense of an observer, controller, or doer is a very good idea and basically most of the point of all of this. However, in relative terms, having a vision of yourself in which you aspire to have a well-trained mind, well-developed attentional control, and strong sensate clarity are of such inherent and fundamental value, in my view, that any positive hook that gets you some strong fingerhold in that territory (or even a good glimpse that you can remember) to keep yourself motivated to practice enthusiastically and well makes that hook skillful.
 
 <!-- page reader=453 pdf=477 -->
+<!-- Converter note: running header dropped: 'THE MIDDLE YEARS 453', page reader=453 pdf=477 -->
 
 It is very important to identify your own personal skillful motivators and work with them, allocating their energy for practice. What drives you? Why are you into these things? Most of us are into strong practice for a mix of reasons, most of which are common, but each of us has our own personal story, our vision of ourselves, the demons we are wrestling with, our dreams and goals that get us out of bed in the morning, our own great archetypes of mastery that call to our deepest longings and aspirations. If we know what those are and can draw on them to keep going and keep on pushing ourselves to continue to transform our hearts and minds in truly amazing ways, we will likely do much better.
 
@@ -6739,6 +7173,7 @@ After that I was hyper-energetic, hyper-philosophical, and yet convinced that ph
 
 I had been getting straight As in that electrical engineering program and loved it. I also hoped it would get me a better job than my English BA had gotten me. Further, when I got to differential equations, I felt like I was staring in wonder at the language of God. Differential equations describe lots of systems uncannily well, but they are particularly apt at describing systems involving the oscillation of potential and manifest energy, as well as any other vibrating system.
 <!-- page reader=454 pdf=478 -->
+<!-- Converter note: running header dropped: '454 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=454 pdf=478 -->
 To me, it was like the deepest philosophy, the key to the essence of what was really going on. That differential equations do their magic using a number that doesn't exist, the square root of negative one, interestingly called "i", was unusually profound to me at the time. I attribute that profound appreciation and remarkable ease of understanding of the deeper meaning and uses of differential equations to having crossed the A&P.
 
 <!-- page reader=455 pdf=479 -->
@@ -6753,6 +7188,7 @@ Based on that small piece of paper and the promise of a longer meditation retrea
 My year in India changed me more than most other years of my adult life. In retrospect, I am extremely grateful for that year, but at the time I was so in it that I didn't appreciate it as much as I do now. Though service work was not new to me in the context of church, Boy Scouts, hospital volunteering, and so on, going from Raleigh, North Carolina to New Delhi, India--whose beggars and commission agents hit you like a screaming wall of technicolor insanity when you walk out the door of the airport--was a total sensory assault. Things only grew more so as the year went on.
 
 <!-- page reader=456 pdf=480 -->
+<!-- Converter note: running header dropped: '456 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=456 pdf=480 -->
 
 What I found most striking about India is that everything is right out in the street in its full range of wonderful to horrible in a way that is very different from the United States. Birth, sickness, old age, and death are all right there. I watched bodies burn on the river Ganges in Varanasi. I saw drugged babies rented to beggars to increase their daily take. I was robbed, molested, harassed, and generally taught remarkable lessons in impermanence, boundaries, and the human condition by the good citizens of India as they understandably tried to survive and be okay in that chaotic yet wondrous place.
 
@@ -6768,6 +7204,7 @@ I got giardia and amoebiasis, as well as various other forms of bacterial dysent
 I was so weak I was barely able to stand for about five days, crawling slowly down the stairs to get a bit of Pad Thai and drink some water before slowly crawling up the stairs back to my room to lay semi-delirious and pouring sweat in the un-air-conditioned summer heat of Bangkok, wishing my splitting headache would finally end.
 
 <!-- page reader=457 pdf=481 -->
+<!-- Converter note: running header dropped: 'THANK U, INDIA 457', page reader=457 pdf=481 -->
 
 I got hepatitis (likely E, as I was vaccinated against A and B, and later tested negative for C) while in Bodh Gaya, and got my second case of hookworms while I had that, but, given that I had no idea what Kit-Kat would do to my liver, I left them untreated, tolerating their total creepiness until finally I wasn't yellow and I could walk without terrible pain in my bloated liver. I also passed a five-millimeter kidney stone while I had the hepatitis and the hookworms, and at that point, now about 135 pounds at six feet tall, dark yellow, all I could think while I lay there in broken misery was, "If one of those mosquitos humming around the outside of my mosquito net gives me malaria, I am truly a dead man."
 
@@ -6781,6 +7218,7 @@ He was an oddly smart, educated, articulate, and personable fellow, dying there 
 
 I think that the initial shock partly insulated me from what was going on in the radically altered circumstances I now found myself in, allowing me a moderate degree of functionality. We were living on cheap street food, eating in the cheapest restaurants, cooking what cheap food we could buy in the local markets and cook on a little kerosene stove on the roof of Hotel Modern Lodge, an un-air-conditioned but relatively secure hotel in the skanky end of the tourist district in Calcutta. We did our laundry in a bucket, showered with cold water (which was okay, as it was already hot by February, and just got hotter as the months went on), and purified our water with a hand-pumped camping filter and betadine (which would eventually trash my thyroid gland).
 <!-- page reader=458 pdf=482 -->
+<!-- Converter note: running header dropped: '458 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=458 pdf=482 -->
 When the monsoon came, the streets flooded two to three feet deep in sewage for a few blocks, and we had to walk carefully to avoid falling into the manholes that were opened in such circumstances to help the streets drain. I give thanks to the other volunteers we met there for their camaraderie, support, and exemplary dedication to helping people.
 
 After a few weeks at Mother Teresa's, I switched to a street clinic called Calcutta Rescue about forty-five minutes north of the hotel by bus, where I mostly worked in the pharmacy and the vitamin A project, but did a few other office and logistical tasks as well. The clinic saw about 200-500 patients per day and more patients down the road by the river at an affiliated clinic for those with leprosy. We got there early, stayed late until everyone had been seen, then would take the buses home through the maddening Indian traffic to the hotel, cook food, try to sleep in the sweltering heat, get up, and do it again.
@@ -6796,6 +7234,7 @@ I remember coming home from the street clinic one day and there was one of them 
 
 For about five minutes he felt along the bottom of the sewer, carefully, patiently, inching his naked body along the ground, and finally he stopped, a small smile crossed his face, and he pulled out a syringe from the bottom of that Calcutta sewage. He licked the bare needle, broke off the top of a small vial he had concealed in his other hand, drew up, shot up right there, and lay back in a daze on the street, dirty needle still hanging from his arm.
 <!-- page reader=459 pdf=483 -->
+<!-- Converter note: running header dropped: 'THANK U, INDIA 459', page reader=459 pdf=483 -->
 It struck me that, when you are shooting up with a needle from the bottom of a Calcutta sewer, you have likely fallen much lower than you ever thought you could fall. I wondered at that point who he had been before, what his parents felt about him, what any children he had might have felt about him, and how much longer he could possibly live.
 
 That snapshot of his suffering would be driven even more deeply home some months later. I was again coming home from the clinic and saw the same man, sitting on the street cross-legged and crying, tears streaming down his face. In his hand was a single white index card that was perfectly clean. He had managed to gather seven extremely small pieces of colored chalk in a little pile on the ground to his side, and had drawn a rainbow on the index card. He was staring at the rainbow and crying his eyes out.
@@ -6811,6 +7250,7 @@ It is also worth mentioning that I didn't go to India with the intention of puri
 In retrospect, I do believe--in some way that a strict scientific materialist might think was some mix of crazy and/or irrational--that somehow doing all that work there did help to purify something karmic and help my meditation practice probably much more than I will ever know. That was never my goal, intent, or even thought at the time, as I just didn't know any better.
 
 <!-- page reader=460 pdf=484 -->
+<!-- Converter note: running header dropped: '460 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=460 pdf=484 -->
 
 Beyond the karmic opportunities, which you will find anywhere there are people, India had many other remarkable qualities. Out of that muck and insanity come extraordinary things. It is not just ancient India, the India that brought us the Vedas, the Upanishads, and the Buddhadharma, but also modern India. There are deep aspects of spirituality and beauty to be found there. I met true living saints there who were humbly and inconspicuously serving some of the most impoverished people in the world. I met numerous people with deep spiritual realizations, many of whom were seemingly ordinary folk doing very ordinary things. I met people who were amazingly happy, bright, and cheerful despite circumstances that would bring many to unmitigated despair.
 
@@ -6825,6 +7265,7 @@ Further, many of the other people you find alongside you helping to ease the wor
 Paraphrasing the Fourteenth Dalai Lama: If you are going to be selfish, be wisely selfish , and do what is truly in your own best interest, which in this case means trying to help others.
 
 <!-- page reader=461 pdf=485 -->
+<!-- Converter note: running header dropped: 'THANK U, INDIA 461', page reader=461 pdf=485 -->
 
 In that same vein, as it were, I believe that the experiences I had while trying to help people but often failing to make what seemed like any significant difference, getting sick, and realizing that I had it pretty darn good helped me to get over myself just a teensy bit. Thus, when I was finally able to go back on retreat in Bodh Gaya , retreat seemed like such a refuge, such a blessing, so precious, so clean, so sane, so safe, so stable, so beautiful, so quiet, and such a fortunate set of circumstances that I could make much better use of that time because the contrast with Calcutta and the outside world helped me to truly cherish the incredible opportunity I had.
 
@@ -6842,6 +7283,7 @@ It was the first time that I had ever heard that done in a way that was so down-
 Second, I remember Norman Feldman's late-night readings, particularly his reading of the Pali sutta that would later become one of my favorites, Majjhima Nikaya, 121, called "The Shorter Discourse on Voidness". I found its words spellbinding, and the thought arose, "Ah, this is it! This is the real thing!" To this day, I still think that. I am very grateful for him sharing that text with us by candlelight late that memorable chilly night.
 
 <!-- page reader=463 pdf=487 -->
+<!-- Converter note: running header dropped: 'THE FIRST BODH GAYA RETREAT 463', page reader=463 pdf=487 -->
 
 Third was Christopher Titmuss himself, for whom I have profound gratitude. <!-- Converter note: footnote 1 dropped --> His embodiment of awakening as a living truth was palpable, open, and inspiring. His cultivation of awakened teachers around him who were from not only various strains of Buddhism, but also from traditions outside Buddhism, embodied a spirit of pragmatism and non-dogmatism regarding awakening as a human right rather than the property of some religion--that was a rare example of what is possible in terms of dharma cooperation.
 His message of engagement with life in all its rich and complex tragicomic glory, delivered from a place of awakening and encompassing a full range of powerfully articulated emotional reactions to a wide range of real-world topics, modeled lessons that it would take me years to assimilate.
@@ -6861,6 +7303,7 @@ I came into the room, all jacked up on my intellect and basically talking out of
 Did I just suddenly learn something valuable from that practitioner and apply it? Was it all of those? Probably. Regardless, it worked.
 
 <!-- page reader=465 pdf=489 -->
+<!-- Converter note: running header dropped: 'THE FIRST MBMC RETREAT 465', page reader=465 pdf=489 -->
 
 About two days later, my breath began to move with the noting. I would note "rising" or "falling" and the breath would rise or fall in nearly perfect synchrony with the duration of the note and then stop; so each stuttering breath became like rapid sniffing and took many notes, otherwise the breath would just stop. This was Cause and Effect (though I didn't know it at the time). The same thing happened when I walked--the feet would move exactly with the notes, with rapid movement of the feet causing rapid noting, and rapid noting causing rapid, jerky movements of the feet.
 
@@ -6875,6 +7318,7 @@ That recording of a monk calmly reciting details, in order, of experiences that 
 
 With a very high level of faith in the technique and despite the extremely irritating restlessness and powerful visceral aversion to practice that arose the moment I sat down, I resolved to sit on the cushion until I had passed Re-observation. It was horrible. It was like my mind and body were cracking open while being crushed and warped in sickening ways. I noted like crazy anyway.
 <!-- page reader=466 pdf=490 -->
+<!-- Converter note: running header dropped: '466 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=466 pdf=490 -->
 If you attempt to model your practice after this story, consider that this might not be an optimal strategy for you, and reread the section on Re-observation, which discusses various other options.
 
 Luckily, even though it was horrible, it did work for me. Within five minutes the horror broke, everything opened, the weight lifted, and very shortly thereafter everything got profound, abstract, and weird but in a totally cool way. So, whereas before there had been a body and a meditator and the usual stuff, now everything changed dramatically, or so it seemed to me, as I was meditating. Suddenly "meditator" was nearly gone except for a very vague background process.
@@ -6889,6 +7333,7 @@ Such a precipitous drop in concentration and insight ability when leaving retrea
 
 I did have the luck to stop by the MBMC bookstore before I got on that train, and I picked up a copy of Practical Insight Meditation, by Mahasi Sayadaw, Agga Maha Pandita (which means arahant, incidentally), as well as In This Very Life, by Sayadaw U Pandita (another arahant, but one whose book doesn't have that title on the cover). I found Practical Insight Meditation to be everything I was looking for. Here were the method and the maps. It was outrageously simple and straightforward, like the best practical how-to high school electronics or chemistry texts from the 1950s (geek, anyone?).
 <!-- page reader=467 pdf=491 -->
+<!-- Converter note: running header dropped: 'THE FIRST MBMC RETREAT 467', page reader=467 pdf=491 -->
 I read it again and again, basically memorizing most of it. I give great thanks to that mighty monk in dark hipster glasses, as that book and the noting technique in it became my gateway to many amazing insights.
 
 Mahasi Sayadaw's approach, and the resulting book Practical Insight Meditation, published in English in 1971, represented a massive foundational shift in the world of meditation. Its plain language, simplicity without sacrificing technical sophistication, directness, and emphasis on lived (not theoretical) phenomenology, along with clear, reproducible landmarks in practice, were paradigmatically groundbreaking.
@@ -6902,6 +7347,7 @@ I reached stream entry on my fourth retreat six months later, and then became co
 
 It may be worth mentioning here that most people are not going to launch that high suddenly into the formless realms and do vipassana there, particularly in such a brief span of time, and it is also not necessary, just damn interesting if it happens to you. I have no idea why I suddenly launched that high on that retreat. It would take me a long time (sometime in late 1996, about a year and a half later) to get back to anything like that level of formless vipassana practice, and by that time I would be somewhere about two paths further along (if we're counting paths, which I was at the time).
 <!-- page reader=468 pdf=492 -->
+<!-- Converter note: running header dropped: '468 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=468 pdf=492 -->
 I reached stream entry on much less concentration than that, and not in the formless realms, just FYI.
 
 On a darker note, on that last day of that third retreat at MBMC, I did not know these maps well at all. I didn't really appreciate what was happening, how close I was to a real breakthrough, and the possible implications of that unknowing. I fell back, back into the Dark Night, and it began to really screw up my life. I won't go into too many details, but I will say that I wish I had had access to a friend with a solid understanding of these maps to help me maintain some perspective in relation to what I was going through. As it was, I was largely blindsided.
@@ -6919,6 +7365,7 @@ I did get some support sometime in October 1995, from a woman whom I knew simply
 
 About a month after that I got a letter from Kenneth Folk. In it he too detailed the stages of insight and said more about Dark Night bleed-through. His additional information on the insight maps was also helpful, but again, the damage had been done.
 <!-- page reader=470 pdf=494 -->
+<!-- Converter note: running header dropped: '470 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=470 pdf=494 -->
 All there was to do at this point was to get stream entry, as I had basically screwed up everything else in my life, including my finances, medical school applications (I had cancelled the large number of good medical school interviews I had managed to get invited to), physical health, emotional state, and my relationship with my partner. There is some strong irony in the fact that my best dharma friend at the time had railed against how he had not been informed of the stages of insight and what the Dark Night could do while struggling with them on his three-month retreat at IMS, and then he didn't inform me of those same stages when I was crashing around in the Dark Night myself after my first three retreats.
 
 I used the ticket from India back to the States that I had planned to use for my medical school interview to come home for the Christmas holidays and get some much-needed recovery time. While en route the airline overbooked a flight and just by luck I got offered free tickets anywhere in the country if I agreed to get bumped to another flight some hours later and, being in no hurry, I took them up on their offer.
@@ -6937,6 +7384,7 @@ Soon thereafter, I soared effortlessly in realms of vibrating suchness, similar 
 
 I had a good interview with Norman Feldman some time on day five of that retreat in which I described to him that everything was fluxing and it felt like things were all trying to sync up. I was pretty sure I knew what would happen when everything finally did sync up, and that it felt like everything was plunging on towards vanishing, and he got this big smile on his face and simply said, "Plunge on!" It was good advice and exactly what I needed to hear. More than that, the basic spirit represented by that open-hearted smile and the simple instruction seemed just perfect, welcoming, and extremely kind.
 <!-- page reader=472 pdf=496 -->
+<!-- Converter note: running header dropped: '472 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=472 pdf=496 -->
 It meant that it could be done, that I could do it, and I should just do it or just let it happen, so I did.
 
 On day six of my fourth retreat, that being January 13, 1996, in Bodh Gaya, India, in the meditation hall of the Thai Monastery at about 10:30 a.m., I had largely stopped doing anything that could really be called practice. Everything seemed just right on its own without my doing anything. Instead, there was this little, vivid, fantasy-like daydream that showed up as I just sat there doing basically nothing. In it, I was imagining that there was this gerbil on a gerbil wheel, and that this gerbil was both a meditator trying to get somewhere and yet also God, and yet God was watching the gerbil that was God.
@@ -6954,6 +7402,7 @@ The horrible feeling and mood lasted a few hours, and by the next day I had mana
 For the next few weeks my mind was powerful beyond reason, and yet I was a complete novice in this new territory. I was a bit like a newly licensed sixteen-year-old driver who has just been given a Ferrari with no brakes and a pair of night-vision goggles. Might I mention here that I was also practicing at what can only be described as far beyond full power, or at least beyond what was full power before, as now there was meditation power like I had never known, staggering amounts of it, and I was using every single bit at basically every single instant of the day to try to see every single sensation in the light of vipassana.
 
 <!-- page reader=473 pdf=497 -->
+<!-- Converter note: running header dropped: 'THE SECOND BODH GAYA RETREAT 473', page reader=473 pdf=497 -->
 
 Here we get into a theoretical conflict. You see, Kenneth had advised me to do strict Fruition practice after getting stream entry, in which I would practice hard and drill hard to get repeat Fruitions as quickly and as often as possible. Part of this instruction might have been motivated by the fact that, as a stream enterer, Kenneth wasn't able to get repeat Fruitions, a fact I learned about seventeen years later. He gained the ability to get repeat Fruitions reliably only after attaining second path. I had taken Kenneth's instruction to heart, and in this way managed at least a Fruition a day for the first few days, then more after that.
 This is clearly of benefit, as it seems better to be able to get repeat Fruitions than not, as not only do they teach you profound lessons about reality and confirm that you got what you think you got, but they also are very nice, at least until their afterglow wears off. However, by practicing with what can only reasonably be described as horribly imbalanced effort, I also succeeded in basically totally frying myself. It was all way too much.
@@ -6968,6 +7417,7 @@ After a few days, I wanted to see what the jhanas were like. During one sit I re
 That neutrality dissolved into space, with body totally gone in true, silently glorious, full-on formless style, everything just boundless. That space became luminous, and that vastness felt so present and clear. That all vanished to nothingness. That vanishing somehow tuned itself to not anything in particular, not even nothingness, then the mind came out from that, and then--wham!--another Fruition. It would have been an interesting skill to practice and get good at, but I didn't really have much interest, being a totally vipassana-rules-over-samatha snob at the time, influenced by my misinterpretations of Mahasi Sayadaw's tradition as I was, and I wouldn't regain the ability to get into jhanas of that depth and cleanliness until about nine months down the road.
 
 <!-- page reader=474 pdf=498 -->
+<!-- Converter note: running header dropped: '474 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=474 pdf=498 -->
 
 One of the things that stream entry did to me was that I began to perceive the world and those around me very differently. Everything suddenly seemed to me the inevitable movement of empty compassion. All emotions were the natural result of confused empty phenomena trying to be happy and reduce suffering, however unskillfully. All meditators were similarly just this empty process moving towards inevitable wisdom. The convergence of attention in Fruition seemed an inevitability for all beings, like leaves falling off trees--one day it is just going to happen to all conscious entities. The section earlier in this book that discusses compassion underlying all negative emotions comes from the insights during this period.
 
@@ -6987,6 +7437,7 @@ No one had told me that the beginning of a new cycle of insight could arise so q
 I had to figure it out the hard way by basically crashing into people.
 
 <!-- page reader=476 pdf=500 -->
+<!-- Converter note: running header dropped: '476 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=476 pdf=500 -->
 
 Was I bitter? You bet I was. Am I still? Yeah, probably, though it's easier to laugh from twenty years' distance. At the time, though, it seemed like a very big deal. Was I also very grateful even to have these difficulties to be bitter about? Absolutely. Finally, during some very strange two weeks at IMS in late February 1996, when I tried to be on staff there but got kicked out due to having "too much rebellious energy" as one person put it (can't blame them, really, as I likely would have kicked myself out, too, had I been them), I had the good fortune to get an interview with Joseph Goldstein. He said very little but did give me the excellent advice, "Nail down what you've got."
 Within a few weeks of relaxing and letting things settle and inclining back to Review territory, I settled into mastery of the previous stages and got on with my life.
@@ -7001,6 +7452,7 @@ Kenneth gave me some dharma advice during this time that was a mix of very usefu
 Shortly after Kenneth's arrival in early July, I crossed the A&P of second path on the way home from a training class at the National AIDS Hotline, and during a subsequent sit on my couch had this cool experience in which I could see the little living room through my closed eyelids that looked almost perfectly identical to the "actual" living room except that my copy of the Oxford English Dictionary looked like a portal to another realm. It turns out that seeing through closed eyelids is common enough during the A&P, and I have had it happen a few times since then.
 
 <!-- page reader=477 pdf=501 -->
+<!-- Converter note: running header dropped: 'THE GREAT STREAM ENTERER 477', page reader=477 pdf=501 -->
 
 Shortly after, I got very anxious and irritable, and after a week or so of me trying to force myself up to Equanimity, with Kenneth and my wife getting extremely annoyed by my obnoxious behavior and edgy energy at that time, Kenneth gave me the very sound advice to stop practicing for three days, and two days later on July 27, 1996, in the break room of the National AIDS Hotline, everything swirled and vanished (mix of no-self door and suffering door) and I got second path, and that is when new troubles began.
 
@@ -7016,6 +7468,7 @@ Despite Bill now believing what he believed about my practice, he would still an
 Thus, Kenneth knew only the vaguest details of what happened next in my life, and basically knew nothing whatsoever of my practice from 1997 to 2003, a period during which our uneasy truce remained in place since I kept everything to myself. From August 1996 through very early 1997 I spent most of my pocket money, which was quite limited, on long-distance phone calls to Bill. This was in the days before cell-phones and before Skype or Google Voice, etc. Bill taught me much that was useful, but he still believed that I was completely delusional and seemed to teach me with great reluctance. It would not be long before that dialogue ended for a few reasons, one of which was that Bill returned to Burma for his last retreat.
 
 <!-- page reader=479 pdf=503 -->
+<!-- Converter note: running header dropped: 'DHARMA POWER, DHARMA POISON 479', page reader=479 pdf=503 -->
 
 The practical points here are many, and if they can help you avoid even a small number of the mistakes Kenneth and I made, then some good will have come of something very painful. Please avoid claiming certainty of what another has attained or not attained, as it is difficult to know definitively. Just as with therapy, be careful of attempting to diagnose or treat close friends and relatives, as your objectivity and accuracy is likely to be limited. For the same reasons, be extremely careful when trying to teach anyone who is very close to you.
 
@@ -7037,6 +7490,7 @@ Here is what my practice often looked like at that point: I would generally sit 
 many times as I could.
 
 <!-- page reader=481 pdf=505 -->
+<!-- Converter note: running header dropped: 'THE MIDDLE PATHS 481', page reader=481 pdf=505 -->
 
 I also spent hundreds of hours of practice time over a few years doing what I call slam-shifting nanas and jhanas. This sort of practice comes mainly out of inspiration from Bill Hamilton who himself was inspired by texts and lines that you will find mostly in the commentaries. Kenneth Folk also helped revive this sort of old practice. I then took it and modified it to suit my practice style, inspired as I was by passages such as the Visuddhimagga, IV, §134, which states that Maha-Moggallana had the ability to enter jhana in a finger-snap or ten finger-snaps, which is called "mastery in resolving". Much more extensive inspirational elaboration on the foundational theory of this technique can be found in the Vimuttimagga (BPS version), VIII, section 3, pp.
 130-131, which describes a similar practice though, without the insight stages and subparts but instead using kasina objects.
@@ -7050,6 +7504,7 @@ I have only a few data points to answer this, as the number of people who have p
 If you want to learn to jump around between jhanas and nanas, I recommend starting simply after laying the proper foundation. First, get at least stream entry. Second path would be better, as many notice that appreciating subtle nuances of mind is easier then, but many of the basics should be within the reach of stream enterers. Next, get good at the Review phase, as that is the phase of mastery, where the stages are much more accessible by mere intention. These foundations make jhana-jumping easier. In fact, it is hard to imagine someone below stream entry successfully doing these practices. Also, if you get good at these practices, it can be surprising how much they can fade when you are up in a new progress phase, only to return in the next Review phase.
 
 <!-- page reader=482 pdf=506 -->
+<!-- Converter note: running header dropped: '482 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=482 pdf=506 -->
 
 Next, start with the normal sequence of the nanas, noticing each stage as it unfolds naturally in order as you practice. Get used to labeling the stages by name and by number so that you associate the labels with the stages. If and when you are able to perceive subphases, add those labels as well when stages arise.
 
@@ -7065,6 +7520,7 @@ Now that you can rise through the stages of insight and turn them into their jha
 Initially start with small jumps that are not so jarring or different, such as from Disgust to Fear, for example. As you get better, you can explore jumps that are farther and between more disparate stages, such as from Re-observation to the A&P or from Misery to Equanimity. You can even try jumping lower than a standard Review phase goes, jumping from, say, Dissolution to Cause and Effect, for example, or Three Characteristics to Misery.
 
 <!-- page reader=483 pdf=507 -->
+<!-- Converter note: running header dropped: 'THE MIDDLE PATHS 483', page reader=483 pdf=507 -->
 
 Now, add in the jhanas, or, if you are a more accomplished jhanic practitioner, start with the jhanas and then add in the stages of insight. I will give the instructions for those who are starting with insight, as I did, but the same concepts apply in the other direction. For those who start with the stages of insight and then add in the jhanas, try going from, say, the second jhana to Desire for Deliverance, then up to the fourth jhana, then back down to Fear, etc. In this way, and with repeated practice, you gain mastery of the stages and states.
 
@@ -7080,6 +7536,7 @@ One can add in Bill's mapping magick, and jump from, say a vipassanized version 
 
 One of the remarkable things about this sort of training is realizing that any mind state or perceptual mode we find ourselves in is rapidly modifiable to something else by the mere inclination to do so, and this insight and ability is profoundly empowering. Also, this sort of practice, done long enough, eventually fosters a sort of meta-equanimity for all states of mind, a disenchantment with even the most remarkable states, such as n4.j7, and a resilience regarding even the most horrible ones, such as n10.n10.n6.
 <!-- page reader=484 pdf=508 -->
+<!-- Converter note: running header dropped: '484 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=484 pdf=508 -->
 If you can do this practice well, you also have a remarkable capacity to taste experience with subtle nuance across a wide range, from hellish to heavenly and everything in between. Do this practice long enough, and you know you can handle nearly anything, as eventually, done well, you learn that, no matter how grating or how blissful the experience is, it ends. As you will see later, this sort of attitude, learned deeply for yourself by your own practice, is the point.
 
 There is something very empowering about being able to crash hard and intentionally into Re-observation with everything you've got and take it to the depths of truly horrible, like diving into the mouth of an erupting volcano, and then, just like that, soar like a ghostly space eagle out into vast, spacious, fluxing formless realms.
@@ -7093,6 +7550,7 @@ These skill sets helped with all sorts of practice aspects later. I also have a 
 Here temptation strikes, a temptation I mentioned earlier. I haven't mentioned much about this phase of my practice before, particularly the slam-shifting nanas phase, as, from my current vantage point, it seems imbalanced, needlessly showy, and really missing the essential point about this moment being the answer to the question of vipassana. I do worry that this sort of practice can lead to serious emotional instability and competition. It would likely be easy to fry yourself if you pushed this too hard, and I was a pretty edgy guy for much of this phase. If you want to try to avoid this sort of bleed-through, stay farther to the shamatha side of practice, stick to lighter states, and reduce harsh transitions.
 
 <!-- page reader=485 pdf=509 -->
+<!-- Converter note: running header dropped: 'THE MIDDLE PATHS 485', page reader=485 pdf=509 -->
 
 That said, I also am sure that this sort of practice has the potential to eventually create the reverse effect: insight into a vast range of mental and emotional territory and an eventual disenchantment and equanimity regarding all of that. It can also cultivate very high degrees of ego strength in the skillful, traditional psychological sense. So, caveat emptor. There is no need to do this sort of athletic and technical practice, but if you do, realize it is a double-edged sword. Pay attention to what it does to your brain and body at that time, particularly when you get up off the cushion, and do back off if needed.
 Taking some time at the very end of a session of this sort of practice to stabilize in something calming and centering rather than edgy and toxic, such as the third or fourth jhanas with the breath as primary object, can help.
@@ -7110,6 +7568,7 @@ As there were no meditation teachers in Chapel Hill who seemed to know anything 
 
 I went on my first retreat at Bhavana Society in October 1996 for about a week and crossed the A&P of my third big insight cycle. The Dark Night wasn't that significant or memorable, and caused little disruption. Why some Dark Nights at various phases of practice cause varying degrees of difficulty is still a mystery that hopefully will be resolved some day. The general theory that I learned from Bill is that at various levels you might have more "stuff" related to that "layer" of mind, and if you had more "stuff", then you were likely to stay at that level longer and have a harder time.
 <!-- page reader=486 pdf=510 -->
+<!-- Converter note: running header dropped: '486 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=486 pdf=510 -->
 This is hardly good science, but I guess it is a good enough working model until we have something better. That said, it does play to the issues model of awakening, which has the problems I mentioned already. The other explicit dharma point here is that some people can get some paths very rapidly and easily, some rapidly and with difficulty, some slowly but without much difficulty, and some slowly with a lot of difficulty.
 
 Anyway, I was starting to regain my abilities to attain the formless realms, and was starting to experiment with rising through the jhanas with a light nanic flavor and coming out of eighth and getting a Fruition, and then on November 20, 1996, while brushing my teeth, I attained what I thought of at the time (and still do in most ways) as third path. Suddenly everything was very different. Before that moment, I had thought of Fruition as being nibbana and reality being something you examined to get a Fruition. Now, everything seemed to be It, everything was at once ultimate reality and relative reality. Form was just form, and that form was empty. This was a real transformation of perspective and paradigm, a whole different way of perceiving things.
@@ -7123,6 +7582,7 @@ Inspired by the canonical and commentarial texts and by Bill Hamilton and Bhante
 
 My strategy involved giving in at times to the shamatha side of things, the smooth, flowing, present-but-less-vibrational side of things to build up the first four jhanas well. As someone post-stream entry, I naturally cycled up through the first four vipassana jhanas when I sat down, typically taking around fifteen to forty minutes, so it was largely just a question of inclining the mind as much as I could to smoothness and to anything pleasant as that pull onward to the fourth jhana occurred.
 <!-- page reader=487 pdf=511 -->
+<!-- Converter note: running header dropped: 'THE MIDDLE PATHS 487', page reader=487 pdf=511 -->
 Thus, by that sort of lateral inclination, I could transform what would ordinarily be a shift through the stages of insight into a drift up the first four jhanas, albeit still colored a bit by some fluxing and vipassana.
 
 Then I would resolve to attain the formless realms, try to remember what it was like back on retreat, try to incline the mind that way, and let that go and stay gently present and see where things would take me. This following formula has worked well for many similar dharma puzzles and I highly recommend it.
@@ -7144,6 +7604,7 @@ Anyway, back to the quest...
 After those frustrating but finally fruitful weeks of re-mastering the formless realms, I could lie down or sit and consistently rise through the eight jhanas in about thirty to forty minutes. So it wasn't that much of a stretch to follow the standard instructions and rise through them with just a bit of a vibrational aspect to them also and incline to nirodha samapatti and see what happened. It was only a few weeks later in mid-December while sitting on the floor of a supply closet before work at the CDC's National AIDS Hotline that I first attained nirodha samapatti very briefly, about forty minutes into my usual one-hour sit. I am not sure how long it lasted, but it couldn't have been that long.
 It is hard to remember now, two decades later, exactly how many times after regaining the formless realms I had tried for nirodha samapatti and failed before finally attaining it, but my rough guess is thirty to fifty consecutive tries, meaning thirty to fifty one-hour sits.
 <!-- page reader=488 pdf=512 -->
+<!-- Converter note: running header dropped: '488 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=488 pdf=512 -->
 In short, should you find yourself in a similar situation practice-wise with similar aspirations, don't give up easily.
 
 The afterglow was so stunning that I was nearly unable to work normally, as the calm that pervaded was so totally chill that I would have these long pauses of silence during calls that day, though somehow none of the callers made any comments or seemed to notice. It was hard for me, being in my mid-twenties, and not as psychologically or emotionally advanced as I was meditationally, not to be impressed with myself and, in fact, to be quite arrogant about what I had managed to accomplish. I would like to think that stating that these things are a problem would save someone else from the same fate, but I doubt that anything but your own personal experience and time can do that, as these are very heady attainments.
@@ -7162,6 +7623,7 @@ You see, as stated earlier (and as you probably already knew if you are enough o
 Then third path (non-returner, anagami) is supposed to eliminate all greed, hatred, and delusion not bound up in the last five defilements that are eliminated at fourth path, arahantship, namely attachment to the formed jhanas, attachment to the formless realms, conceit (something subtler than just arrogance, and really meaning the perceptual sense that there is an "I" in any phenomenon), restlessness and worry, and the last veil of unknowing.
 
 <!-- page reader=490 pdf=514 -->
+<!-- Converter note: running header dropped: '490 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=490 pdf=514 -->
 
 Let me make this clear: I relate to Buddhist practice as I would relate to any other educational system that produces achievable results. Specifically, Buddhist practices contain many time-tested and effective exercises that are designed to produce specific results. Just as I might say something like, "I got a BA in English Literature from UNC-Chapel Hill in 1991," just so I might say, "On January 13, 1996, I got stream entry after doing meditation retreats with practices designed to produce stream entry." I think similarly with respect to the remaining paths, jhanas, and other attainments, as we might proceed from getting a BA, to a Masters, to a PhD and post-doc fellowships, as well as further career development.
 Thus, I think nothing strange about answering a patient's question about when I graduated from medical school and how long I have been a doctor, just as I don't think of it as odd to have done Buddhist practices that lead to specific effects and had them work.
@@ -7175,6 +7637,7 @@ You see, there were all these new layers, all these subtle experiences to invest
 I was cycling again and again, and sometime in early 1997, perhaps March or April, it seemed I went through yet another full path cycle, and yet this was the first time that I completed what felt like a whole new path, and the whole world and the way my brain worked didn't change that much. It was a bit different in subtle ways, but the problem was that now that had been four paths, four path cycles, four clear path cycles, and yet to call myself an arahant would seem preposterous from all other points of view.
 
 <!-- page reader=491 pdf=515 -->
+<!-- Converter note: running header dropped: 'MAP FAILURE 491', page reader=491 pdf=515 -->
 
 Confused and frustrated, I went on another retreat with Christopher Titmuss, Sharda Rogell, and Guy Armstrong. That retreat was mostly just about cycling and frustration, as I got the sense that there was something key that I should finally realize but I didn't know what it was. This was the retreat where Sharda gave me the excellent advice to watch the motion of attraction and aversion that I didn't have the good sense at the time to follow. While Christopher pointed very clearly and directly to an immediacy of freedom here and now, which was one of his strongest and most appreciated emphases, I was too immature in my practice to really get what he was talking about.
 I think that seeds from Sharda's calm and straightforward advice and Christopher's passionate awakeness were planted that would finally sprout about six years later. Christopher and Sharda weren't map people, and I was highly mappy, so our interactions were not optimal. Map fixation prevented me from being able to hear or heed their wise words, which were stated with profound clarity, and likewise prevented me from seeing and appreciating their behavior, which deeply embodied integrity and kindness. Maps prevented me from truly accepting my own experience there and then. Avoid similar mistakes if you can, but if you make them, resolve to learn something from those mistakes and don't repeat them.
@@ -7187,6 +7650,7 @@ Practice at this point consisted of a lot of just paying attention to everything
 
 I also seriously delved into phenomenology during this period. The reasons for this are many, but most significantly I wanted to restore my damaged friendships with Kenneth Folk and Bill Hamilton, both of whom were still convinced I was a hyper-delusional Dark Night yogi before first path.
 <!-- page reader=492 pdf=516 -->
+<!-- Converter note: running header dropped: '492 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=492 pdf=516 -->
 That disparity of dharma diagnosis between us combined with our own immature morality practices to turn the dharma into friendship poison for a very long time. In retrospect, with the benefit of two more decades of practice, Kenneth and I finally agree that our capacity to rationalize our own neurotic asshole-ishness was (and perhaps is) remarkable. However, at the time, I had this odd notion that, should my phenomenology be so airtight as to admit to no other possible dharma diagnosis than where I thought I was, they would be convinced, relax, and we would all have a great time talking about and sharing our experiences and dharma adventures, and would get back to being friends.
 Hopefully, nobody reading this will miss the obvious point that rigorous dharma phenomenology is hardly a basis for a real friendship or for resolution of deep conflicts of identity and role.
 
@@ -7208,6 +7672,7 @@ It is not that the practices I had been doing or the tradition in which I had be
 
 While all those aspects of life were clearly very relevant in a Buddhist context in which morality has been adequately understood and sufficiently cultivated prior to meditation, magick had this deep cultural resonance for me--the heroes of my youth were not Padmasambhava or Asian mythical creatures such as garudas and nagas, but Gandalf, elves, fairies, and dragons. Wands mean more to me than dorjes at some deep level, not that I don't like a good dorje now and then.
 <!-- page reader=494 pdf=518 -->
+<!-- Converter note: running header dropped: '494 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=494 pdf=518 -->
 The Western magickal tradition could unlock forgotten places and play to deep heart-related areas that Buddhist symbolism just couldn't do for me. I get goose bumps when I read Harry Potter. It is just the culture I grew up in. Someone growing up in a different culture would likely have different triggers for similar reactions. One day I think there will be a translation of tantra into Western iconography but, until then, I draw on the iconography and myths of both Eastern and Western traditions to meet my needs. For me, magick was like the deep end of psychotherapy for meditators plus a whole lot more. I got a lot out of it then and still do.
 
 From about 1998 to late 1999, Robert was basically the only friend with whom I consistently conversed about meditation. I had a brief period in late 1996 through 1998 where I tried to be involved in various local meditation groups in North Carolina, but I found them all very frustrating and felt like I was into something very different from what the rest of the participants were interested in, so the fit was extremely awkward. I did meet some very nice, good people in those groups, but I finally gave up on being part of a local group.
@@ -7221,6 +7686,7 @@ Luckily, years later the internet has allowed these few people who really like t
 
 Back to the more linear narrative: other things that fascinated me during the time from around 1997 to 2002 were Vajrayana, Dzogchen, the writings of Chögyam Trungpa Rinpoche, particularly the ninth chapter of his book Journey without Goal about the five Buddha families , which describes various archetypical energies and qualities of being, and how these relate to skillful and unskillful ways of being in the world.
 <!-- page reader=495 pdf=519 -->
+<!-- Converter note: running header dropped: 'WANDERING 495', page reader=495 pdf=519 -->
 It seemed to fill in human dimensions of theory that I had been lacking, and so that period involved a lot of time spent relating to such energies, to the transformation of the various defilements into their awakened counterparts, a view that saw them all as energetic, colorful qualities moving in the world that could either be experienced in the light of duality or in the light of their essential nature.
 
 This point of view now made vastly more experiential sense to me than the traditional ten fetter model (as it is usually explained). I also really liked Trungpa Rinpoche's book Training the Mind and Cultivating Loving-Kindness and the tonglen practice he describes there. I spent a reasonable amount of my formal practice doing that and the brahma viharas along with my other strange magickal and more exploratory vipassana work, as the cycles were the cycles, and those practices more than anything seemed to move those cycles along quickly, which seemed like a good idea and probably was.
@@ -7248,6 +7714,7 @@ Christina Feldman gave me some excellent advice in a few short minutes and with 
 Her advice was to have extremely high standards for the concentration state and give every bit of unbridled attention power to attending to the nimitta, which is the strong, clean, glowing internal image that appears to the meditator when doing certain concentration practices. More than that, the force with which she delivered her advice was itself a teaching, as I got to witness a true living concentration master speak with a stunning amount of personal strength and conviction about a topic I could tell she cared about with immense feeling and knew cold. That intense mode of communication was even more powerful than what she said, as it palpably and unambiguously conveyed a spirit of what totally galvanized effort to attain unremittingly powerful concentration can do.
 I am extremely grateful that I got to witness Christina Feldman in full-power mode, and equally as grateful for the teachings she gave me that day.
 <!-- page reader=497 pdf=521 -->
+<!-- Converter note: running header dropped: 'KASINAS, POWERS, AND RETREATS 497', page reader=497 pdf=521 -->
 My sincere apologies to her for being a presumptuous and disrespectful pain in the ass.
 
 I followed her pithy instruction, spirit, and living example as best I could, visualizing colors without using any kasina object but just amplifying and following the colors on the insides of my eyelids until they began to brighten, grow, and coalesce into something more coherent. On that retreat, I eventually managed to fill the whole space I was sitting in with the color white while my eyes were closed, until that white pervaded everything and my body disappeared. After many failed attempts, I also finally jumped out-of-body from a seated position, something I hadn't done before, but I was only able to stay out for a few very intense and chaotic seconds before snapping back in.
@@ -7266,6 +7733,7 @@ While on the one hand it is so exciting to think of a world in which the powers 
 
 Many people have told me that by writing about the powers I risk giving people the idea that I am simply an insane quack and thus risk jeopardizing not only my own credibility but the trust they are able to put in the sound and practical information presented in other sections of the book.
 <!-- page reader=499 pdf=523 -->
+<!-- Converter note: running header dropped: 'INTRODUCTION TO THE POWERS 499', page reader=499 pdf=523 -->
 It is a fair critique, as I know for a fact that these adverse effects have happened many times. Thus, talking about the powers is a calculated risk, a risk I think is worthwhile and morally obligatory, in the spirit of full disclosure of the risks and benefits of these practices.
 
 Experiences that lend themselves to interpretations that something magickal has occurred are relatively common in the world and more common when people start to do meditation practice. By the time people have very strong concentration, either of the moment-to-moment type cultivated by insight practices or of the shamatha type cultivated by more traditional concentration practices, having experiences of what are generally called the powers is par for the course, though there are people who somehow get through their meditative training with few if any experiences like the ones I will discuss here. Those practitioners are the exception, however, and not the rule.
@@ -7279,6 +7747,7 @@ An even better example: say you went to a party that you thought was a safe, who
 You drink the punch, and thirty minutes later are tripping your ass off and have no idea what the hell is going on. Wouldn't you have wanted to know there was LSD in the punch in the first place? Once you drank it, you might have benefitted from some sense of what to expect and how to handle that sort of trip. Without that practical knowledge, the next twelve hours are likely to go a lot worse than they might have otherwise gone.
 
 <!-- page reader=500 pdf=524 -->
+<!-- Converter note: running header dropped: '500 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=500 pdf=524 -->
 
 In the exact same way, if you are doing meditative practices, you would probably want to know that they can cause some extremely unusual and sometimes extremely disorienting experiences. Again, these may not happen to you, but if they do, it would go a whole lot better if you had some practical tools for handling them. As you move towards the high end of intense dharma practice--for example, the sort of intense practices presented in this book--your chances of running into magickal effects approaches one hundred percent, even if you don't want them to.
 I believe that people who are more likely to have experiences that are strange and different from what might very loosely be termed "ordinary reality" should have a heads-up to that possibility, so that they can benefit from the accumulated practical wisdom of their predecessors regarding how to interpret and handle those experiences. This general common-sense wisdom of drawing on the experience of those with personal expertise applies to nearly everything in life, so it is not surprising it would apply here.
@@ -7312,6 +7781,7 @@ Further, the belief structures of everyone involved, including treatment provide
 The Star Trek character Spock is funny for a reason, but only to a point.
 
 <!-- page reader=503 pdf=527 -->
+<!-- Converter note: running header dropped: 'PARADIGM FLUENCY 503', page reader=503 pdf=527 -->
 
 These same problems that arise from clinging to a rigid materialist paradigm apply to dealing with the experiences of powers. Further, we all have mythic and magickal aspects to our thinking, and pretending otherwise just creates shadow sides. Despite what some of you might think of yourselves, nobody is purely "rational" since, were people rational, scientific materialism would rapidly be seen as limited and irrational by scientific materialists themselves, for example. This rarely happens, which is too bad. Archetypes and symbols play a significant role in our lives whether we admit it or not. Symbols can have huge conscious and subconscious meanings and effects--advertisers know this all too well.
 
@@ -7326,6 +7796,7 @@ In short, practically speaking, there is much to be said for being able to adopt
 Remember the example of the strong practitioner who rose through the formless realms and came out and then traveled out-of-body and gained insights into her big issue as the thing played out in mythic form in the chapter "From Content to Insight"? This is the sort of insight that can be helpful and healing, and which we may have a harder time accessing if we don't make room for paradigms that might initially seem odd or even crazy. Just because we may go there at times doesn't mean we live there all the time, and the real skill is discerning which paradigm would work optimally in which situation.
 
 <!-- page reader=504 pdf=528 -->
+<!-- Converter note: running header dropped: '504 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=504 pdf=528 -->
 
 For instance, you might have just come back from a retreat where you were playing around with visualization abilities, and a few days later you see a troop of radiant angels floating through the walls and into your living room where you are entertaining guests. This was your actual, causal experience, questions of "reality" aside. Whether you choose to ignore the angels, give them lots of attention, mention them to your guests, get down on your knees and begin praying, or run screaming out the door and check yourself into a mental health facility will have different implications for your actual life. These implications should be carefully considered when conducting yourself in the face of such experiences.
 Obviously, in nearly all cases, not reacting in any way that is going to freak out those around you is recommended, though mentioning that you saw such things to someone who can skillfully handle that information is often a good idea. On a side note, if you have learned to see angels, you will probably run into devils soon enough.
@@ -7342,6 +7813,7 @@ Strong insight and concentration practice, even when that practice wasn't dedica
 
 As one Burmese man said to Kenneth, "My brother does concentration practice. You know, sometimes they go a little mad!" He was talking about what can sometimes happen when people get into the powers. Remember, many of these experiences are enough grounds for a diagnosis of mental illness in the conventional medical world, so seek the guidance of those who simultaneously appear to be quite sane and functional who also actually know how to navigate skillfully in this territory.
 <!-- page reader=506 pdf=530 -->
+<!-- Converter note: running header dropped: '506 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=506 pdf=530 -->
 Finding these qualified people is difficult but well worth the effort.
 
 The Diagnostic and Statistical Manual of Mental Disorders (DSM-5 ) does give some wiggle room for expected, accepted altered states and experiences that happen in a standard religious or spiritual context. Pentecostals speaking in tongues is a good example, but we should be wary of using that wiggle room too readily if our level of functioning in the ordinary world has suddenly dropped, as something more serious may be going on. To use the example of the Pentecostals again, they tend to manifest gifts of the spirit such as speaking in tongues in church, where that is considered normal, but then at their workplace they may act just like everyone else, meaning they can turn it on and shut it off. That's really the key point.
@@ -7356,6 +7828,7 @@ Being physically ungrounded, practicing frequently and intensely, and doing visu
 
 You can find lots of information of varying quality about these topics on the internet. If you are worried about the effects of practice on your mental health for whatever reason, check around, start slowly, avoid extreme changes, and keep in the loop someone who is qualified to help manage this sort of practice.
 <!-- page reader=507 pdf=531 -->
+<!-- Converter note: running header dropped: 'CRAZY? 507', page reader=507 pdf=531 -->
 Even if you are a strong practitioner, if you are doing high-intensity practicing, there is lots to be said for having friends around with whom you can talk if you start to feel you are getting too far out there.
 
 That said, there are clearly those who once were sane and healthy who have flipped out when they started practicing hard, and it is an obvious myth that you must have something wrong with you to have these practices precipitate a psychotic, manic, or depressive episode. The practicing hard part is more a question of probabilities. Unfortunately, as we get more data, it becomes clear that these experiences can also happen to previously very sane, functional, ordinary people who practiced at doses that I would have previously considered nearly homeopathic. This is something that many of the people teaching them, such as social workers and clinical psychologists offering mindfulness-based therapies and meditative practices, are often entirely unprepared for, which is a truly ironic situation.
@@ -7368,6 +7841,7 @@ Aside from the question of genuine mental illness and temporary psychosis, tinke
 
 I would suggest care and caution in dealing with all the visions and other unusual experiences that might arise in practice. The primary danger is taking them too seriously and thus assuming they are more important than they really are. It may be a good idea to leave them until very late in our practice unless we have someone around to guide us through their skillful use, or unless we are quite balanced and have been for a significant amount of time, and have a good sense of humor about them.
 <!-- page reader=508 pdf=532 -->
+<!-- Converter note: running header dropped: '508 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=508 pdf=532 -->
 If not, they can very easily magnify our less desirable aspects, and only serve as long psychedelic and manipulative tunnels to nowhere or to destruction.
 
 I remember a letter from a friend who was on a long retreat in Burma and was supposed to be doing insight practices but had slipped into playing with these sorts of experiences. He was now fascinated by his ability to see spirit animals and other supernormal beings and was having regular conversations with some sort of low-level god that kept telling him that he was making excellent progress in his insight practice--that is, exactly what he wanted to hear. However, the fact that he was having stable visionary experiences and was buying into their content made it abundantly clear that he wasn't doing insight practices at all, but was lost in and being fooled by these.
@@ -7384,6 +7858,7 @@ On one end of a hypothetical spectrum, we have people who are overtly psychotic 
 As an aside, please do not assume that meditation will allow you to come off your meds if you are on meds for something like bipolar disorder or schizophrenia. It is not that gentle meditation can't help some people with mental illness, as it can, but it can also greatly increase mental instability at times, so keep whoever helps you manage your illness in the loop about what is going on with you if you get into meditation, and be honest with them about what you are experiencing.
 
 <!-- page reader=509 pdf=533 -->
+<!-- Converter note: running header dropped: 'CRAZY? 509', page reader=509 pdf=533 -->
 
 On the other end of that hypothetical spectrum, we have more benign phenomena, such as just seeing a vision of some flowers or hearing a choir of angelic beings while meditating and without other complexities issuing from these experiences. Conceptual frameworks that use that simple, harmless, and possibly beautiful experience as justification to add pathological labels, such as psychosis or hallucinations, would also be doing harm where none needed to occur. Plenty of meditation experiences are just meditation experiences, the byproducts of strong concentration and nothing more. They do no damage, cause no trouble, impair no function, and so require no pathologizing label, intervention, or undue negative reaction.
 
@@ -7400,6 +7875,7 @@ One of the basic tests of whether people should pursue intensive practice is the
 On another tangent, both mental illness and insight can and often do coexist. I have some very skilled meditation friends who have at times suffered from some significant mental illness es.
 
 <!-- page reader=510 pdf=534 -->
+<!-- Converter note: running header dropped: '510 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=510 pdf=534 -->
 
 Many people get into meditation to deal with their own internal complexities. Further, mental illness may arise that might appear unrelated to our meditation practice. People often start meditating in their twenties or thirties, which is also a common time for initial manic episodes and, in some, the development of schizophrenia. Depression and anxiety (some of which may result from authentic, natural insight into the first noble truth of suffering) are also common reasons for people to start meditating.
 
@@ -7415,6 +7891,7 @@ It is amazing the degree to which we can be so fascinated by the freaky stuff th
 
 Notice that sometimes the powers seem to completely preclude the possibility of practicing insight in relation to them, that is, noting their three characteristics throughout. When we can remember to do that, and if we have the skillset, shredding the experiences of the powers with consistent, sustained, and analytical insight practice can rapidly cause those sensations to scatter like confetti and break up unhealthy fascination.
 <!-- page reader=511 pdf=535 -->
+<!-- Converter note: running header dropped: 'CRAZY? 511', page reader=511 pdf=535 -->
 The insight method of shredding them with rapid-fire investigation was my primary strategy for dealing with the powers for my initial two years or so until I got much more established in my practice and became more comfortable and competent in dealing with unusual experiences.
 
 Sometimes it is simply best to put your mental foot down and just say, "No!" At times, there can be subconscious manifestations of our psychological issues that come up in a magickal, meditative form. Often, we are not very mature in relating to our deeper issues when they come up this way. Waxing Western psychological again, read up on the mature and immature coping mechanisms: just type "mature and immature coping mechanisms" into any internet search engine. Apply the mature coping mechanisms to the powers and your practice and life in general, and you will do better.
@@ -7429,7 +7906,9 @@ I highly recommend that you not be. Instead, reach out and cultivate friends who
 - be sufficiently accomplished so that they have a basis of experience to be able to understand whatever you are going through;
 - have a sufficiently similar vocabulary and conceptual background to yours to be able to understand what you are talking about;
 - be sufficiently versed in the dangers of practice to be able to identify when you are getting into trouble;
-  <!-- page reader=512 pdf=536 -->
+
+<!-- page reader=512 pdf=536 -->
+  <!-- Converter note: running header dropped: '512 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=512 pdf=536 -->
 - be sufficiently stable, secure, kind, ethical, and psychologically mature so that they are not intimidated by or in competition with your practice, prone to other bad behavior, or prone to giving bad advice or freaking out when you tell them about whatever you are going through;
 - be blessed with that precious spirit of co-adventuring comrades rather than teacher vs. student, rival vs. rival, or other unhealthy conception of the relationship between you;
 - keep things down-to-earth, practical, and real whenever possible;
@@ -7446,6 +7925,7 @@ Instead, rank strong morality as among the greatest of the powers, second only t
 
 If you find some of the less skillful reactions to the powers arising in you: acknowledge them, note them, and compensate for them with whatever skillful attempts at humility, empathy, and morality you can muster until you get over yourself. Do basic insight practices on the sensations that make up those feelings and reactions.
 <!-- page reader=513 pdf=537 -->
+<!-- Converter note: running header dropped: 'CRAZY? 513', page reader=513 pdf=537 -->
 The classic argument that the powers will help you sell good dharma and get people attracted to meditation and the like is an exceedingly slippery slope, and good people fall right off that cliff all the time, whereas the psychopaths and narcissists with powers may have already been there waiting at the bottom. The "powers as advertising" argument was explicitly refuted by the Buddha, at least when he wasn't using the powers to advertise Buddhism.
 
 Playing around with powers can also bring up really screwed up stuff from our subconscious that we are just not ready or able to handle skillfully, causing "siddhi bleed-through" into our lives that can range from simply unhelpful all the way to extremely destructive. These powers-fueled issues can sometimes be very hard to integrate. I have spent days pondering some of my stranger experiences, with that contemplation significantly distracting me from the important ordinary tasks I needed to be paying attention to, only to realize days later that I had come to no useful conclusion about what the experience "meant", why it happened, or whether it led to anything useful for myself or others.
@@ -7469,6 +7949,7 @@ You think of yourself as a strictly atheistic scientific materialist , and sudde
 We tend to be pretty invested in the way we relate to all sorts of experiences, with the powers being high on the list of things people tend to be rigid about. Plenty of us cling tightly to our sense of reality despite all the evidence to the contrary. I have spent a lot of time talking with people about their various beliefs, and it is amazing how complex and nuanced people's beliefs are about things they may not even initially admit to believing in. These conversations can be a lot of fun if you set them up well and people are in the right mood and context to have them. If you keep inquiring deeper, you will find that people who initially present as being relatively simple paradigmatically are revealed to be much more complex and nuanced than either you or even they imagined.
 
 <!-- page reader=515 pdf=539 -->
+<!-- Converter note: running header dropped: 'THOSE DAMN FAIRIES ... 515', page reader=515 pdf=539 -->
 
 For example, I know people who believe in God and ghosts but don't believe in any other magickal creatures. I know of people who, while believing in and relying on psychics, also identify as atheists. I know someone who will tell you that all this stuff about magick is clearly delusional, but on more careful questioning believes that they have accurately predicted the future a few times, can cast dark energy at people to harm them if they are not careful, still actively regrets a specific time that they did that decades ago, and is sure that we retain somewhere within us the collective memories of all our ancestors.
 
@@ -7482,6 +7963,7 @@ One of the defining aspects of magick in Buddhism is that mastery of the powers 
 
 Some non-Buddhist magickal traditions might emphasize techniques to summon, bind, and control magickal beings, while others might enter some sort of bargaining or bartering relationship to beings. Others might worship powerful beings whose favor or boons they covet and humbly request. In Buddhism, however, particularly if we read the old texts (the Sutta Nipata is a fun example), we notice again and again that the emphasis is a more skillful relationship to beings.
 <!-- page reader=516 pdf=540 -->
+<!-- Converter note: running header dropped: '516 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=516 pdf=540 -->
 The Buddha set the example by being kind to beings, teaching them the dharma, radiating loving-kindness to them, and relating to them in ways that were fearless and wise. The Buddha was routinely depicted as giving teachings to gods who had great reverence for him and listened with rapt attention. Magical beings become yet another class of beings to try to bring into the wisdom of the dharma. Curiously, there are far more examples of the Buddha skillfully interacting with magickal beings in the old texts than there are careful instructions on meditation practice.
 
 A world full of magickal beings and many vast realms that interpenetrate this universe could be relatively frightening, as we humans are not necessarily at the top of that magickal-being heap, and we are used to being at the top of the heap in this material plane. Instructions in Buddhist texts typically promise that various practices will cause us to have a positive relationship to these beings, which obviously makes Buddhist practice very appealing. It is also explicitly stated in numerous suttas that powerful meditation practice and morality were sufficient protection against attacks by demons, mischievous devas, and spirits in general.
@@ -7512,6 +7994,7 @@ Speaking of textbooks, and now that I have gotten both the standard and nonstand
 - the clear perception that cuts off delusion and brings wisdom.
 
 <!-- page reader=518 pdf=542 -->
+<!-- Converter note: running header dropped: '518 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=518 pdf=542 -->
 
 It is an oddly short list, given the wide range of what people may experience and cultivate, and given the vast range of powers described in the early canonical material. The Visuddhimagga (V, 28-39 or so) adds:
 
@@ -7554,6 +8037,7 @@ Just as with any powerful energy, such as sexual energy, the powers tend to reve
 The various Buddhist schools also have widely varying attitudes toward the powers. Zen basically says they are all illusion and should be ignored, this being the sum of their public advice on the subject. As a Tibetan nun pointed out to me, in the Mahayana and Vajrayana systems that developed in India and were brought to and maintained throughout Tibet, the powers were intended to be of benefit to others within the context of strict ethical disciplines that included the vowed morality of the fundamental vehicle: Hinayana, which literally translates as "small vehicle"; the universal vehicle, or Mahayana (literally "the great vehicle"); and/or the Vajrayana ("the diamond vehicle").
 Unfortunately, powers in the hands of those with questionable ethics, insufficient training and mastery, and wrong intention--regardless of the vehicle they follow--will clearly degenerate into something they were not originally intended for. You can read about abuses in many places and across the centuries. The Theravadins fall somewhere between the "totally ignore the siddhis" attitude of Zen and the "cultivate the siddhis intentionally but with extremely careful observance of vows and strong morality as part of practice" of the Tibetans.
 <!-- page reader=520 pdf=544 -->
+<!-- Converter note: running header dropped: '520 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=520 pdf=544 -->
 There are, however, differences in emphases between the sub-schools of all the major branches of Buddhism.
 
 Some powers are relatively ethically benign: experiencing sensations such as simple colors and sounds, unrelated to formed images of beings, pose few ethical dilemmas most of the time. Things you do to yourself, such as energetic manipulation to relieve back tension or resolve a headache--generally not a problem. Using the powers at an archetypal level to gain insight into yourself and your past and the like--usually okay and maybe quite helpful. All these might be termed "private powers" in that they are basically about you and your own "internal" experience. Most of the time the "private powers" are just fine. Where it gets more delicate is when we start to get into anything that has to do with anyone else.
@@ -7571,6 +8055,7 @@ Just as with anything else you would do to or with someone, consent is extremely
 It is very easy to deceive ourselves regarding the purity and integrity of our intentions. What is deep down in the level of our hearts, guts, and groins is what matters in magick, as that is where emotional energy resides. The powers often come from those deep emotional centers.
 
 <!-- page reader=521 pdf=545 -->
+<!-- Converter note: running header dropped: 'ETHICS AND THE POWERS 521', page reader=521 pdf=545 -->
 
 Those are also deep levels of ourselves that we typically aren't honestly connected to. Thus, even if we believe we told someone what we were going to do and they agreed to it, there is going to be other stuff from more primal, less conscious parts of ourselves that will very likely enter the exchange. If they are okay with that as sophisticated and consenting adults, fine, but most adults are not sophisticated when it comes to the powers.
 
@@ -7585,6 +8070,7 @@ Note: my editor cautioned that I may have a naively trusting blind spot here, an
 
 As an example, let's say that through inclination or just "random luck" (meaning causality too complex to comprehend) you begin to "read" or sense the thoughts and emotions of others. Do you want to tell them this, or even act on these intuitive feelings on the assumption that they are correct? You might get the sense that you can manipulate others' emotions or energetic states in ways that would be considered magickal. Is this a good idea? There are no easy answers to some of the ethical and practical questions that can arise from the siddhis, but I would advise extreme caution and restraint. Respect others' rights and remember that actions done for other than compassionate purposes are likely to cause an ugly backlash.
 <!-- page reader=522 pdf=546 -->
+<!-- Converter note: running header dropped: '522 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=522 pdf=546 -->
 In fact--and this is crucial to understand--even actions done with compassionate intentions can have an ugly backlash, particularly if you cannot truly discern another's situation or developmental stage, so again, care and restraint are often best.
 
 You are hopefully selective and prudent in relation to how you would touch others' physical bodies, so take the same care with their minds and energetic systems. If you are going to be doing these sorts of practices on other people, getting permission beforehand is not only polite, but also critical, as the entities and situations that you interact with and reach out to also affect you. When you enter someone's home turf, they are quite likely to have the home court advantage.
@@ -7602,6 +8088,7 @@ Strong magick comes out of deeply personal feelings and strong intent. Whatever 
 Do good in this world. Write light, compassion, kindness, gentleness, forgiveness, empathy, healing, respect, patience, and peace on the fabric of your mind and this interdependent world. That is my very best advice. Avoid learning the hard way: it can be tragic and destructive for a long time and in many ways for all involved and even for those not directly involved.
 
 <!-- page reader=523 pdf=547 -->
+<!-- Converter note: running header dropped: 'ETHICS AND THE POWERS 523', page reader=523 pdf=547 -->
 
 I am quite aware of the relatively sophisticated arguments that would say that all magick is grey magick, rather than strictly black or white, in that it may benefit some, harm others, and create all sorts of unintended effects whose merits and downsides may not be apparent, as with all actions in this world. It is a reasonable argument. Yet, while acknowledging the grey magick argument as true in some ways, there is still much to be said for staying far to the light and moral end of the path whenever possible, realizing that the best intentions can cause trouble.
 
@@ -7618,6 +8105,7 @@ While Theravada Buddhism clearly states how to obtain the siddhis, it does not s
 We might also check out the later writings of Carlos Castaneda when he was not so fascinated with hallucinogens, such as The Art of Dreaming, or go to an ashram or monastery that focuses on the magickal aspects of spiritual training, such as Pa Auk Sayadaw's tradition, or check out traditions such as ceremonial magick, Wicca, Thelema, the Golden Dawn, and the Astrum Argenteum.
 
 <!-- page reader=525 pdf=549 -->
+<!-- Converter note: running header dropped: 'HOW TO CULTIVATE THE POWERS 525', page reader=525 pdf=549 -->
 
 As you probably already noticed, I use magick with a k due to being personally influenced by these and related traditions, as they advocate making a distinction between "show magic" (illusions based on mechanical mechanisms, props, distraction of attention, and sleight of hand) and the territory of the powers, aka "magick". Donald Michael Kraig's Modern Magick is a classic on the subject, as are the works of Aleister Crowley. Opinions on Crowley vary widely, but buried in the frustrating works of that complex person is gold that is hard to find elsewhere. Despite all of Crowley's obvious quirks, personality disorders, and serious failings, I have a deep appreciation for many aspects of his work and the depths of his dedication to making meditation and magick accessible.
 You might check out Magick without Tears for the better end of his works. Still, aspects of that tradition can sometimes lack a solid grounding in ethics and compassion.
@@ -7632,6 +8120,7 @@ If that doesn't work, learn to visualize clearly the colors white, blue, red, an
 All right, back to how to do this: once you have enough concentration to get into hard fourth jhana with a range of objects and colors, the following is the traditional Theravada Buddhist Powers 101 with some practical points thrown in.
 
 <!-- page reader=526 pdf=550 -->
+<!-- Converter note: running header dropped: '526 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=526 pdf=550 -->
 
 Make the bases clean, meaning bathe quietly and put on clean clothes. This instruction helps but is not necessary.
 
@@ -7651,6 +8140,7 @@ Once you feel that the desired working is clean, good, ethical, and skillful, ri
 Those who have the capacity to enter nirodha samapatti could go that high, though its afterglow is a paradox, in that it is one of the most powerful platforms for magick and yet one of the mind states that is so chill that whatever concerned you and caused you to want to do magick is likely to be swamped by that same long-lived afterglow.
 
 <!-- page reader=527 pdf=551 -->
+<!-- Converter note: running header dropped: 'HOW TO CULTIVATE THE POWERS 527', page reader=527 pdf=551 -->
 
 However high you are able to rise, leave that state and formally intend to make happen whatever you want to occur, which is to release the full pulse of the energy of your intention into the world without hesitation or restraint. If you are going to do this, make sure you commit to it, which is why the third step is so important. Let it go, chill out, and see what happens.
 
@@ -7670,6 +8160,7 @@ You wish to see and feel the energy channels and chakras, and suddenly there the
 You are interested in past life experiences, and a stream of bubbles trails out into space, each containing a vast amount of information about who it seems you were in various previous existences, often with some information about how the entities apparently died. You do loving-kindness practices, and you not only feel your whole world filled with that feeling, but you might even see it shining out like light to all beings.
 
 <!-- page reader=529 pdf=553 -->
+<!-- Converter note: running header dropped: 'MADE PLIANT AND MALLEABLE 529', page reader=529 pdf=553 -->
 
 The first time I got to the level of pliant and malleable was about twelve days into a retreat on which I was using the fire kasina (candle flame practice) and a mantra together. I was already a relatively strong practitioner at that point, in what I think of as the middle stages of awakening, and had as my baseline solid access to the formless realms with minimal set-up in daily life. My daily-life practice during that time included rising from the first to the eighth jhanas at least once per day, usually just before going to sleep, and that foundation helped speed things along.
 
@@ -7684,6 +8175,7 @@ That said, rather than consciously work to this level of strong and fluent maste
 
 I consider myself a well-traveled tourist in the realm of the more formal and dramatic end of the siddhis, but a tourist nonetheless. I can visit, have visited often in fact, but don't live there, at least not on the exotic end of things, and am not much of a native. One exception is lucid dreaming, which I loosely lump into this category, and have been doing since I was about five years old. Another exception is having unusual amounts of energy on tap. However, I know a rare few people who do live there much more fully; these real natives of the siddhis territory grew up in it just like I grew up able to lucid dream.
 <!-- page reader=530 pdf=554 -->
+<!-- Converter note: running header dropped: '530 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=530 pdf=554 -->
 Yet they have much more than just lucid dreaming as their baseline. Since the powers are natural for them, they are as comfortable with them as any capability that dates back to their childhood.
 
 However, for us tourists, and sometimes even for the natives, it is common to find something disturbing or distracting about the powers. For those who find the siddhis happening more easily in daily life, or occurring frequently in their formal meditation practice when they didn't intend to have them, they can often get them to go away just by resolving that they go away, as well as by not giving them any attention, and then they will generally fizzle out. Just as strong intent and formal or voiced resolutions can get us into the powers, just so they can be used to get us out of them--most of the time, anyway. Just as a car is useful because it has a steering wheel, a gas pedal, a brake pedal, an emergency brake, and an ignition switch that can turn it on and off, just so with the powers.
@@ -7704,6 +8196,7 @@ It is the high-stakes way to play the game, and is the basis of most tantric vis
 
 The experiences of the siddhis can help people live in the world in a way so that they appreciate its richness and yet are not grasping at it. At their best, the siddhis can serve as a basis for a very deep exploration of aspects of ourselves that we rarely see with such clarity, particularly the territory detailed by the likes of Jung and the shamanic traditions.
 <!-- page reader=532 pdf=556 -->
+<!-- Converter note: running header dropped: '532 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=532 pdf=556 -->
 Occasionally, such experiences can bring profound epiphanies, moments when we see our issues and shadow sides so clearly that our lives are transformed for the better, though it is true that some of these experiences are just weird and not easily interpreted.
 
 There are also many ordinary and what might be termed "recreational" uses for the powers. Since this is a book on Buddhist practice, I would strongly recommend applying basic Buddhist concepts of morality to these uses as well. Common, relatively easy powers are:
@@ -7725,6 +8218,7 @@ Thus, the potential is great for sending out bursts or, worse, even greater quan
 
 There is nothing like getting into this territory to show just how uncontrolled and undisciplined our minds are and how much unskillful energy might be spinning out into our causal reality.
 <!-- page reader=533 pdf=557 -->
+<!-- Converter note: running header dropped: 'BENEFITS OF THE POWERS 533', page reader=533 pdf=557 -->
 When I say "causal reality", I mean the world of causes and effects that we live in. Even if we take a very conservative and skeptical view of the powers, the view that these are just purely "internal" experiences and nothing more, those who employ strong concentration to cultivate dark and unsavory intentions in their mind streams (and maybe even genetics, as the science of epigenetics is revealing) write those aspects deeply into their way of being. As we are a part of the world, we write those intentions into our world. Even if you don't believe in the unusual external effects, the unsavory consequences experienced in the mind and body because of doing dark magick are very real.
 
 Our inner life shapes our outer life. "All actions are led by the mind. Mind is their master. Mind is their maker," explain the first lines of the Dhammapada, one of the most widely read collections of the Buddha's sayings. Strong concentration and the experiences of the powers can really show us how emotional energies coupled with things like deep archetypal symbols can really alter how we relate to our ordinary reality. Be sure to alter your inner landscape and mental wiring in ways that are as skillful and beneficial as you can possibly manage, for that way you ensure positive outcomes regardless of whether you believe in reincarnation. Those of us who fail to appreciate that what we do in powers territory is altering our wiring for better or for worse are likely to run into trouble.
@@ -7738,6 +8232,7 @@ It is also possible to use the experiences of the powers, particularly the visio
 Experiences of insight in these realms can be staggering and awesome. They are not soon forgotten. Tantric visualization practices at their best make powerful use of this fact. By definition, if you have visualized a three-dimensional intelligent entity who is doing their own thing, you are in strong concentration in the fourth jhana, and it is just a question of seeing the three characteristics of that to get some serious insight, specifically seeing that the intelligence and awareness of any being is the same as your own awareness, or seeing the whole field of experience rotate in three quick shifting twists to have the whole thing vanish and take you out, creating an entrance to Fruition through one of the three doors.
 
 <!-- page reader=534 pdf=558 -->
+<!-- Converter note: running header dropped: '534 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=534 pdf=558 -->
 
 My ability to understand and then write about the three doors (see chapter thirty-one if you skipped ahead to here and haven't read it yet) was greatly enhanced by taking practice to the level of strong concentration and the powers. I think that many practitioners have a hard time understanding the doors because they never stepped up to that level. I also found that the realms of strong concentration and of the powers profoundly enhanced my understanding of jhana, and particularly the third jhana, which is so odd in some ways in comparison to the others. There was nothing like seeing the third jhana drawn out at the level of precise luminous geometry to create a great deal of insight into exactly what the phase issues were and where the attention was and was not clear.
 Seeing this helped me to navigate every Dark Night thereafter much more easily, as now I knew exactly what the fundamental problem was as well as what the hidden strengths of those stages were. These are more reasons to consider cultivating the powers or at least the level of concentration that would allow you to access them to benefit and deepen your own understanding of the dharma.
@@ -7755,6 +8250,7 @@ I myself was surprised where the analysis led, which is to the brahma viharas ("
 
 Whatever language we use to describe the magickal potentials that exist within people in the wide web of causality, we will run into problems when dealing with anyone who is not well-versed in the terminology, not broad-minded, or who is inexperienced in these domains. For example, if you call magick by the name "science", you may alienate both those who have a religious aversion to science as well as scientists who would not lump unusual effects into science. If you call it magick, then you alienate the scientist types or merely the concrete and conventional. At some point, you will see a breakdown in communication with almost everyone, but those with real knowledge and understanding will not have a hard time getting back on track.
 <!-- page reader=536 pdf=560 -->
+<!-- Converter note: running header dropped: '536 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=536 pdf=560 -->
 The trick is to work with people where they are.
 
 #### FORMAL DEFINITIONS
@@ -7776,6 +8272,7 @@ The combination of understanding ordinary magickal effects and relative reality 
 
 Next is the degree to which the act is consciously perceived or conceived as a magickal act. For instance, an ordinary, non-magickally-oriented person might, in a moment of rage, suddenly decide that they wish to send that rage flying through space against the person they are enraged by. If they consciously understood that this act was causal and magickal, they would be more likely tempered by their own moral and philosophical codes than if that act were not recognized as the clearly magickal act that it is.
 <!-- page reader=537 pdf=561 -->
+<!-- Converter note: running header dropped: 'MAGICK AND THE BRAHMA VIHARAS 537', page reader=537 pdf=561 -->
 Thus, we have "conscious magick" and "unconscious magick".
 
 By way of another example, someone might just be walking around in a self-obsessed rage with no obvious awareness that this internal state is very likely to have significant real-world, not to mention subjective, consequences, and this would be an example of unconscious magick.
@@ -7793,6 +8290,7 @@ a. The degree to which practitioners perceive and appreciate ordinary and extrao
 
 b. The degree to which they perceive and appreciate the ultimate aspects of reality, which include such fundamentals as: i. complete interdependence ii. perfect lawful causality and causal efficacy iii. total agencylessness (which yet avoids unskillful nihilistic or responsibility-absolving distortions of that perspective) <!-- Converter note: footnote 9 dropped --> iv. lack of a fixed or unchanging centerpoint v. lack of an independent, autonomous, separate perceiving subject outside of the causal matrix vi.
 <!-- page reader=538 pdf=562 -->
+<!-- Converter note: running header dropped: '538 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=538 pdf=562 -->
 a comprehension that transient manifestation is equivalent to awareness, both ontologically and geospatially vii. atemporality viii. boundarylessness
 
 In general, the more the ultimate aspects of reality are directly and perceptually experienced and appreciated, the more obvious it is that things are interconnected and interdependent to a degree that makes magick much more workable, and provides a deeper appreciation of the vast complexities of causality.
@@ -7810,6 +8308,7 @@ That thirteen is sometimes considered an "unlucky" number, while rabbit's feet a
 The fields of disbelief and belief may vary radically among people. For example, one person may consider a rabbit's foot to be very powerful, whereas another may have occasional premonitory dreams but think that a rabbit's foot taken as lucky is pure superstition. One person may think that traveling out-of-body is not that unusual but that telekinesis is completely impossible. Some believe in angels, devils, spirits, fairies, pixies, trolls (beyond the warty internet species, which we know exist in staggering abundance), and/or ghosts. Some think it possible to speak with the dead, heal by the laying on of hands, read other people's thoughts, or divine the past or future. These are but a few examples of common magickal beliefs in modern times.
 
 <!-- page reader=539 pdf=563 -->
+<!-- Converter note: running header dropped: 'MAGICK AND THE BRAHMA VIHARAS 539', page reader=539 pdf=563 -->
 
 In general, the more people's fields of experience overlap, and the more obviously they overlap, the more fields of belief and disbelief you have to deal with. In these circumstances, overt magickal acts that do not fit with the paradigms of these fields become more difficult. Ways to deal with this include:
 
@@ -7824,6 +8323,7 @@ This example brings up another sub-point of great profundity: it is impossible t
 d. Attempting to work with the specific holes in a person's or a select group of people's fields of disbelief, thus working specifically in ways that they truly believe are possible, so that you do not overtly run into the blocks in their field of disbelief, but instead work with what the group feels is possible. I call this "public consensual magick", as there was a consensus as to what was possible and what was acceptable. Just as the medical profession highly emphasizes informed consent--so as to respect the patient's beliefs and rights--so we should adopt a similar view regarding magickal acts and those involved in them. Obvious examples include such things as faith healing and fortune telling.
 As those who were there often share what happened with people who have different beliefs, public consensual magick often enters the next category. e. Attempting to work in public ways that directly contradict a person or group's field of disbelief.
 <!-- page reader=540 pdf=564 -->
+<!-- Converter note: running header dropped: '540 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=540 pdf=564 -->
 This can be done, but the backlash tends to be significant and often much more harmful to the practitioner than to those whose paradigms were challenged. I call this "public non-consensual magick". Important points about this are: i. It can be astounding how dense people can be in the face of magickal experiences that might challenge their paradigms. The connections people can miss and experiences they can seem to forget happened or that they compartmentalize away can be amazing. While this can be very useful for the magickal practitioner, it is not an effect that we want to count on happening in the face of repetition, nor even count on the first time. ii. People often react negatively in relation to those whose paradigms diverge from their own.
 This is instinctual and, while these reactions can be clothed in the predominant institutions, laws, and decorum of a specific time and place, nonetheless they can be extremely detrimental to the magickal practitioner. We can look to myth, legend, and history for illumination on this point. Consider a fanciful medieval setting and the reaction that various non-magickal people or groups (or those of another competing magickal tradition) might have towards various other magickal ones. Note the common elements of denial, fear, anger, bargaining, and manipulation in the following scenarios.
 
@@ -7836,6 +8336,7 @@ Another extremely important point about having magickal experiences is that your
 Real practical wisdom involves working with this to everyone's benefit or at least not to anyone's detriment if you can help it.
 
 <!-- page reader=541 pdf=565 -->
+<!-- Converter note: running header dropped: 'MAGICK AND THE BRAHMA VIHARAS 541', page reader=541 pdf=565 -->
 
 There is a difference between our inner world diverging from "the non-magickal norm" and our appearance diverging from it. This has to do with external marks of being "different", such as unusual clothes, tattoos, hairstyles, props (such as wands, daggers, pentacles, crosses, amulets, dorjes, bells, incense, etc. ), special languages, special symbols on belongings, etc. Having cool and unusual props can be great fun, as well as help to create situations that are more conducive to certain desired roles, behaviors, and states of mind. They can be useful physical reminders of more seemingly abstract spiritual qualities and principles. For example, I have a Medicine Buddha thangka that I take as inspiration to use magick in healing ways and to develop healing qualities.
 Props can have the positive impact of giving us a sense of there being something special and symbolic in what we do.
@@ -7851,6 +8352,7 @@ a. Immediate magick is that which has an immediately obvious effect: you wish th
 
 b. Delayed magick is often of broader, subtler, and more complicated scope: you wish for some complex work situation to resolve in your favor, and two months later it does. This sort of magick can be much more satisfying in some ways, as typically it involves situations that in the grand scheme of our lives are more important than many immediate magickal effects, but it lacks the spectacle of well-done immediate magick. Delayed magick is much more often done as private or stealth magick, but if you advertised it and turned it into public magick--however consensual--negative reactions often would be forthcoming, and you would have to deal with fields of disbelief. All other factors being equal, delayed magick is usually easier to accomplish than immediate magick.
 <!-- page reader=542 pdf=566 -->
+<!-- Converter note: running header dropped: '542 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=542 pdf=566 -->
 That said, immediate magick will always have delayed consequences we won't necessarily recognize are a result of the spell we cast, as causality rings on and on and on.
 
 The example of the candle flame moving versus the work situation resolving raises another important consideration: there is magick that works within what might appear to be natural causal mechanisms and effects, for example, the work situation resolving, and magick that works by what are, for most, clearly extraordinary or unnatural magickal methods and effects, such as the candle flame moving. For lack of better terms, and defaulting to limited and inaccurate paradigms, I call these, naturally enough, "natural magick" and "unnatural magick".
@@ -7867,6 +8369,7 @@ b. The degree to which you are specific about exactly what outcome you desire an
 
 In a similar vein, each one of us has an ability to feel into the specifics of the web of causality that relates to our specific true desires. This has three aspects: a.
 <!-- page reader=543 pdf=567 -->
+<!-- Converter note: running header dropped: 'MAGICK AND THE BRAHMA VIHARAS 543', page reader=543 pdf=567 -->
 The degree to which you can imagine the outcome you wish for happening, in other words, its "plausibility". The greater the degree of plausibility, the less you will have to deal with your own and everyone else's fields of disbelief. For instance, if you wished to point your finger at the sun and have the sun suddenly vanish forever, this is obviously significantly less plausible than if you wished to have a black sphere appear between you and the sun that only you could see.
 
 b. Deeper than that is the degree to which you can feel out the possible waves of resonance of broader implications of what you truly desire happening.
@@ -7882,6 +8385,7 @@ You wish to jump out-of-body: suddenly you are out. You wish to have deep intuit
 
 b. The confidence of the agent: never underestimate the ability of someone who truly believes they can succeed, or the degree to which a lack of confidence can scuttle an otherwise very well set-up magickal act. c. The level of single-mindedness of the agent.
 <!-- page reader=544 pdf=568 -->
+<!-- Converter note: running header dropped: '544 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=544 pdf=568 -->
 Having the sum of our attention, passion, and intent dedicated to our act is much more likely to result in stronger effects than the mind that is distracted or divided. By "divided", I mean that it is common to have mixed feelings about our intended outcomes, even if we are not entirely in touch with those internal conflicts.
 
 d. The familiarity of the agent with that specific act will also make it much easier: repeated practice of an act makes it easier and easier, with some notable exceptions that are too complicated to detail here.
@@ -7897,6 +8401,7 @@ Were we to put these on a spectrum, we would find that the closer we are to the 
 That list of closely related conditions also clearly hints at how various factors might influence each other. For instance, morally conflicted magick is also likely unconfident magick, as is unfamiliar magick. Unconfident magick is likely to be distracted magick. Poorly aligned magick is likely to be apathetic magick, which itself is likely to be poorly concentrated magick. This leads to the next point, and finally brings things back into a more Buddhist context. Training the mind to have positive mental factors, ethical motivations, and less specific and more universal forms of well-wishing and compassion is an extremely good plan from a magickal point of view, both for ordinary magick and extraordinary magick, meaning the sum of intentions and their effects.
 
 <!-- page reader=545 pdf=569 -->
+<!-- Converter note: running header dropped: 'MAGICK AND THE BRAHMA VIHARAS 545', page reader=545 pdf=569 -->
 
 #### THE BRAHMA VIHARAS
 
@@ -7919,6 +8424,7 @@ Still, you may be reasonably be asking, "Why is it that you view the brahma viha
 
 a. The brahma viharas are generally in the (somewhat inaccurate) category of private magick, and even if you make them public magick by, say, chanting out the phrases in some hopefully appropriate public context, hardly anyone would object or find anything odd in wishing others well or in the other three practices. Still, the category of private magick is a relative one, as the field of causality is unavoidably interconnected.
 <!-- page reader=546 pdf=570 -->
+<!-- Converter note: running header dropped: '546 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=546 pdf=570 -->
 Actions done in your own mind stream are guaranteed to have implications for the rest of the world.
 
 b. The brahma viharas are not specific regarding the question of immediate versus delayed magick, and leaving that question open makes for a more workable situation.
@@ -7945,6 +8451,7 @@ As to the influence clouds that emanate from the wishes of other beings, given t
 
 l. As to luck, I am perhaps being a bit magickal and optimistic in my thinking here, but it is easy to imagine, should there be any such thing as luck, that luck favors these most fundamentally beneficial workings.
 <!-- page reader=547 pdf=571 -->
+<!-- Converter note: running header dropped: 'MAGICK AND THE BRAHMA VIHARAS 547', page reader=547 pdf=571 -->
 The workings of karma are imponderable, but the conditioning within the agent during the practice of the brahma viharas is extremely meritorious and therefore beneficial. m. The last factors are to make the brahma viharas familiar and to practice them in a conducive setting. The first is simply a question of repetition, and the latter is realizing that any setting may be a good place to practice these qualities that are so needed in this aching world.
 
 n. In short, the brahma viharas naturally meet all the criteria that make for the most powerful and beneficial magick, and it is hard to come up with anything else that does this in quite that way other than turning attention to directly comprehending the true nature of all sensations, as is frequently mentioned at the end of texts that deal with magick, such as "The Fruits of the Contemplative Life" (DN 2).
@@ -7969,6 +8476,7 @@ b. Pick a comfortable meditation posture if possible.
 
 c. Reflect on the dangers of the quality of mind that the chosen brahma vihara most directly opposes. i. Loving-friendliness directly opposes hatred. Reflect on the dangers of harboring hatred. ii. Compassion directly opposes cruelty. Reflect on the dangers of harboring cruelty. iii.
 <!-- page reader=548 pdf=572 -->
+<!-- Converter note: running header dropped: '548 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=548 pdf=572 -->
 Joyous appreciation directly opposes jealousy and envy. Reflect on the dangers of harboring jealousy and envy. iv. Equanimity directly opposes both grasping and hatred. Reflect on the dangers of grasping (greed or not letting go) and hatred. Equanimity helps counterbalance getting overwhelmed by the feelings that the first three can sometimes bring up. It also helps prevent the other brahma viharas practices from becoming exercises in unskillful sentimentalism and codependency.
 
 d. Each of the brahma viharas is associated with a specific phrase that is used to cultivate the sentiment until the feeling of the brahma vihara can itself be taken as the meditation object, and so the next step is to learn the phrases for that brahma vihara. The phrases may be modified to suit your inclinations, and appear in various forms in various places. Each phrase is used to extend the quality of the brahma vihara to various categories of beings, so a blank is included in the phrase that we fill in with the appropriate category as we progress through them. Here I render them as: i. For loving-friendliness: May _____ be happy. May ____ be peaceful. May _____ be safe. May _____ live with ease. ii. For compassion: May _____ be free from suffering. May their suffering finally cease.
@@ -7981,6 +8489,7 @@ f. When working with the categories in this way, it is traditional to stick to t
 
 g. We may also extend the feelings in various directions: i.
 <!-- page reader=549 pdf=573 -->
+<!-- Converter note: running header dropped: 'MAGICK AND THE BRAHMA VIHARAS 549', page reader=549 pdf=573 -->
 In front ii. In back iii. To the sides iv. Above v. Below vi. All around pervading everything everywhere. <!-- Converter note: footnote 11 dropped --> h. As we repeat the phrases, we try to connect to the fundamental feeling indicated by the words. i. We must guard against both the far enemies (emotions like greed and hatred listed above that the brahma viharas directly oppose), and the near enemies, which are facsimiles of the brahma viharas that are not the genuine quality but instead problematic impostors. These are: i. For loving-friendliness, the near enemy is grasping desire, attachment, or lust. ii. For compassion, the near enemy is pity. iii. For joyous appreciation, the near enemy is also desire. iv. For equanimity, the near enemy is indifference. j.
 As the feeling of the brahma vihara grows, we turn that feeling into an object of shamatha practice, such that we take that feeling and develop it directly, working with it, expanding it, gently coaxing it through any blockages or sticking points we find, extending it through our body until it pervades our whole body, and finally expanding the feeling everywhere. This is good advice for any jhana practice. k. In this way, we may use the first three brahma viharas to attain up to the third jhana , as they still contain a pleasant feeling of some sort. We can take this type of equanimity to the fourth jhana and beyond, as equanimity is the basis of the formless realms.
 l. As barriers, distractions, or issues arise during the practice, we open, we soften, and we connect with the deep and fundamental feeling of the chosen brahma vihara, and slowly extend that one through whatever blockages we encounter to reach everyone and pervade everywhere.
@@ -7989,6 +8498,7 @@ m. Much additional accessible material may be found in Sharon Salzberg's Lovingk
 
 One of the remarkable things about the brahma viharas is that their practice can automatically start to do what I advocated in the chapter "Harnessing the Energy of the Defilements", in which I recommended finding the skillful aspects of emotions that we might otherwise label as unskillful. It turns out that enough good brahma vihara practice can begin to show us the hidden tendencies towards kindness, empathy, compassion, and equanimity that underlie other, more difficult emotions.
 <!-- page reader=550 pdf=574 -->
+<!-- Converter note: running header dropped: '550 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=550 pdf=574 -->
 We notice that these beneficial qualities cultivated by the brahma viharas are what those unskillful emotions were trying to accomplish in some way, and so the brahma viharas can help transform our hearts to connect more naturally with some of the most skillful magick there is. I highly recommend spending at least a few minutes every day with at least one of the brahma viharas. They can be done in nearly all circumstances of daily life but, as always, be careful when doing any meditation while performing a task such as driving or using dangerous equipment.
 
 Loving-friendliness practices are also among what are called in the Theravada "the four guardian meditations", sort of the Theravada meditative equivalent of a magick circle of protection. For the actual source of the practice, check out the Sutta Nipata 1.8 (SN 1.8), as well as chapter nine of the Visuddhimagga or chapter eight, section five of the Vimuttimagga, which have great instructions on all the brahma viharas. The other three guardian meditations are "reflection on the positive qualities of the Buddha" (to inspire faith), "recollection and contemplation of death" (to inspire effort and reduce attachment), and "reflections on the loathsomeness of the body" (to counter lust, attachment, and vanity).
@@ -8003,6 +8513,7 @@ There are many bodhicitta practices, and you can find them in countless books on
 
 Finally, the greatest benefit of having the level of mental control, galvanized intent, and concentration that lead to the more exotic powers is that we may turn this well-tuned mind to wisdom, to the understanding of impermanence, suffering, and no-self. Wisdom is listed as the greatest of the powers, the ultimate reason for learning to cultivate them. In this, we rise to the fourth jhana or rise to and leave the eighth jhana and see the true nature of experience, allowing us to cut through delusion and untangle the knot of suffering and ignorance.
 <!-- page reader=551 pdf=575 -->
+<!-- Converter note: running header dropped: 'MAGICK AND THE BRAHMA VIHARAS 551', page reader=551 pdf=575 -->
 This is the final punch-line of many a great sutta for good reason.
 
 Further, wisdom teachings have their own magick to them. Perceiving sensations clearly transforms them into something more workable than the way we typically perceive them. Perceiving emotional energies as patterns of transient, natural sensations can make them vastly more workable. Attaining deep, transformative insights and the stages of awakening can themselves shift our way of perceiving issues that we might otherwise have tried to solve at a more mundane magickal level. Feeling deeply into any shifting disturbances in our field of experience can help resolve those disturbances. Further, the texts state that realization provides defense against some of the magick of those of lesser stages of realization or magick performed by the unrealized. <!-- Converter note: footnote 12 dropped -->
@@ -8022,6 +8533,7 @@ Mixed in with my vanity about practice was and is the predictable flip side of p
 As an aside, I frequently encountered that odd sort of disbelieving after becoming a doctor, and would find myself driving to work thinking, "Am I really going into a hospital to take care of patients? I don't know anything about that," and then I would arrive at the emergency department and somehow know what to do. It turns out this sort of thinking is common in many people, particularly professionals, so it is not surprising it should apply to meditators as well.
 
 <!-- page reader=553 pdf=577 -->
+<!-- Converter note: running header dropped: 'BHAVANA SOCIETY 2001 RETREAT 553', page reader=553 pdf=577 -->
 
 #### FIRE KASINA PRACTICE
 
@@ -8038,6 +8550,7 @@ This whole sequence was still taking maybe a few minutes.
 
 The next part took the subtlest concentration to get past; it took broad concentration, trusting concentration, easy concentration, like looking at something just with your peripheral vision, like trying not to spook an animal by looking at it. I would go up through the sequence to the whitish moiré lines, and then somehow, far out on the periphery and mostly out of phase with attention, these rainbow flux-lines started showing up and moving in very complex ways and curling into patterns that reminded me of Aztec art, all with manifold radial symmetry. Getting through this phase required letting the images do their thing and allowing the attention to go broad and sort of dreamy.
 <!-- page reader=554 pdf=578 -->
+<!-- Converter note: running header dropped: '554 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=554 pdf=578 -->
 Then that would fade and I would open my eyes and do it again. Thus, the sequence was flame, red dot, red dot with spinning gold stuff (sometimes a star, sometimes more like intricate, fine, gold Arabic calligraphy), black disk, black disk with moiré tangents, wide Aztec rainbow flux lines around the periphery, dreamy phase, space out, open eyes, repeat.
 
 By this point I am a few days into this kasina practice. At some point around here I added a fun and resonant mantra running in the background that just came to me and that seemed to make things more interesting.
@@ -8053,6 +8566,7 @@ Now practice got even more interesting. I started to notice that my concentratio
 
 Red: I started playing with just getting the kasina off my own eyelid colors without using an external object. I would stare at the inside of my closed eyes and started taking red as object, building up the strength of the red color until finally, when I opened my eyes, I noticed that everything was red, just as the texts stated would be the case for someone working on the red kasina.
 <!-- page reader=555 pdf=579 -->
+<!-- Converter note: running header dropped: 'BHAVANA SOCIETY 2001 RETREAT 555', page reader=555 pdf=579 -->
 I started noticing that I could just intend to visualize objects as red and they would show up: things like a red alligator. I just wanted one to show up, and there it was. I visualized all kinds of strange animals and other objects and there they were, red and glowing. Eventually I could visualize red things while walking around, which was a new level of concentration for me, so now I practiced that while walking during my red phase on that retreat.
 
 Pentagrams: I had gone through a period of more formal Golden Dawn/Crowley/Donald Michael Kraig-influenced practice with Robert Burns , and had been very frustrated that I couldn't see the symbols I was drawing in the air during rituals such as the classic "lesser banishing ritual of the pentagram". It suddenly occurred to me in this phase to try this again and, voilà! I put my finger to the air, and suddenly everything slowed down, space seemed to thicken slightly, and a blue flame rolled off of my finger and onto space like floating radioactive syrup that lingered there in a way that it never had before. It was truly a cool feeling. Now I got what they were talking about.
@@ -8066,6 +8580,7 @@ Manipulating flame : here is the part that really got my attention far and beyon
 
 That day it was calm and clear, the cabin had no windows open, because it was deep into winter, and the oil lamp had a fluted protective glass around the flame. I had been staring at it for days and it hadn't wavered once. Thus, my immediate question was: did I move the flame, or did I just imagine that the flame moved and saw that as what I wanted to see?
 <!-- page reader=556 pdf=580 -->
+<!-- Converter note: running header dropped: '556 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=556 pdf=580 -->
 Without someone else there, I can't tell you the answer.
 
 #### MORALITY AND MAGICK
@@ -8083,6 +8598,7 @@ However, after moving the candle flame, I began to think, "Holy shit, every frig
 
 Thus, it was, ironically, that by playing a juvenile recreational game with the powers, I finally began to get some actual insight into the profundity of the first few lines mentioned already from one of the most commonly read of all Buddhist texts, the Dhammapada, which clearly states in the most unambiguous terms: "All actions are led by the mind.
 <!-- page reader=557 pdf=581 -->
+<!-- Converter note: running header dropped: 'BHAVANA SOCIETY 2001 RETREAT 557', page reader=557 pdf=581 -->
 Mind is their master. Mind is their maker. Act or speak with a defiled state of mind, and suffering will follow." My appreciation for the profound importance of morality training was greatly increased by those experiences of trying to move the candle flame.
 
 Back to somewhat more mundane occurrences, I remember one day on the retreat, I was walking along doing my mantra and I began to hear what sounded like a female evangelical preacher giving a sermon whose content had some pretty inflammatory and paranoid overtones. This went on for about five minutes. Some days later I would recall this and remembered that this had occurred just before noon on Sunday, meaning about the time that such a sermon might take place. This was my one experience with a small episode of what might be termed "divine ear", or just good old psychotic paranoia. Luckily, it didn't recur, mostly as it didn't seem a good direction to go in, so I rapidly turned my attention elsewhere.
@@ -8103,6 +8619,7 @@ If you are looking for a book that does a good job of explaining a modernized Ti
 
 I got very good at being mindful of all the sensations of my scalp and face. I was trying to get so good at noticing all the categories of sensations that could make up the illusion of a separate self or subject that nothing would be left to create this illusion, as that habit of clearly perceiving the sensations that made up the illusion would finally become automatic. There is much more that could be said of that period, but much of it would sound repetitive, so I will summarize: after much struggle and experimenting with practices and experiences that might be considered relatively fancy, and after getting very frustrated with all of that, I felt strongly that I had to do another retreat.
 <!-- page reader=559 pdf=583 -->
+<!-- Converter note: running header dropped: 'AROUND THE WORLD AND FINDING HOME 559', page reader=559 pdf=583 -->
 So, I took some night classes and, in the fourth year of medical school, crammed all of my rotations together in the first semester, used weekends for residency interviews, and managed to graduate from medical school a semester early in December, 2002. This gave me a large block of time before residency to travel overseas.
 
 #### THE SECOND MBMC RETREAT
@@ -8119,6 +8636,7 @@ I was taken aback a bit, since, for all my frustration and sense of failure, I w
 Medical residency was coming, which honestly terrified me, given the stories my dad had told me about what it was like when he went through it back in the day (though it wasn't quite as hard in terms of hours by the time I got there, it was still difficult). Retreat time would be extremely hard to get for the next three years, and I had only three weeks on this retreat, which seemed too short. I was sick to the marrow of my bones of my current way of perceiving things, so those combined to produce a massive mobilization of heartfelt effort.
 After a week of pouring basically every last ounce of power into perceiving every single sensation everywhere in the entire field come and go on its own, it seemed that I could perceive nearly everything come and go, but the cycles continued, albeit now much, much faster, given the retreat setting. As the power spun up higher and higher, it got so that I was having a Fruition every few minutes even when walking.
 <!-- page reader=560 pdf=584 -->
+<!-- Converter note: running header dropped: '560 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=560 pdf=584 -->
 However, practice was still in many ways as it had been before other than the extreme intensity and rapidity of it, and this was profoundly unsatisfying.
 
 I was also sitting with a teacher who seemed completely at ease and matter-of-fact with everything I brought up--cycles, jhanas, nanas, paths, dharma theory, whatever--and although none of it particularly impressed him, he clearly seemed to get the key point beyond all of that. Again, he seemed completely comfortable, relaxed, at ease about all of it. This was the first time reports of my practice had gotten that response from anyone, teachers included, and it was such a breath of fresh air. Most of the time during interviews, Sayadaw U Pandita Jr. would tell a simple dharma story, typically about Burma, which he clearly loved, and then just sit there, smile, hold his hands wide, and say something welcoming and calm like, "This is very nice. Come on. Any time."
@@ -8134,6 +8652,7 @@ It was amazing. It was what I had been looking for. I knew it was the answer: ev
 Experience itself, as it was, however it was, was automatically it. As we will see, something in me contracted around this point shortly enough; but, for an hour or two, the utter simplicity of the pure sense doors doing their natural thing reigned.
 
 <!-- page reader=561 pdf=585 -->
+<!-- Converter note: running header dropped: 'AROUND THE WORLD AND FINDING HOME 561', page reader=561 pdf=585 -->
 
 True agencylessness is an acquired taste. I remember the first time that I fully appreciated that fact. It was during that first phase of being untangled. I was so excited by what had happened that I went into my room to sit on my bed. Then, without warning, the body got up and headed across the second-floor walking room towards the bathroom. Strangely, there was no obvious sense of where it was going, why, or what it was going to do when it got there. It went to the bathroom, picked up the laundry out of the little spinning dryer, took a drink of water from the sink, and headed back towards the room.
 
@@ -8150,6 +8669,7 @@ The relationships between intentions and actions become much more obvious in Cau
 
 As the Three Characteristics kicks in, practitioners will notice strange movements and tensions starting to show up in a way that is clearly not entirely in their control. Those who can get past the irritating sensations and hard pains and turn to the no-self aspect of that state will realize that so many sensations arise totally on their own, including the irritating tensions and strange movements.
 <!-- page reader=562 pdf=586 -->
+<!-- Converter note: running header dropped: '562 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=562 pdf=586 -->
 By the time of the A&P, many practitioners will be noticing all sorts of fascinating sensations, vibrations, pleasures, and other rapturous experiences welling up naturally, but many will be too enamored of these experiences to contemplate the remarkable fact of the natural, causal, welling-up itself. Still, if you know what to look for as you cycle through these stages, you can focus on that aspect, the aspect that debunks the agent.
 
 Dissolution tears down so many aspects of the agent. So many aspects of experience are perceived to fall away, dissolve, disappear, and, if we notice that intentions themselves just dissolve even before they lead to actions--that couch-potato effect--then we can gain direct insights into that aspect of the illusion of the agent. The rest of the Dark Night brings up so many experiences naturally, though their unpleasant aspects and the fact that they are hitting so close to home tend to overwhelm many practitioners.
@@ -8163,6 +8683,7 @@ At that point, we have perfectly glimpsed for just a moment not only the illusio
 One thing I should mention about models that involve agencylessness, no-self, equanimity, and the like, as well as sitting through pain, pleasure, boredom, hunger, and all the rest, as is generally required on a serious course of meditation: there is a shadow side that is easily created from passivity, unskillful tolerance for situations that are suboptimal, and a lack of care for yourself and possibly others. With that pain in your chest you might think, it will pass, when perhaps being so cavalier about health is not an adequate plan of care. That need to clean your house, you might say to yourself, just more Mara, more samsara, not really needed.
 
 <!-- page reader=563 pdf=587 -->
+<!-- Converter note: running header dropped: 'AROUND THE WORLD AND FINDING HOME 563', page reader=563 pdf=587 -->
 
 That relationship that you just let crumble--maybe it could have used just a bit more gratitude, attention, and love. You get the picture.
 
@@ -8179,6 +8700,7 @@ Then, an hour or two later, it happened again, a shudder, a wobble, like a top s
 Shortly thereafter, during a meeting with Sayadaw U Pandita Jr. about my practice, and while I was in the synced mode of attention, I said simply, "Cycles, stages, powers, experiences: they all come and go on their own," and then I just smiled. He looked at me and said with a huge smile directed to the nun sitting next to me, "Did you hear what he said!?" like it was the most beautiful and important thing in the whole world, which it was to me at the time and still is.
 
 <!-- page reader=564 pdf=588 -->
+<!-- Converter note: running header dropped: '564 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=564 pdf=588 -->
 
 So, the pattern went on, every few waking hours, for almost a week. Heartbroken, everything screwed up, cycles, stages, Fruitions, jhanas, formless realms, all utterly dissatisfactory. Then, after an hour or two of good practice on just what was happening: flip, wonder, amazement, happiness, rightness, satisfaction, centerlessness, effortlessness, immediacy, and peace. Then, an hour or two later: wobble and fall.
 
@@ -8196,6 +8718,7 @@ I should mention something here about Sayadaw U Pandita Jr.: it was just great t
 There is much to be said for devotion to those worthy of devotion, which unfortunately is a pretty small number of teachers, but if you find a good one, an honorable one, an impeccable one, then devote yourself to that teacher by studying well, listening to and applying what they say, and practicing with everything you have, as it is likely to pay off.
 
 <!-- page reader=565 pdf=589 -->
+<!-- Converter note: running header dropped: 'AROUND THE WORLD AND FINDING HOME 565', page reader=565 pdf=589 -->
 
 All these years later the field has never destabilized again, the wobble never recurred, and things never un-synced. I knew when it happened that my vipassana quest was over. I had the answer I sought, and it has held up, event after event, challenge after challenge, cycle after cycle. There have been many interesting ways this insight has percolated through old patterns and relative issues. There have been many interesting shifts of perspective that have arisen from that integration process. However, getting that core insight in the first place is really the key point, the thing that made the difference I was looking for, and so hopefully this book will help inspire that in you, assuming you don't already have it, as you just might, and if you do, good on ya!
 I give great thanks to the thousands of practitioners over the millennia who have preserved and transmitted these teachings for those of us living today. May we do our best to live up to their standards and find ways to continue to realize and transmit the dharma to those who come after us.
@@ -8220,6 +8743,7 @@ Take a simple descriptor, such as "bliss". For some, a subtle pleasant feeling m
 
 People will often judge their own practice and those of others based on totally different factors that are largely unrelated to the specifics of that practice. Reality testing shows again and again that those vying for power in a community are significantly more likely to disparage and, undervalue the practice and accomplishments of their rivals subtly or overtly regardless of the bare phenomenology.
 <!-- page reader=567 pdf=591 -->
+<!-- Converter note: running header dropped: 'MORE PRACTICAL TIDBITS 567', page reader=567 pdf=591 -->
 Similarly, those who wish to attract the friendship, approval, and even love of other practitioners are more likely to view their practice in a more favorable light, often leading to overstating attainments. Given that nearly everyone is subject to these sorts of distorting forces, assessment of relative levels of practice gets to be a very slippery business. Getting a straight read by a disinterested but skilled party is difficult, as there is almost always some degree of interest or agenda.
 
 Further, if we are talking with people who are not from our tradition, or from a similar tradition that may diverge even subtly on the usage of various key terms, as is common even within the major sects of Buddhism, then the problems get magnified since, not only are people likely to be waging some subtle or overt battle for their preferred definition of the term, they are less likely to appreciate anyone who is not a part of their core tribe of practitioners, leading to the perennial phenomenon of very accomplished members of different schools of practice misjudging the actual attainments of those of another school.
@@ -8234,6 +8758,7 @@ Bringing this back to this book, if you go on a retreat or are part of a dharma 
 For example, don't say to a meditation teacher you don't know well, "All right, just cranked it in the A&P and now plunging down into the third vipassana jhana." That sort of thing will annoy most meditation teachers, even those used to this terminology, as the potential for misinterpreting experience and thus misapplying terms is so large. Particularly if you do something such as going on a three-month retreat at, say, Panditarama Lumbini, don't be yet another one of those meditators who comes in spouting dharma map terms, not following instructions, incessantly theorizing, quoting this or some other book to defend some intellectual dharma-theory point, and thus not grounding your mind in your sensate awareness and the true nature of experience again and again.
 
 <!-- page reader=568 pdf=592 -->
+<!-- Converter note: running header dropped: '568 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=568 pdf=592 -->
 
 Unfortunately, the first edition of this book created plenty of practitioners just like this, so try your very best to avoid being one of those. This second edition, while likely to contribute to that same problem, has tried to build even more specific sections to prevent this sort of misapplication of dharma terms and concepts. I cringe inside when I recall the number of stories I have heard about impatient, disrespectful meditators who went on retreat with competent teachers, failed to heed the teacher's skillful practice instructions, failed to trust in the process, and failed to let the meditation and the organic process development of positive mental qualities do the work of moving them along the path rather than trying to force it with map theory.
 My sincere apologies to those teachers, such as Sayadaw Vivekananda (and many others too numerous to mention), who have had to deal with this sort of obnoxiousness.
@@ -8248,6 +8773,7 @@ This way of describing practice is likely to go over much better with your teach
 Further, when talking with people from very different traditions or those who are not dharma practitioners or skilled in more technical language, simple descriptions of stages will usually go over vastly better than those laden with lots of fancy dharma terms or advanced phenomenology, particularly when it comes to unusual experiences. For example, when telling your non-practitioner partner about Dark Night experiences, ordinary emotional descriptions of what you are feeling, such as, "I've been feeling much more afraid and anxious than usual.
 
 <!-- page reader=569 pdf=593 -->
+<!-- Converter note: running header dropped: 'MORE PRACTICAL TIDBITS 569', page reader=569 pdf=593 -->
 
 I apologize if I have been edgy and needed some reassurance from you that everything was okay," is likely to go much better than, "I entered stage six, saw an array of strange demons in my visual field, noticed a shamanic-drum pulse with an emphasis on endings, got really paranoid, and then had a strange, distorted vision of you in the arms of your ex-partner." I am not advocating for dishonesty but for language that still conveys key points, which I can tell you leads to better outcomes for all concerned and, having typically gotten this wrong in my own life, I hope to pass on some hard-won lessons to those who come after me.
 
@@ -8262,6 +8788,7 @@ Good descriptions can also help end the "term wars" over words such as "jhana" b
 This might be contrasted with some other description of the "first jhana " by a very strong practitioner inspired by the likes of those such as B. Alan Wallace or Ajahn Brahm--who set the bar for the first jhana extremely high --who might say something like, "After three months of hard work on retreat for sixteen hours a day, I finally entered the first jhana, meaning that the body was totally gone, a bright white glow pervaded everything, and this stable, perfectly silent experience lasted four [or twenty-four] hours without wavering at all." Obviously, those are very, very different experiences conforming to radically different visions of practice, though both potentially in the vast territory of the first jhana.
 Clearly, what we call the first jhana can have many ways of presenting, depending on the strength of various factors and the emphasis of the practitioner and how they tune their mind.
 <!-- page reader=570 pdf=594 -->
+<!-- Converter note: running header dropped: '570 MASTERING THE CORE TEACHINGS OF THE BUDDHA', page reader=570 pdf=594 -->
 So long as we get comfortable with good descriptions, those of us who practice jhana and talk about jhana can all get along, or so I naively dream.
 
 Similarly, the maps of the territory of awakening, specifically the paths and bhumis, involve terms to which various texts, traditions, practitioners, and teachers attribute wildly different criteria and ideals. If you are going to use these terms to describe some aspect of your practice, it is probably a good idea to clearly define what criteria you are using. I go way out of my way to define as clearly as I can the real-world performance testing and characteristics of the way I use those terms for various stages of practice, such as the perennially controversial term "arahant", but this degree of specificity is not yet common, though I hope one day it will be.
@@ -8278,6 +8805,7 @@ For example, many beginning teachings start with topics such as ordinary sufferi
 
 Clinging and craving seem obvious, but they have layers that are subtler than the first three terms. We can all relate to the concepts of clinging and craving on some level. Someone breaks our heart, but we still love them, so we suffer grief. This is a clear example that nearly everyone can relate to.
 <!-- page reader=571 pdf=595 -->
+<!-- Converter note: running header dropped: 'MORE PRACTICAL TIDBITS 571', page reader=571 pdf=595 -->
 However, there are many levels to be understood regarding clinging and craving, from the gross--such as in that example--to the very subtle that get to the heart of the dharma.
 
 Anyone who has gotten at least stream entry and has had a clear suffering door Fruition will have a more direct sense of what is really meant by clinging in the context of the dharma, as that clinging will have been ripped from them. By the time we get to the higher end of the middle paths, it gets easier to see exactly what is meant by clinging and craving at a very fine level during our waking activities. If we manage to flash onto the experience of true centerlessness , luminosity, and agencylessness, even for a moment, we will have had a taste of a world free of the deeper dharmic meanings of clinging and craving. If we manage to stabilize this, we will truly know the depths of what those concepts are referring to and what it is like to have them vanish.
@@ -8326,3 +8854,4 @@ I hope that, whatever faith you have in realized teachers and the dharma, you wi
 
 "The causal vehicle of the paramitas Is to gradually attain the paths and bhumis. On the path of fruition, you should still regard The practice of unified emptiness and compassion as the basis of the path." --The Light of Wisdom, Root text by Padmasambhava, Commentary by Jamgon Kongtrul the Great "It must always be remembered that the Buddha way can provide relief from suffering only for those who actually practice." --Mahasi Sayadaw, Agga Maha Pandita "All is mutability, and thus your three hundred terces has fluctuated to three." --Cugel the Clever, The Eyes of the Overworld, by Jack Vance
 
+<!-- Converter note: section dropped: 'INDEX', page reader=575 pdf=599 -->
