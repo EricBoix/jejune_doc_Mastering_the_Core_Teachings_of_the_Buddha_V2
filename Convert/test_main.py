@@ -83,8 +83,13 @@ class TestStructure:
         assert "5-MeO-DMT, 209" not in converted_markdown
 
     def test_no_running_header_remains(self, converted_markdown):
+        # The converter notes (debug comments, see
+        # PDF_TO_MARKDOWN_DEBUG_COMMENTS) quote the running headers that they
+        # tell were dropped: they are no text of the book. A note is on one line,
+        # so removing it does not change the numbering of the lines.
+        text_of_the_book = re.sub(r"<!-- Converter note:.*?-->", "", converted_markdown)
         assert "MASTERING THE CORE TEACHINGS OF THE BUDDHA" not in "".join(
-            converted_markdown.splitlines()[3:]
+            text_of_the_book.splitlines()[3:]
         )
 
     def test_no_footnote_body_remains(self, converted_markdown):
@@ -174,9 +179,12 @@ class TestBullets:
     ):
         # The page marker (debug comments, see PDF_TO_MARKDOWN_DEBUG_COMMENTS)
         # stands between the last slot and the paragraph that follows it
-        # when it is enabled.
+        # when it is enabled, with the converter notes of the page (the running
+        # header that was dropped) on the lines that follow it.
         assert re.search(
-            r"\n- 10:30 p.m. Recline\n\n(?:<!-- page reader=93 pdf=117 -->\n\n)?"
+            r"\n- 10:30 p.m. Recline\n\n"
+            r"(?:<!-- page reader=93 pdf=117 -->\n"
+            r"(?:<!-- Converter note: [^\n]* -->\n)*\n)?"
             r"Reminders:",
             converted_markdown,
         )
