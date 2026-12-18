@@ -5,17 +5,11 @@ Blakely
 Boorman
 Culadasa
 Digha
-Goenka
-Hanh
 Hawley
 Karaniya
-Kornfield
 Lehrer
 Lojong
-Mahasi
-Nhat
 Nipata
-Pandita
 Panditarama
 Rathbone
 Rizzuto
@@ -24,9 +18,6 @@ Sayadaw
 Sayadaw's
 Sharda
 Stuckings
-Sumedho
-Thich
-Titmuss
 
 ### Path related terms
 Abhidhamma

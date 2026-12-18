@@ -20,7 +20,14 @@
             "description": "Words used for Mastering the Core Teachings",
             "addWords": true
         },
-        "mastering_the_core_teachings": true
+        "mastering_the_core_teachings": true,
+        "buddhist-figures-words": {
+            "name": "buddhist_figures",
+            "path": "${workspaceRoot}/../jejune_project/Dictionaries/buddhist_figures-words.txt",
+            "description": "Names of famous Buddhist figures",
+            "addWords": true
+        },
+        "buddhist_figures": true
     },
     "cSpell.maxNumberOfProblems": 500,
     "cSpell.ignorePaths": [
