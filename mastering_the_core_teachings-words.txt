@@ -1,36 +1,23 @@
 ### Proper names
-Ajahn
 Barford
 Blakely
 Boorman
 Culadasa
-Digha
 Hawley
-Karaniya
 Lehrer
 Lojong
-Nipata
-Panditarama
 Rathbone
 Rizzuto
 Rogell
-Sayadaw
-Sayadaw's
 Sharda
 Stuckings
 
 ### Path related terms
-Abhidhamma
 dissatisfactoriness
 egolessness
-jhanas
-kleshas
 kundalini
 liberative
 meditators
-Metta
-ñanas
-vipassana
 
 ### General terms
 acausally
@@ -61,16 +48,12 @@ dudettes
 encyclo
 FAITHAND
 MCTB
-NLTK
 pathologize
 pedia
 platformdirs
 punkt_tab
-pypdf
-pytest
 PYTHONPATH
 rockin
 SEAMO
 shootin'
 talkin'
-toplevel
