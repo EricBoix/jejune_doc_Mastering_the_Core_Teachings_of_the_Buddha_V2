@@ -1,10 +1,11 @@
 import re
 from collections import Counter
+from dataclasses import replace
 
 import nltk
 from nltk.corpus import wordnet
 
-from pdf_to_markdown import ConverterError, Paragraph
+from pdf_to_markdown import ConverterError, Flow, ParagraphBlock
 from pdf_to_markdown.DiagnosticsReporter import DiagnosticsReporter
 from pdf_to_markdown.typo_rules import TypoRuleForDocument
 
@@ -53,10 +54,10 @@ class HyphenatedWordsAreRepaired(TypoRuleForDocument):
          reported, and so are the declared words that no cut word of the text
          calls for (a stale declaration).
     - **Code:** `HyphenatedWordsAreRepaired.repair`, asked by
-      `HyphenatedWordsAreRepaired.apply_to_document`, which pdf-to-markdown calls
-      (see `TypoRuleForDocument`) once the paragraphs are final (the paragraphs
-      spreading over two pages merged: the vocabulary of the whole book is the
-      evidence of the decisions 3 and 4).
+      `HyphenatedWordsAreRepaired.apply_to_flow`, which pdf-to-markdown calls
+      (see `TypoRuleForDocument`) on the flow of blocks once the paragraphs are
+      final (the paragraphs spreading over two pages merged: the vocabulary of
+      the whole book is the evidence of the decisions 3 and 4).
     - **Trap:** a compound whose second half is met nowhere else and is no word
       of the dictionary is joined ("dewormer"); a closed compound that the
       dictionary ignores is kept hyphenated ("tag-line"). Both are for the
@@ -125,18 +126,19 @@ class HyphenatedWordsAreRepaired(TypoRuleForDocument):
         )
         self._english_dictionary = english_dictionary
 
-    def apply_to_document(self, document, diagnostics) -> None:
-        self.repair(document, diagnostics)
+    def apply_to_flow(self, flow: Flow, diagnostics: DiagnosticsReporter) -> Flow:
+        return self.repair(flow, diagnostics).flow
 
     def repair(
-        self, document, diagnostics: DiagnosticsReporter | None = None
+        self, flow: Flow, diagnostics: DiagnosticsReporter | None = None
     ) -> "HyphenatedWordsAreRepaired.Repair":
-        """Repairs the text of the paragraphs of the document and returns what
-        was decided (see Repair)."""
+        """Repairs the text of the paragraphs of the flow and returns what was
+        decided (see Repair), with the repaired flow (the flow given is left as it
+        is)."""
         english_dictionary = self._english_dictionary or self.EnglishDictionary()
         repair = self.Repair(
             self,
-            document,
+            flow,
             english_dictionary,
             DiagnosticsReporter.default_if_none(diagnostics),
         )
@@ -144,12 +146,14 @@ class HyphenatedWordsAreRepaired(TypoRuleForDocument):
         return repair
 
     class Repair:
-        """One repair of one document: the vocabulary read in its text and the
+        """One repair of one flow: the vocabulary read in its text and the
         decisions taken (a rule holds nothing that a conversion produces)."""
 
-        def __init__(self, rule, document, english_dictionary, diagnostics):
+        def __init__(self, rule, flow, english_dictionary, diagnostics):
             self._rule = rule
-            self._document = document
+            self._flow = flow
+            # The repaired flow, once the repair has run
+            self.flow = flow
             self._english_dictionary = english_dictionary
             self._diagnostics = diagnostics
             self._free_words: set[str] = set()
@@ -164,10 +168,29 @@ class HyphenatedWordsAreRepaired(TypoRuleForDocument):
             self.pairs_per_decision: dict[str, Counter] = {}
 
         def run(self) -> None:
-            sentences = self._sentences()
-            self._read_vocabulary(sentences)
-            for sentence in sentences:
-                sentence.text = self._rule.CUT_WORD.sub(self._repaired, sentence.text)
+            self._read_vocabulary(self._sentences())
+            self.flow = Flow(
+                tuple(
+                    (
+                        replace(
+                            block,
+                            sentences=tuple(
+                                replace(
+                                    sentence,
+                                    text=self._rule.CUT_WORD.sub(
+                                        self._repaired, sentence.text
+                                    ),
+                                )
+                                for sentence in block.sentences
+                            ),
+                        )
+                        if isinstance(block, ParagraphBlock)
+                        else block
+                    )
+                    for block in self._flow.blocks
+                ),
+                self._flow.page_records,
+            )
             self._report_declared_words_never_met()
             self._report_orphans_not_listed()
             self._diagnostics.debug(
@@ -177,10 +200,9 @@ class HyphenatedWordsAreRepaired(TypoRuleForDocument):
         def _sentences(self) -> list:
             return [
                 sentence
-                for chapter in self._document.get_chapters()
-                for leaf in chapter.leaves_in_reading_order()
-                if isinstance(leaf, Paragraph)
-                for sentence in leaf.get_sentences() or []
+                for block in self._flow.blocks
+                if isinstance(block, ParagraphBlock)
+                for sentence in block.sentences
             ]
 
         def _read_vocabulary(self, sentences) -> None:
