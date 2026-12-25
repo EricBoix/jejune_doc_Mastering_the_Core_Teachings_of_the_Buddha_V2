@@ -8,6 +8,7 @@ import argparse
 from Converter import Converter
 from StructuralInfo import StructuralInfo
 from pdf_to_markdown import (
+    OutputProfile,
     PrintDocument,
     PrintRawPages,
     RuleListing,
@@ -35,6 +36,14 @@ def parse_arguments():
         default=None,
         help="Break paragraph lines longer than N characters (no new paragraph "
         "is introduced). 0 disables breaking (default: the converter's own value).",
+    )
+    parser.add_argument(
+        "--profile",
+        choices=[profile.value for profile in OutputProfile],
+        default=OutputProfile.ANNOTATED.value,
+        help="Which comments the markdown carries: clean (none), markers (the "
+        "page markers) or annotated (every comment, the references of the "
+        "sentences among them). Default: annotated.",
     )
     parser.add_argument(
         "--test",
@@ -78,7 +87,7 @@ def configure_logging(warnings_enabled, debug_enabled):
         logging.basicConfig(level=logging.WARNING, format="%(message)s")
 
 
-def move_outputs_to_output_dir(output_dir):
+def move_outputs_to_output_dir(output_dir, profile):
     input_dir = os.getcwd()
     converted_markdown_source = os.path.join(input_dir, "output.md")
 
@@ -90,7 +99,9 @@ def move_outputs_to_output_dir(output_dir):
 
     converted_markdown_target = os.path.join(
         output_dir,
-        "2018_-_Daniel_M_Ingram_-_Mastering_the_Core_Teachings_of_the_Buddha_V2_-_local_converter.md",
+        "2018_-_Daniel_M_Ingram_-_Mastering_the_Core_Teachings_of_the_Buddha_V2_-_local_converter_"
+        + profile.value
+        + ".md",
     )
     shutil.move(converted_markdown_source, converted_markdown_target)
     if DEBUG:
@@ -98,7 +109,7 @@ def move_outputs_to_output_dir(output_dir):
         print(f"  - {converted_markdown_target}")
 
 
-def convert(maximum_line_length=None, rule_slug=None):
+def convert(maximum_line_length=None, rule_slug=None, profile=OutputProfile.ANNOTATED):
     pdf_filename = os.path.join(
         os.path.dirname(__file__),
         "..",
@@ -123,7 +134,7 @@ def convert(maximum_line_length=None, rule_slug=None):
 
     # Generate the markdown file
     target_file_basename = "output"
-    document.to_markdown(target_file_basename + ".md")
+    document.to_markdown(target_file_basename + ".md", profile)
 
     # Generate the pdf file out of markdown content
     pdf = MarkdownPdf(toc_level=4, optimize=True)
@@ -154,6 +165,7 @@ if __name__ == "__main__":
         result = subprocess.run(["pytest", "test_main.py"])
         sys.exit(result.returncode)
     configure_logging(args.warnings, args.debug)
-    convert(args.maximum_line_length)
+    profile = OutputProfile(args.profile)
+    convert(args.maximum_line_length, profile=profile)
     if args.output_directory:
-        move_outputs_to_output_dir(args.output_directory)
+        move_outputs_to_output_dir(args.output_directory, profile)

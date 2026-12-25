@@ -9,6 +9,7 @@ from BulletFoldsToAMarkdownDash import BulletFoldsToAMarkdownDash
 from Converter import Converter
 from Sanitizer import Sanitizer
 from StructuralInfo import StructuralInfo
+from pdf_to_markdown import OutputProfile, ReferenceComment
 
 SCRIPT_DIRECTORY = Path(__file__).parent
 PDF_FILENAME = SCRIPT_DIRECTORY / ".." / "original_data" / "MCTB2.pdf"
@@ -16,7 +17,7 @@ REFERENCE_FILENAME = (
     SCRIPT_DIRECTORY
     / ".."
     / "result_data"
-    / "2018_-_Daniel_M_Ingram_-_Mastering_the_Core_Teachings_of_the_Buddha_V2_-_local_converter.md"
+    / "2018_-_Daniel_M_Ingram_-_Mastering_the_Core_Teachings_of_the_Buddha_V2_-_local_converter_annotated.md"
 )
 
 
@@ -30,13 +31,29 @@ class FakeExtractedPage:
 
 
 @pytest.fixture(scope="module")
-def converted_markdown():
+def annotated_markdown():
     converter = Converter(
         pdf_filename=str(PDF_FILENAME), structural_info=StructuralInfo()
     )
     output_filename = SCRIPT_DIRECTORY / "output.md"
-    converter.get_document().to_markdown(str(output_filename))
+    converter.get_document().to_markdown(str(output_filename), OutputProfile.ANNOTATED)
     return output_filename.read_text(encoding="utf-8")
+
+
+def without_references(markdown):
+    """The annotated markdown without the comments that tell the positional
+    references (a header, a sentence or a table with its own), which the
+    structure tests read around."""
+    reference = ReferenceComment.PATTERN.pattern
+    # Two passes: the pattern of a reference names its group, which one regular
+    # expression cannot hold twice
+    without_own_paragraphs = re.sub(rf"\n\n[ ]*{reference}(?=\n)", "", markdown)
+    return re.sub(rf"[ ]?{reference}", "", without_own_paragraphs)
+
+
+@pytest.fixture(scope="module")
+def converted_markdown(annotated_markdown):
+    return without_references(annotated_markdown)
 
 
 def headings_of_level(markdown, level):
@@ -44,10 +61,10 @@ def headings_of_level(markdown, level):
     return pattern.findall(markdown)
 
 
-def test_main_output_matches_reference(converted_markdown):
+def test_main_output_matches_reference(annotated_markdown):
     if not REFERENCE_FILENAME.exists():
         pytest.skip("No validated reference file yet in result_data")
-    assert converted_markdown == REFERENCE_FILENAME.read_text(encoding="utf-8")
+    assert annotated_markdown == REFERENCE_FILENAME.read_text(encoding="utf-8")
 
 
 class TestStructure:
@@ -83,8 +100,8 @@ class TestStructure:
         assert "5-MeO-DMT, 209" not in converted_markdown
 
     def test_no_running_header_remains(self, converted_markdown):
-        # The converter notes (debug comments, see
-        # PDF_TO_MARKDOWN_DEBUG_COMMENTS) quote the running headers that they
+        # The converter notes (the annotated profile, see
+        # OutputProfile) quote the running headers that they
         # tell were dropped: they are no text of the book. A note is on one line,
         # so removing it does not change the numbering of the lines.
         text_of_the_book = re.sub(r"<!-- Converter note:.*?-->", "", converted_markdown)
@@ -177,9 +194,8 @@ class TestBullets:
     def test_the_meditation_schedule_is_a_list_that_ends_with_its_last_slot(
         self, converted_markdown
     ):
-        # The page marker (debug comments, see PDF_TO_MARKDOWN_DEBUG_COMMENTS)
-        # stands between the last slot and the paragraph that follows it
-        # when it is enabled, with the converter notes of the page (the running
+        # The page marker (the annotated profile, see OutputProfile)
+        # stands between the last slot and the paragraph that follows it, with the converter notes of the page (the running
         # header that was dropped) on the lines that follow it.
         assert re.search(
             r"\n- 10:30 p.m. Recline\n\n"
