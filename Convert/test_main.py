@@ -67,6 +67,17 @@ def test_main_output_matches_reference(annotated_markdown):
     assert annotated_markdown == REFERENCE_FILENAME.read_text(encoding="utf-8")
 
 
+def test_clean_reference_is_the_annotated_reference_without_its_comments():
+    # The manifest serves the clean file (clean_markdown_file): it is the
+    # annotated reference that the clean profile makes, as the writer makes it
+    result_data = Path(__file__).parent / ".." / "result_data"
+    (annotated,) = result_data.glob("*_-_local_converter_annotated.md")
+    clean = annotated.with_name(annotated.name.replace("_annotated.md", "_clean.md"))
+    assert clean.read_text(encoding="utf-8") == OutputProfile.CLEAN.strip(
+        annotated.read_text(encoding="utf-8")
+    )
+
+
 class TestStructure:
     def test_the_book_has_six_parts_and_the_ghost_chapter(self, converted_markdown):
         parts = headings_of_level(converted_markdown, 2)
