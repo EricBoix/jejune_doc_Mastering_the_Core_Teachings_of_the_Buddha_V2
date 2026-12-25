@@ -173,10 +173,13 @@ class StructuralInfo(StructuralInfoBase):
         return [
             # The items of the lists of the book start with a bullet (folded to a
             # dash by the rule above) or with a number followed by a parenthesis
-            # ("1) ").
+            # ("1) "). The items numbered with a parenthesis are written as items
+            # numbered with a full stop ("1. "): the markdown then holds the list
+            # for every reader (pandoc does not read "1)" as a list).
             ImplicitListMarkerBasedDeclaration(
                 warning_message="Bulleted and numbered lists",
                 marker_patterns=(r"- ", r"\d+\) "),
+                marker_form=(r"(\d+)\) ", r"\1. "),
             ),
             # The abilities of the character sheet of the training in morality:
             # single lines, indented like the first line of a paragraph.

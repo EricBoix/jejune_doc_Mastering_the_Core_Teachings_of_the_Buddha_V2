@@ -670,13 +670,13 @@ It is aptly said that when balanced and perfected, the five spiritual faculties 
 
 The seven factors of awakening are:
 
-1) mindfulness
-2) investigation
-3) energy
-4) rapture
-5) tranquility
-6) concentration
-7) equanimity
+1. mindfulness
+2. investigation
+3. energy
+4. rapture
+5. tranquility
+6. concentration
+7. equanimity
 
 We have three concepts from the five spiritual faculties (mindfulness, energy, and concentration) and four that seem new but have already been touched on to some degree. The order here is closely related to the stages of insight, which is a map of the standard stages through which diligent insight meditators cycle. This connection is a more advanced topic that will be explored in Part Four.
 
@@ -1003,10 +1003,10 @@ By doing the experiment for ourselves by diligently and intentionally training i
 
 The four truths of the noble ones are:
 
-1) there is suffering or dissatisfactoriness
-2) there is the cause of suffering
-3) there is the end of suffering
-4) there is the path that leads to the end of suffering.
+1. there is suffering or dissatisfactoriness
+2. there is the cause of suffering
+3. there is the end of suffering
+4. there is the path that leads to the end of suffering.
 
 This list is at the heart of the message of the Buddha. He was fond of summarizing his whole teaching in relation to them. When asked to be even more concise, he would just refer to the first and third: suffering and the end of suffering. This was what he taught. Like the other lists here, this list of four has great profundity on many levels and is worth exploring in depth. They are truths stated from the point of view of awakening, pointers to those who would follow in that direction.
 
@@ -1387,13 +1387,13 @@ Meditation Schedule
 
 Reminders:
 
-1) Don't indulge in your crap!
-2) When in doubt or struggling, note those sensations and everything else.
-3) If you have a question, the answer is in the three characteristics.
-4) Analysis is not the same as practice.
-5) Practice at all times when awake; be mindful during transitions between sessions.
-6) When nobody is around, practice just as hard: this is for you, not them.
-7) Remember how precious these moments are and how rare the opportunity to go on retreat is.
+1. Don't indulge in your crap!
+2. When in doubt or struggling, note those sensations and everything else.
+3. If you have a question, the answer is in the three characteristics.
+4. Analysis is not the same as practice.
+5. Practice at all times when awake; be mindful during transitions between sessions.
+6. When nobody is around, practice just as hard: this is for you, not them.
+7. Remember how precious these moments are and how rare the opportunity to go on retreat is.
 
 You can modify the above to suit your needs if you are creating your own retreat, but that should give you a good idea of what the schedule on retreats can be like for those who haven't been on them or are thinking about doing one. Not all styles have schedules as intense, but that sort of intensity does tend to make for rapid progress. Those styles with less hours per day make for easier integration and may reduce side effects.
 
@@ -2159,9 +2159,9 @@ Regardless of the specifics of how the first jhana manifests, people tend to rea
 
 From the first jhana there are basically three things a meditator can do:
 
-1) get stuck there (I know someone who spent some twenty years cultivating the first jhana in daily practice, thinking that was insight practice);
-2) progress to the second jhana; or
-3) investigate the three characteristics of the first jhana and thus progress in insight. They can direct their attention to breaking the illusion of the solidity of that state into its component individual sensations so as to gain insight into their actual mode of momentary presentation.
+1. get stuck there (I know someone who spent some twenty years cultivating the first jhana in daily practice, thinking that was insight practice);
+2. progress to the second jhana; or
+3. investigate the three characteristics of the first jhana and thus progress in insight. They can direct their attention to breaking the illusion of the solidity of that state into its component individual sensations so as to gain insight into their actual mode of momentary presentation.
 
 One way to break down jhanas into objects of insight practice is to start noting every time you become aware of some aspect of that jhana. Special attention must be paid to noticing the experience of the precise arising and passing of every individual sensation that makes up the state, particularly the primary beneficial factors of the state listed above. In this way, we might note, "stability", "solidity", "steadiness", "bliss", "silence", "rapture", "effort", or whatever colors or sounds, etc., may arise as the jhanic object, along with thoughts about the jhana. Do this again and again each time you become aware of those qualities, which is quite often if you are paying fine attention.
 
@@ -2196,9 +2196,9 @@ The silence of the mind is noticeably increased, and the pleasure of this state 
 
 Again, this state is a fine attainment but can be quite captivating for obvious reasons. The second shamatha jhana has very skillful elements, in that it cultivates six of the seven factors of awakening to some degree (excluding investigation, and is more focused on rapture than on equanimity). It temporarily suppresses the hindrances, creating more beneficial wiring in the brain. It is also very seductive and sticky. Some may get stuck cultivating this again and again for some period ranging from days to years. Again, the meditator also has the option to:
 
-1) get stuck here;
-2) go on to the third jhana; or
-3) investigate this state and begin the progress of insight, paying careful attention to completely deconstructing the state into its moment-to-moment components, as with the first jhana.
+1. get stuck here;
+2. go on to the third jhana; or
+3. investigate this state and begin the progress of insight, paying careful attention to completely deconstructing the state into its moment-to-moment components, as with the first jhana.
 
 There is much that may be said about the second jhana, and I will do so later. When you put together the information I will discuss later concerning a stage called the Arising and Passing Away (A&P) with other considerations about the second jhana, hopefully you will get a more complete picture of the wide range of what can happen in this general territory.
 
@@ -2232,9 +2232,9 @@ In its pure and simple breadth, profound but diffuse and subtle clarity, balance
 
 Again, from this state, meditators have a few options. They can:
 
-1) get stuck;
-2) move on to the fourth jhana; or
-3) investigate this state and begin the progress of insight. This would require careful attention to make sure that all the specific sensations that make up peace, equanimity, subtle bliss, and spaciousness are clearly observed to arise and pass, not satisfy, and not be self or the property of self.
+1. get stuck;
+2. move on to the fourth jhana; or
+3. investigate this state and begin the progress of insight. This would require careful attention to make sure that all the specific sensations that make up peace, equanimity, subtle bliss, and spaciousness are clearly observed to arise and pass, not satisfy, and not be self or the property of self.
 
 These qualities are not easy to let go of (read: "see the true nature of", or "release so as to move to something else"). It is often counterintuitive and difficult for many to investigate the sensations that make up jhanic aspects such as space and equanimity. Further, as we will see later, when the third jhana is dismantled by insight practice, the results typically produce some harsh and disconcerting elements. For those who choose instead to enter the jhana, leave it, and then work on insight practice, it is true that, upon leaving such a state, the mind will still have a measure of the good qualities of the state. This can be useful to insight practice if we are willing not to cling to these qualities. This applies to the other states as well, so some teachers have their students master concentration states before they move on to insight practice. On the other hand, such states can be intoxicating and addictive, and can result in a stagnant dead end for those that become duped by them.
 
@@ -2262,11 +2262,11 @@ This is the treasure that can be found and the transformation that can occur by 
 
 From this state, practitioners have quite a number of options:
 
-1) get stuck;
-2) move on to the formless realms (the fifth through eighth jhanas);
-3) cultivate the experiences that are often described as "psychic powers" (much more on that perennially touchy topic later);
-4) access more exotic and unusual jhanic attainments; or
-5) investigate this state while remaining in it so as to attain insight by noticing the shifting nature of the qualities of the jhana and space themselves as they occur, which tends to have a much more fluxing, flowing, inclusive quality than investigation done from within the lower jhanas. When investigating this state, special attention must absolutely be given to the fact that the myriad sensations that make up equanimity, ease, peace, and spaciousness come and go moment to moment, do not satisfy or provide a permanent resting place, and are not self or its property.
+1. get stuck;
+2. move on to the formless realms (the fifth through eighth jhanas);
+3. cultivate the experiences that are often described as "psychic powers" (much more on that perennially touchy topic later);
+4. access more exotic and unusual jhanic attainments; or
+5. investigate this state while remaining in it so as to attain insight by noticing the shifting nature of the qualities of the jhana and space themselves as they occur, which tends to have a much more fluxing, flowing, inclusive quality than investigation done from within the lower jhanas. When investigating this state, special attention must absolutely be given to the fact that the myriad sensations that make up equanimity, ease, peace, and spaciousness come and go moment to moment, do not satisfy or provide a permanent resting place, and are not self or its property.
 
 Again, it is very easy to get attached to the sensations that make up these high states, and so great precision, attention, and a subtle but uncompromising honesty must be exercised if the practitioner chooses to investigate this state to cultivate insight. Another alternative is to leave this state and then begin insight practice, as the qualities that this state writes on the mind linger for a short time, and this can be helpful if the practitioner does not cling to these benefits.
 
@@ -2297,9 +2297,9 @@ It is not uncommon for people to get into the fifth jhana and then retract back 
 
 From the fifth jhana, meditators have a few options:
 
-1) get stuck, which may be more likely if they are incorrectly practicing "non-dual formless practices" by fixating too much on phrases such as "space-like awareness";
-2) go on to the next formless realm (Boundless Consciousness); or
-3) investigate this state so as to attain insight into it. For this option, special care and extreme precision must be brought to each instant of the many sensations making up the perception of space, silence, or equanimity so as to see each of these experiences arise and pass completely in each instant, not satisfy, and not be a self or the property of a self.
+1. get stuck, which may be more likely if they are incorrectly practicing "non-dual formless practices" by fixating too much on phrases such as "space-like awareness";
+2. go on to the next formless realm (Boundless Consciousness); or
+3. investigate this state so as to attain insight into it. For this option, special care and extreme precision must be brought to each instant of the many sensations making up the perception of space, silence, or equanimity so as to see each of these experiences arise and pass completely in each instant, not satisfy, and not be a self or the property of a self.
 
 It may seem odd to think of the sensations of space arising and passing away each instant, but space is a conditioned aspect of relative reality, and is thus impermanent along with every other aspect of experiential reality. This can be an important attainment, as some of the last illusory holdouts against the realization of the truth of impermanence are things like the sense that somehow space must be stable and abiding, even though careful attention to it reveals that it too appears and disappears in each instant.
 The experience of space is a constantly changing set of sensate qualities created "on-the-fly", so to speak, and we can learn to perceive this directly and clearly. Really, we can think of the sense doors as the textures of space, a transient space that is fluxing and flowing like everything else.
@@ -2326,9 +2326,9 @@ All of that said, here is a perfectly valid counterpoint. There is something tru
 
 There are a number of standard options from the sixth jhana. Meditators can:
 
-1) get stuck, which again can happen fairly easily if they are mistaking non-dual formless practices for meditation on the concentration object of Boundless Consciousness or fixating on that jhana as being a "Ground of Being", "True Self", or "Awareness", "Watcher", etc., again due, for example, to misunderstanding the phrase "space-like awareness";
-2) go on to cultivate the next formless realm ("Nothingness"); or
-3) investigate Boundless Consciousness and then begin the progress of insight.
+1. get stuck, which again can happen fairly easily if they are mistaking non-dual formless practices for meditation on the concentration object of Boundless Consciousness or fixating on that jhana as being a "Ground of Being", "True Self", or "Awareness", "Watcher", etc., again due, for example, to misunderstanding the phrase "space-like awareness";
+2. go on to cultivate the next formless realm ("Nothingness"); or
+3. investigate Boundless Consciousness and then begin the progress of insight.
 
 For this last option, and just as we did with Boundless Space, extremely careful attention must be given to each moment of the appearance and disappearance of sensations making up the perceptions of consciousness, vastness, or equanimity. Each moment of perception of Boundless Consciousness is a fresh pattern of totally transient sensations. Great precision must be brought to observing that these sensations are impermanent, do not satisfy, and cannot be a self or its property.
 Because of how fundamentally disconcerting (unsatisfactory) it can be to have the three illusions shattered even at this level of expansiveness, clarity, and simplicity, this is not at all an easy practice to do but can be very powerful. It is much more likely that such insights into the true nature of the first three formless realms will arise spontaneously due to previous skillful insight practices.
@@ -2356,9 +2356,9 @@ Nothingness done well is truly formless, truly just as advertised (except for th
 
 From Nothingness, the meditator can:
 
-1) get stuck, but this is not quite as likely as with the first two formless jhanas, as this state is quite refined but perhaps not as breathtaking or captivating, and therefore not as easy to get attached to as the first two in some ways, except perhaps for those who are very averse to experience in general;
-2) move on to the next jhana; or
-3) investigate this state.
+1. get stuck, but this is not quite as likely as with the first two formless jhanas, as this state is quite refined but perhaps not as breathtaking or captivating, and therefore not as easy to get attached to as the first two in some ways, except perhaps for those who are very averse to experience in general;
+2. move on to the next jhana; or
+3. investigate this state.
 
 It may seem incredible that the sensations of Nothingness itself could be observed to arise and pass, that is, strobe in and out of reality, or that they could be known to neither satisfy nor be self or the property of self. However, this is possible, if potentially quite disconcerting due to its extreme profundity and ability to really kick some sense into the mind about the truth of things. We tend to like a place to stand, some "this side" to stay stable.
 In Nothingness, things are stripped down as far as you can go and still investigate, so, when the rug of the illusion of permanence is pulled out from under us by Nothingness strobing, then nothing is left, as it were. It also helps debunk the false idea that this jhana is some ultimate and stable something, some objectively existing "Void", some "Peace that Passeth All Understanding", some "Awareness", some "Infinite Potential" , or whatever.
@@ -2551,10 +2551,10 @@ Each stage is marked by very specific increases in our perceptual abilities. The
 Each stage also tends to bring up specific aspects of our emotional and psychological makeup. These are also strangely predictable, but not as reliable for determining which stage is occurring. The emotions that might show up are suggestible, scriptable, ordinary, and will show more variation from person to person. However, when used in conjunction with the changes in perceptual threshold and the raptures, they can help us gain a clearer sense of which stage has been attained. Further, these stages occur in a very predictable order, and so looking for a pattern of stages leading us to the next can help us get a sense of what is going on.
 Thus, when reading my descriptions of these stages, pay attention to these distinct aspects:
 
-1) the shift in perceptual threshold;
-2) the physical and mental raptures;
-3) the emotional and psychological tendencies; and
-4) the overall pattern of how that stage fits with the rest.
+1. the shift in perceptual threshold;
+2. the physical and mental raptures;
+3. the emotional and psychological tendencies; and
+4. the overall pattern of how that stage fits with the rest.
 
 So, we sit down (or lie down, stand, walk) and begin to perceive every sensation clearly as it is. When we gain enough concentration to steady the mind on the object of meditation, something called "access concentration", we may enter the first jhana, now called the "first vipassana jhana", which is in some ways the same initially for both concentration practice and insight practice. However, as we have been practicing insight meditation, we are not trying to solidify this state, but rather trying to penetrate the three illusions of permanence, satisfactoriness, and self by understanding the three characteristics.
 
@@ -3302,9 +3302,9 @@ They contain not only a complete set of aspects of all six sense doors within th
 
 When the fourth vipassana jhana is first attained, subtle mental sensations might again "split off" from "this side", in much the same way as in Knowledge of Mind and Body, but with the three characteristics of phenomena and the space they are a part of being breathtakingly clear. Until mental and physical sensations fully synchronize on "that side", there can be a bit of a "tri-ality", in which there are three things going on:
 
-1) the sense of the observer on "this" side;
-2) most of the sensations of the body; and
-3) most of the sensations of the mind, with the latter two fluxing "over there".
+1. the sense of the observer on "this" side;
+2. most of the sensations of the body; and
+3. most of the sensations of the mind, with the latter two fluxing "over there".
 
 As mental and physical phenomena gradually integrate with the sense of luminous space, this experientially begs the question, "What is observing formations?" at a level that is far beyond the intellectual contemplation of it. 
 
@@ -4383,8 +4383,8 @@ The first edition of this work is known for various things, including and perhap
 Since I wrote the first edition of MCTB, I have had the privilege of meeting and conversing with many other dedicated explorers with much talent, long practice histories using a wide range of techniques, high standards, as well as high ideals about what practice might lead to. I got to be part of their adventures in some ways, sharing techniques and tricks with them as well as learning from them, and thus they became part of my adventures and explorations. Central to all of this is what to do with the emotional models, which promise some sort of emotional transformation, some elimination of certain emotions, or the elimination of all emotions entirely.
 Thus, before the main party begins, I add the following practical points:
 
-1) Adopting a limited emotional range model may tempt us to imitate a limited emotional state. Thus, rather than investigating the sensations that made up that emotion or understanding the causes and conditions that led to that emotion arising, we are repressing that emotion. We may get farther and farther from ourselves instead of more in touch with ourselves. Real-world experiences with my own practice and those of my valiant and remarkable co-adventurers confirms this again and again.
-2) Investigating emotions themselves can be both rewarding and difficult. Most people on meditation retreat who attempt this come away with mixed results. Many get overwhelmed for various periods of time by their issues, delving into circular thought patterns that often don't end up leading anywhere except to reinforcing and repeating those thought patterns through strong concentration. Some do occasionally arrive at helpful resolutions of those issues, as insights into various other ways of perceiving and then interpreting that situation arise, or in the process of finding those sensations in the body and noticing their true nature, or other variants on those themes.
+1. Adopting a limited emotional range model may tempt us to imitate a limited emotional state. Thus, rather than investigating the sensations that made up that emotion or understanding the causes and conditions that led to that emotion arising, we are repressing that emotion. We may get farther and farther from ourselves instead of more in touch with ourselves. Real-world experiences with my own practice and those of my valiant and remarkable co-adventurers confirms this again and again.
+2. Investigating emotions themselves can be both rewarding and difficult. Most people on meditation retreat who attempt this come away with mixed results. Many get overwhelmed for various periods of time by their issues, delving into circular thought patterns that often don't end up leading anywhere except to reinforcing and repeating those thought patterns through strong concentration. Some do occasionally arrive at helpful resolutions of those issues, as insights into various other ways of perceiving and then interpreting that situation arise, or in the process of finding those sensations in the body and noticing their true nature, or other variants on those themes.
 More attention to the sensations that make up emotions and to the sense of how they arise and function eventually brings more clarity to them and so is very worthwhile. That said, here goes the fun from MCTB1, modified in places to make it more to my tastes these days.
 
 The limited emotional models are so fundamental to the standard ideals of awakening as to be nearly universal in their tyranny. You can't swing a dead cat in the great spiritual marketplace without hitting them. Almost every tradition seems to have gone out of its way to promote them in the most absurd and life-denying terms possible, though there have also on occasion been attempts at reform. I must acknowledge and express thanks for the attempts, however ineffective, bizarre, mythologized, cryptic, vague, and culturally naive, which the Tibetan and Zen traditions have occasionally made in this regard, and mourn their nearly perpetual failure to make these issues clear.
@@ -4560,13 +4560,13 @@ I was blessed enough to be sitting at a lunch table with some of the grandmother
 
 Since the term "technical fourth path" is out there, were I to define "technical fourth path", I would define it as having all the following attributes:
 
-1) the total and final elimination of any sense that there is anything called "attention" or "awareness" that is different from, separate from, or unrelated to bare phenomena;
-2) the perfect direct comprehension of all sensations in the entire field where and as they are by themselves, as perception and the sensations are the same thing, so the parity between perception and reality is perfectly one to one at all times, meaning that the question of parity is actually completely eliminated perceptually, as there are just sensations;
-3) the total naturalness of the field, such that everything is obviously happening completely on its own in a perfectly causal way;
-4) the total integration of all sense doors into one unified and all-pervading "sense door" as mentioned in the Time and Space models section (meaning that all sensations appear to be just qualities of this perfectly integrated, boundaryless, fluxing, created-on-the-fly volume), which also specifically means that all thoughts are perceived naturally as part of this same integrated, fluxing volume;
-5) the direct and immediate perception that time and space are created out of sensations that arise and vanish now, such that the sense of time and space as existing real entities is entirely seen through;
-6) all sensate phenomena without exception self-liberate automatically, meaning that the experience of such questions as, "Is this field awake?" yields a wonderfully direct and satisfying experience of centerlessness and directness of the whole interdependent moment of that same question;
-7) any sense of a this-and-that is fundamentally completely uprooted at the perceptual level (not that ordinary discrimination doesn't function as before), and that this holds up over the long-haul, meaning off-retreat and for years in the face of the strongest vicissitudes of life, across insight cycles, across jhanas and other shifts, and is the only and default perceptual mode at all times when there are any sensations of any kind occurring.
+1. the total and final elimination of any sense that there is anything called "attention" or "awareness" that is different from, separate from, or unrelated to bare phenomena;
+2. the perfect direct comprehension of all sensations in the entire field where and as they are by themselves, as perception and the sensations are the same thing, so the parity between perception and reality is perfectly one to one at all times, meaning that the question of parity is actually completely eliminated perceptually, as there are just sensations;
+3. the total naturalness of the field, such that everything is obviously happening completely on its own in a perfectly causal way;
+4. the total integration of all sense doors into one unified and all-pervading "sense door" as mentioned in the Time and Space models section (meaning that all sensations appear to be just qualities of this perfectly integrated, boundaryless, fluxing, created-on-the-fly volume), which also specifically means that all thoughts are perceived naturally as part of this same integrated, fluxing volume;
+5. the direct and immediate perception that time and space are created out of sensations that arise and vanish now, such that the sense of time and space as existing real entities is entirely seen through;
+6. all sensate phenomena without exception self-liberate automatically, meaning that the experience of such questions as, "Is this field awake?" yields a wonderfully direct and satisfying experience of centerlessness and directness of the whole interdependent moment of that same question;
+7. any sense of a this-and-that is fundamentally completely uprooted at the perceptual level (not that ordinary discrimination doesn't function as before), and that this holds up over the long-haul, meaning off-retreat and for years in the face of the strongest vicissitudes of life, across insight cycles, across jhanas and other shifts, and is the only and default perceptual mode at all times when there are any sensations of any kind occurring.
 
 By having this sort of take on what awakening is about (which I think is a pretty high standard), I have been accused of having very low standards. I think this standard is a very reasonable one, and if you think it is a low bar, then I would recommend attaining it and seeing how you find it, and wish you well on your journey beyond it to whatever else calls to you at that point. If you have already attained it, and it has held up for a while, drop me a line if you feel inclined, as it would be fun to talk about it.
 
@@ -4745,10 +4745,10 @@ Time passed, however, and one by one, the four renounced their claims to have el
 
 So ended an interesting saga, but the end result, at least from my point of view, has led to four conclusions:
 
-1) Beware of the limited emotional range models!
-2) Investigating the sensuous beauty of reality, emphasizing rapture, and tuning in to the freshness of the sensate world, the body, and its feelings can be a fun and rewarding practice.
-3) Be careful with claims of having done something final before really giving reality time to show you what subtleties and complexities remain.
-4) Strong, dedicated, intelligent practitioners can be led astray and confused by golden promises of the spiritual marketplace, just like anyone else, so keep reality testing your practices to see how they hold up.
+1. Beware of the limited emotional range models!
+2. Investigating the sensuous beauty of reality, emphasizing rapture, and tuning in to the freshness of the sensate world, the body, and its feelings can be a fun and rewarding practice.
+3. Be careful with claims of having done something final before really giving reality time to show you what subtleties and complexities remain.
+4. Strong, dedicated, intelligent practitioners can be led astray and confused by golden promises of the spiritual marketplace, just like anyone else, so keep reality testing your practices to see how they hold up.
 
 I know of a few other people (some of whom I have met, some by reports of good friends who have met them) who still claim to have eliminated all emotions (as well as nearly all thought), though those who have spent time with them all say that they still appear to have emotions, and can be moody, snippy, arrogant, and the like, just as anyone else can. Can I be certain I know exactly what is going on with them regarding their internal experience? Obviously not. Am I very skeptical? Yes, I am.
 However, in the interest of fairness, I present these examples just so that you can do your own research and realize that there is still controversy about this. Best of luck sorting it out for yourself. Regardless, the ability to modulate responses to emotions skillfully can sometimes give the impression that these emotions have been attenuated or eliminated, but that ability and emotional elimination are not the same thing.
@@ -4879,16 +4879,16 @@ Clearly, the amount of transference, projection, and idealization suits most tea
 
 Thus, I think that models that reinforce the notion that psychological perfection or freedom from our psychological stuff will come simply by seeing through the sense of a separate, permanent agent are a serious problem for these major reasons:
 
-1) they simply aren't true;
-2) they cause practitioners to get caught up in their stuff rather than focusing on the three characteristics or something functionally equivalent, thus squandering the majority of practitioners' limited retreat and practice time;
-3) they allow teachers to be able to ride the hot air of preposterous ideals to dangerous heights, as meditation scandal sheets reveal again and again;
-4) they contribute to the erroneous sense of the gap between this ordinary, human existence and awakening by creating unrealistic ideals and goals.
+1. they simply aren't true;
+2. they cause practitioners to get caught up in their stuff rather than focusing on the three characteristics or something functionally equivalent, thus squandering the majority of practitioners' limited retreat and practice time;
+3. they allow teachers to be able to ride the hot air of preposterous ideals to dangerous heights, as meditation scandal sheets reveal again and again;
+4. they contribute to the erroneous sense of the gap between this ordinary, human existence and awakening by creating unrealistic ideals and goals.
 
 Most Buddhist practitioners whom I know have something like one or more of the following belief structures:
 
-1) awakening is impossible, so the best thing to try for is psychological or emotional health or perfection;
-2) awakening is equivalent to psychological or emotional perfection, so by trying for psychological or emotional perfection we are doing the practices that lead to awakening;
-3) awakening involves psychological or emotional perfection, so it clearly is impossible, and by sitting we are trying to accomplish something else, but if you ask them what that goal is they are usually unable to answer clearly.
+1. awakening is impossible, so the best thing to try for is psychological or emotional health or perfection;
+2. awakening is equivalent to psychological or emotional perfection, so by trying for psychological or emotional perfection we are doing the practices that lead to awakening;
+3. awakening involves psychological or emotional perfection, so it clearly is impossible, and by sitting we are trying to accomplish something else, but if you ask them what that goal is they are usually unable to answer clearly.
 
 What is so ironic is that awakening is hard but clearly not impossible, and not nearly as impossible as achieving psychological or emotional perfection. In fact, seeing sensations clearly enough to see that they are all just happening--coming and going--is extremely straightforward once you finally realize that this is what you are supposed to be doing. Further, when I think back on all the things I have done, including going to medical school, working as a volunteer for a year in India, and finishing an emergency medicine residency, I must say that what I went through to get those things was significantly more work than it took to get to stream entry and even arahantship.
 
@@ -4921,9 +4921,9 @@ tion remaining over what that influence might be. We used to discuss this often,
 
 including: 1) People with different models of awakening might achieve different results. (The more I practice and get to know people's practices well, the more I realize there are some real individual variations on some of the general themes. That said, there are also commonalities to how most human brains function.) 2) People with different models might achieve the same thing but describe it differently. (I like this one more than the first.) 3) Some combination of 1) and 2).
 
-4) People might fail to achieve results but be scripted to report or believe that they had achieved something in line with their own working model. This is a common occurrence, one that I have observed in myself more times than I can count and also in the practice of many other fellow dharma adventurers. Bill would often mention people's ability to self-hypnotize into semi-fixed states of delusion. He had a long run of hanging out in scary cult-like situations with psychopathic teachers and friends and got to observe this firsthand in himself and others: see his book Saints & Psychopaths for more on this.
-5) People with different models and techniques might have very different experiences of the path along its way: this is clearly true in some aspects, and yet the universal aspects of the path continue to impress me with their consistency and reproducibility regardless of tradition.
-6) Other possibilities we haven't considered, in the style of Donald Rumsfeld's famous "unknown unknowns".
+4. People might fail to achieve results but be scripted to report or believe that they had achieved something in line with their own working model. This is a common occurrence, one that I have observed in myself more times than I can count and also in the practice of many other fellow dharma adventurers. Bill would often mention people's ability to self-hypnotize into semi-fixed states of delusion. He had a long run of hanging out in scary cult-like situations with psychopathic teachers and friends and got to observe this firsthand in himself and others: see his book Saints & Psychopaths for more on this.
+5. People with different models and techniques might have very different experiences of the path along its way: this is clearly true in some aspects, and yet the universal aspects of the path continue to impress me with their consistency and reproducibility regardless of tradition.
+6. Other possibilities we haven't considered, in the style of Donald Rumsfeld's famous "unknown unknowns".
 
 The "no-thought" question is an interesting one. It is commonly used in some traditions as being the goal, these including some strains and descriptions of Hindu Vedanta, multiple non-aligned traditions, and others. Zen and some Thai teachers sometimes toy with the idea on its periphery. As to Taoism: I did a bunch of reading of the old Taoist masters some years ago, but I wouldn't consider myself an expert on its current practice or dogma.
 
@@ -5115,11 +5115,11 @@ These are the sorts of fascinating questions where the interface between ancient
 I would actually love it if someone with the practical, down-to-earth rigor of, say, B. F. Skinner, the well-known twentieth century behaviorist, or Alfred Kinsey, the great twentieth century biologist and sexologist, would do the study on those who claim awakening and just put them through their paces, subject them to various controlled conditions, dose them with various drugs, and measure their biological and behavioral responses, particularly comparing how their reported realization holds up both objectively and subjectively to various real-world conditions. The modern world's range of meditation claims seriously needs to be subjected to that kind of scrutiny.
 That this hasn't happened already hints that the relationship between science and meditation is still relatively infantile. When the experiments are finally done, which I assume they will be if we don't blow up or roast the planet first, I make the following predictions:
 
-1) The traditionalists and dogmatists will rationalize that actual awakened beings are not found today or that in our times they only exist with low levels of realization.
-2) The scientists will be moderately surprised both by the humanity and the unusual responses that advanced meditators and awakened humans exhibit.
-3) The meditators being studied will learn very interesting, novel things about themselves and what meditation has and hasn't done to, in, or for them, with both overestimations and underestimations of the real-world effects of practice being corrected by better data.
-4) The mainstream world will be more empowered to practice well, as ancient ideals that don't hold up are demolished and ancient ideals that do hold up to reality testing are verified.
-5) We all realize that awakened mammals are still mammals.
+1. The traditionalists and dogmatists will rationalize that actual awakened beings are not found today or that in our times they only exist with low levels of realization.
+2. The scientists will be moderately surprised both by the humanity and the unusual responses that advanced meditators and awakened humans exhibit.
+3. The meditators being studied will learn very interesting, novel things about themselves and what meditation has and hasn't done to, in, or for them, with both overestimations and underestimations of the real-world effects of practice being corrected by better data.
+4. The mainstream world will be more empowered to practice well, as ancient ideals that don't hold up are demolished and ancient ideals that do hold up to reality testing are verified.
+5. We all realize that awakened mammals are still mammals.
 
 I am going to wax a bit personal in the biographical section that comes later and give you my summary of what awakening has and hasn't done regarding my experience of the physiological transformation of this particular mammal, as this is what I can speak of the best. Obviously, we are now at the level of individual case study data rather than broad prospective population-based data, but it will have to do for our purposes here until we have something better. I will draw on the datapoints of some of my advanced meditator friends who have corroborated some of my observations, so we are at least to the level of an informal case series. As a scientist with an MD and an MSPH in Epidemiology, I am disappointed that this is the quality of data I have access to. Still, it is better than much of what has come before.
 
@@ -5536,9 +5536,9 @@ Remember to focus on your practice and beware of getting entangled in the ever-a
 
 Finally, back to the maps. The non-duality models are the only models of awakening that hold up without apology, qualification, or exception. The rest of the models have serious problems, though each do contain partial truths, however inadequately conveyed, given our cultural context and the social complexity within which we exist. Given sufficient experience of the real world, those who believe in literal interpretations of such models as the limited emotional range models and limited possible action models will either:
 
-1) be forced to conclude that no living being meets their definitions of enlightenment;
-2) be forced into a dark corner of borderline-psychotic rationalizations of what actually happens; or:
-3) be forced to have a very rude awakening indeed (pun intended).
+1. be forced to conclude that no living being meets their definitions of enlightenment;
+2. be forced into a dark corner of borderline-psychotic rationalizations of what actually happens; or:
+3. be forced to have a very rude awakening indeed (pun intended).
 
 To my mind, there is only one thing worse than students getting caught up in the dogma of the worst of the models, and that is realized teachers insisting on those models. Just as it is disappointing when those with long retreat résumés but no fundamental insight want to encourage faith in their beautiful tradition by appearing to know more than they do, it is doubly disappointing when realized beings get caught in these archaic models, acting as if the models worked in the fantasy-land way that some people think they do. I know exactly where they are coming from and how tempting this is, but I dream of a day when such things never happen.
 The dharma world would be so much better off if teachers were honest about what realization is and ain't, both with themselves and with their students. Don't think this sort of dishonesty doesn't occur. I have seen some of my very best and most realized teachers fall into this trap and have also done so myself more times than I can count. Learn from those who have had to learn the hard way and are willing to admit this.
@@ -6454,12 +6454,12 @@ My strategy involved giving in at times to the shamatha side of things, the smoo
 
 Then I would resolve to attain the formless realms, try to remember what it was like back on retreat, try to incline the mind that way, and let that go and stay gently present and see where things would take me. This following formula has worked well for many similar dharma puzzles and I highly recommend it.
 
-1) Building a good foundation
-2) Formal resolution
-3) Remembering
-4) Inclining
-5) Repeating despite initial and subsequent failures
-6) Studying and priming
+1. Building a good foundation
+2. Formal resolution
+3. Remembering
+4. Inclining
+5. Repeating despite initial and subsequent failures
+6. Studying and priming
 
 I reread what dharma books I had that covered the territory I was interested in to further reinforce achieving my goal.
 

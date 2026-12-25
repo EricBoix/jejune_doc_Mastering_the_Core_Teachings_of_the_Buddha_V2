@@ -190,7 +190,10 @@ class TestBullets:
     def test_the_items_numbered_with_a_parenthesis_are_a_tight_list(
         self, converted_markdown
     ):
-        assert "\n2) move on to the fourth jhana; or\n3) investigate" in (
+        # The book numbers them with a parenthesis; the markdown has them numbered
+        # with a full stop (the declaration of the lists gives the form of the
+        # marker), so that every reader of markdown sees a list
+        assert "\n2. move on to the fourth jhana; or\n3. investigate" in (
             converted_markdown
         )
 
